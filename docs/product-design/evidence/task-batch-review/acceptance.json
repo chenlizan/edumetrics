@@ -1,0 +1,54 @@
+{
+  "at": "2026-10-26T01:30:24.497525+00:00",
+  "frontendPort": 5173,
+  "apiPort": 8000,
+  "migration": "s14b7eac209f",
+  "backend": {
+    "tests": 186,
+    "newTests": 11,
+    "exitCode": 0,
+    "log": "backend-full.log"
+  },
+  "frontend": {
+    "tests": 35,
+    "build": "passed",
+    "exitCode": 0,
+    "log": "frontend.log"
+  },
+  "browser": {
+    "checks": 8,
+    "modes": [
+      "prototype",
+      "live"
+    ],
+    "viewports": [
+      [
+        1672,
+        941
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "log": "checks.json",
+    "visualReview": "Confirmation form, selected content, actions, result feedback and desktop overflow checked"
+  },
+  "e2e": {
+    "scripts": 29,
+    "singleFullCommand": true,
+    "exitCode": 0,
+    "log": "e2e-full.log"
+  },
+  "cleanup": {
+    "remainingTeacherQaUsers": 0
+  },
+  "remaining": [
+    "Cross-page/task selection",
+    "Partial success",
+    "Review undo",
+    "Automatic review",
+    "Notifications",
+    "Dedicated batch history UI"
+  ]
+}

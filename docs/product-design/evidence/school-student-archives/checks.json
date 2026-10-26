@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "dims": {
+      "scroll": 1657,
+      "metrics": 5,
+      "rows": 6,
+      "overlay": false,
+      "broken": 0
+    },
+    "interactions": [
+      "学校范围与越权",
+      "学生详情与学校平均",
+      "完整档案弹窗",
+      "年级筛选",
+      "全局搜索",
+      "重置"
+    ]
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "dims": {
+      "scroll": 1351,
+      "metrics": 5,
+      "rows": 6,
+      "overlay": false,
+      "broken": 0
+    },
+    "interactions": [
+      "学校范围与越权",
+      "学生详情与学校平均",
+      "完整档案弹窗",
+      "年级筛选",
+      "全局搜索",
+      "重置"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "dims": {
+      "scroll": 1657,
+      "metrics": 5,
+      "rows": 6,
+      "overlay": false,
+      "broken": 0
+    },
+    "interactions": [
+      "学校范围与越权",
+      "学生详情与学校平均",
+      "完整档案弹窗",
+      "年级筛选",
+      "全局搜索",
+      "重置"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "dims": {
+      "scroll": 1351,
+      "metrics": 5,
+      "rows": 6,
+      "overlay": false,
+      "broken": 0
+    },
+    "interactions": [
+      "学校范围与越权",
+      "学生详情与学校平均",
+      "完整档案弹窗",
+      "年级筛选",
+      "全局搜索",
+      "重置"
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+Dense bureau acceptance passed prototype [
+  {
+    page: 'dashboard',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0
+  },
+  {
+    page: 'students',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0,
+    roster: 86,
+    visibleRows: 15,
+    score: 74,
+    trend: 4,
+    subjects: 6
+  },
+  {
+    page: 'analysis',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0,
+    students: 86,
+    schools: 8,
+    unsuppressedSchools: 7,
+    pairs: 86
+  },
+  {
+    page: 'dashboard',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0
+  },
+  {
+    page: 'students',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0,
+    roster: 86,
+    visibleRows: 15,
+    score: 74,
+    trend: 4,
+    subjects: 6
+  },
+  {
+    page: 'analysis',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0,
+    students: 86,
+    schools: 8,
+    unsuppressedSchools: 7,
+    pairs: 86
+  }
+]
+Dense bureau acceptance passed live [
+  {
+    page: 'dashboard',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0
+  },
+  {
+    page: 'students',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0,
+    roster: 86,
+    visibleRows: 15,
+    score: 74,
+    trend: 4,
+    subjects: 6
+  },
+  {
+    page: 'analysis',
+    width: 1672,
+    scroll: 1657,
+    overlay: false,
+    broken: 0,
+    students: 86,
+    schools: 8,
+    unsuppressedSchools: 7,
+    pairs: 86
+  },
+  {
+    page: 'dashboard',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0
+  },
+  {
+    page: 'students',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0,
+    roster: 86,
+    visibleRows: 15,
+    score: 74,
+    trend: 4,
+    subjects: 6
+  },
+  {
+    page: 'analysis',
+    width: 1366,
+    scroll: 1351,
+    overlay: false,
+    broken: 0,
+    students: 86,
+    schools: 8,
+    unsuppressedSchools: 7,
+    pairs: 86
+  }
+]
+bureau dashboard QA passed [{"mode":"prototype","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"prototype","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"live","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"live","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}}]

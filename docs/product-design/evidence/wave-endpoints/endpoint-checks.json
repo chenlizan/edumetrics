@@ -1,0 +1,95 @@
+{
+  "endpoints": [
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    },
+    {
+      "before": "none",
+      "after": "none"
+    }
+  ],
+  "missing": {
+    "radius": "0px",
+    "border": "dashed",
+    "width": "0%"
+  },
+  "detailClick": true,
+  "viewports": [
+    1672,
+    1366
+  ],
+  "errors": []
+}

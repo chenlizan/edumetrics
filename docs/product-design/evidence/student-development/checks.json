@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "browser": "Browser plugin not available; Playwright / Chrome",
+  "checks": [
+    "Private activity create, refresh persistence, cross-page sync, literal HTML, cancelled close/navigation, lost-response idempotent retry",
+    "Concurrent edit 409 retains draft, explicit reload/cancel, versioned save, cancel/confirm delete and cross-page removal",
+    "Record pagination, title search, kind filter, load failure and retry",
+    "Fixed dimensions preserve zero/null; incomplete radar does not close missing points; first-wave no delta",
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "archive",
+      "layout": {
+        "viewport": 1672,
+        "width": 1657
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1672,
+        "width": 1657
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "archive",
+      "layout": {
+        "viewport": 1366,
+        "width": 1351
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1366,
+        "width": 1351
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "archive",
+      "layout": {
+        "viewport": 1672,
+        "width": 1657
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1672,
+        "width": 1657
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "archive",
+      "layout": {
+        "viewport": 1366,
+        "width": 1351
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1366,
+        "width": 1351
+      }
+    },
+    "Dynamic missing themes, same-version +20, distinct-version no delta, theme id alignment despite reordering",
+    "Empty measurements retain real activity records without invented scores"
+  ],
+  "errors": []
+}

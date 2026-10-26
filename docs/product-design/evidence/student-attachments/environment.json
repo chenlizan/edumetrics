@@ -1,0 +1,6 @@
+{
+  "migration": "o10ef4871429",
+  "mysql_max_allowed_packet": 67108864,
+  "remaining_teacherqa_accounts": 0,
+  "remaining_teacherqa_attachments": 0
+}

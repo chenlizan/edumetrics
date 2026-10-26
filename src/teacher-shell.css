@@ -1,0 +1,17 @@
+/* Shared teacher chrome: route-specific styles must not resize the application frame. */
+html:has(.app.role-app.role-teacher){scrollbar-gutter:stable}
+.app.role-app.role-teacher{--sidebar:216px;--header:56px!important}
+.app.role-app.role-teacher>.app-header{position:fixed;inset:0 0 auto;height:56px!important;gap:18px;padding:0 24px}
+.app.role-app.role-teacher .brand{font-size:24px;gap:12px}
+.app.role-app.role-teacher .brand img{width:37px;height:37px}
+.app.role-app.role-teacher>.sidebar{width:var(--sidebar);top:56px!important}
+.app.role-app.role-teacher>.sidebar nav{padding:10px 9px}
+.app.role-app.role-teacher>.sidebar a{height:46px;margin-bottom:5px;padding:0 16px;gap:18px;font-size:16px;font-weight:700}
+.app.role-app.role-teacher>.sidebar a>svg{width:24px;height:24px}
+.app.role-app.role-teacher>main{margin-left:var(--sidebar);padding:72px 18px 18px 12px!important}
+@media(max-width:1450px){
+ .app.role-app.role-teacher{--sidebar:185px}
+ .app.role-app.role-teacher>.app-header{gap:13px;padding:0 17px}
+ .app.role-app.role-teacher .brand{font-size:21px;gap:9px}
+ .app.role-app.role-teacher>.sidebar a{font-size:14px;gap:12px}
+}

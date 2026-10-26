@@ -1,0 +1,24 @@
+{
+  "base": "http://localhost:5173",
+  "browser": "Chrome / Playwright (Browser plugin not available)",
+  "results": [
+    {
+      "mode": "default",
+      "width": 1366,
+      "initial": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "visible",
+        "bodyOverflow": "visible"
+      },
+      "heading": {
+        "windowY": 662,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "visible",
+        "bodyOverflow": "visible"
+      }
+    }
+  ]
+}

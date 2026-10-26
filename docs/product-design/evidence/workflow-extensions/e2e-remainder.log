@@ -1,0 +1,21 @@
+Running remaining E2E: qa/task-attachments.mjs
+Task attachments QA passed 5 checks
+Running remaining E2E: qa/task-editing.mjs
+Task editing QA passed 8 checks
+Running remaining E2E: qa/task-batch-review.mjs
+Task batch review QA passed 8 checks
+Running remaining E2E: qa/task-cross-page-review.mjs
+Task cross-page review QA passed 5 checks
+Running remaining E2E: qa/task-review-history.mjs
+Task review history QA passed 5 checks
+Running remaining E2E: qa/task-individual-review.mjs
+Task individual review QA passed 6 checks
+Running remaining E2E: qa/student-portal.mjs
+Student portal passed: four real pages, task review loop, messages, errors, privacy, dual-mode dual-desktop.
+Running remaining E2E: qa/student-development.mjs
+Student development passed: 14 checks
+Running remaining E2E: qa/student-attachments.mjs
+Private growth attachments passed: 13 checks
+Running remaining E2E: qa/workflow-extensions.mjs
+Workflow extensions QA passed 13 checks
+Remaining E2E passed: 10 scripts

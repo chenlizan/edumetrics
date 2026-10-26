@@ -1,0 +1,65 @@
+{
+  "source": "isolated MySQL region; no successful API response mocks",
+  "checks": [
+    {
+      "page": "dashboard",
+      "width": 1672,
+      "scroll": 1657,
+      "overlay": false,
+      "broken": 0
+    },
+    {
+      "page": "students",
+      "width": 1672,
+      "scroll": 1657,
+      "overlay": false,
+      "broken": 0,
+      "roster": 86,
+      "visibleRows": 15,
+      "score": 74,
+      "trend": 4,
+      "subjects": 6
+    },
+    {
+      "page": "analysis",
+      "width": 1672,
+      "scroll": 1657,
+      "overlay": false,
+      "broken": 0,
+      "students": 86,
+      "schools": 8,
+      "unsuppressedSchools": 7,
+      "pairs": 86
+    },
+    {
+      "page": "dashboard",
+      "width": 1366,
+      "scroll": 1351,
+      "overlay": false,
+      "broken": 0
+    },
+    {
+      "page": "students",
+      "width": 1366,
+      "scroll": 1351,
+      "overlay": false,
+      "broken": 0,
+      "roster": 86,
+      "visibleRows": 15,
+      "score": 74,
+      "trend": 4,
+      "subjects": 6
+    },
+    {
+      "page": "analysis",
+      "width": 1366,
+      "scroll": 1351,
+      "overlay": false,
+      "broken": 0,
+      "students": 86,
+      "schools": 8,
+      "unsuppressedSchools": 7,
+      "pairs": 86
+    }
+  ]
+}

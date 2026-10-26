@@ -1,0 +1,10 @@
+import {params,request} from './http';
+import type {DashboardData,DashboardMeasure,DashboardWave} from './bureau-dashboard';
+export type TeacherOptions={school:{id:string;name:string};classes:{id:string;name:string;stage:string;grade:string}[];waves:(DashboardWave&{academicYear:string})[];defaultWaveId:string};
+export type TeacherFilters={waveId:string;classId:string};
+export type AttentionStudent={id:string;name:string;studentNo:string;className:string;stage:string;grade:string;risk:string;topic:string;note:string;status:string;caseId:string};
+export type TeacherCase={id:string;studentId:string;name:string;studentNo:string;classId:string;className:string;topic:string;risk:string;status:string;note:string;plan:string;owner:string;deadline:string;lastAt:string};
+export type TeacherWork={id:string;title:string;deadline:string;body:string;status:string;category:string;href:string;overdue:boolean;thisWeek:boolean;classId:string|null};
+export type TeacherMessage={id:string;name:string;studentNo:string;className:string;body:string;createdAt:string;unread:boolean;threadId:string};
+export type TeacherDesk=Pick<DashboardData,'asOf'|'wave'|'previousWave'|'themes'|'method'|'trend'|'radar'>&{school:TeacherOptions['school'];today:string;filters:TeacherFilters&{theme:string};summary:DashboardMeasure&{classes:number;male:number;female:number;unknownGender:number;todayTodos:number;todos:number;unread:number};attention:AttentionStudent[];cases:TeacherCase[];work:TeacherWork[];messages:TeacherMessage[]};
+export const teacherWorkbenchApi={options:()=>request<TeacherOptions>('/teacher-workbench/options'),overview:(f:TeacherFilters)=>request<TeacherDesk>('/teacher-workbench?'+params(f))};

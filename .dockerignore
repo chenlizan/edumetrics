@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.DS_Store
+*.tsbuildinfo
+backend/.venv
+backend/local.db
+backend
+docs
+qa
+ui-designs
+.idea
+AGENTS.md
+README.md
+compose.yaml
+design-qa.md

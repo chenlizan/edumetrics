@@ -1,0 +1,21 @@
+
+> edumetrics@1.0.0 test:e2e
+> node qa/live-smoke.mjs && node qa/live-workflows.mjs && node qa/indicator-system.mjs && node qa/collection-workflows.mjs && node qa/student-archives.mjs && node qa/analysis-evaluation.mjs && node qa/intervention-feedback.mjs && node qa/data-governance.mjs && node qa/bureau-dashboard.mjs && node qa/school-overview.mjs && node qa/school-class-monitoring.mjs && node qa/school-student-archives.mjs && node qa/school-analysis.mjs && node qa/school-intervention.mjs && node qa/school-reports.mjs && node qa/teacher-workbench.mjs && node qa/teacher-classes.mjs && node qa/teacher-modules.mjs && node qa/student-records.mjs && node qa/class-management.mjs && node qa/class-daily.mjs && node qa/class-daily-trend.mjs && node qa/class-homework.mjs && node qa/student-portal.mjs && node qa/student-development.mjs && node qa/student-attachments.mjs
+
+Live browser smoke passed: profile, import preview/commit, accounts, student academic view.
+Live MySQL workflow passed: import/upsert, collection, growth, intervention, messages, account reset.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.app-header') to be visible[22m
+
+    at signIn (/Users/chenlizan/Documents/EduMetrics/qa/indicator-system.mjs:57:37)
+    at async file:///Users/chenlizan/Documents/EduMetrics/qa/indicator-system.mjs:170:13 {
+  log: [ "  - waiting for locator('.app-header') to be visible" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1

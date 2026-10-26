@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from edumetrics-api-resume.Dockerfile
+#1 transferring dockerfile: 108B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/edumetrics-api:latest
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 48.76kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/edumetrics-api:latest@sha256:f127ce95d7cd08691d152ae8bb0ba3acf7ca0f85ba1e06015cb5b43f5c9af07a
+#5 resolve docker.io/library/edumetrics-api:latest@sha256:f127ce95d7cd08691d152ae8bb0ba3acf7ca0f85ba1e06015cb5b43f5c9af07a 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [3/3] COPY . .
+#7 DONE 0.0s
+
+#8 exporting to image
+#8 exporting layers 0.0s done
+#8 exporting manifest sha256:dc9fd875d6d923ee89a6f537745609282f96ac4df0c194818a3fa9c820e6c381 done
+#8 exporting config sha256:48bad0cad18bb79c08d56fde16cece9f2681abd6bbac9553f0f43957b10e06ef done
+#8 exporting attestation manifest sha256:2c201bc48a3640238483c2523f047779009f683c9e835e8c4cdae23dbf3e0048 done
+#8 exporting manifest list sha256:8e0c84869d6f6699b1f5fcc1e498f276ee7b0d3e551f415aa5f1c78fcdd568f8
+#8 exporting manifest list sha256:8e0c84869d6f6699b1f5fcc1e498f276ee7b0d3e551f415aa5f1c78fcdd568f8 done
+#8 naming to docker.io/library/edumetrics-api:latest done
+#8 unpacking to docker.io/library/edumetrics-api:latest done
+#8 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1f2wmh9tad976hdic39son399

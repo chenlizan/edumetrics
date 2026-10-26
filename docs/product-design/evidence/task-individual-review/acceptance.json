@@ -1,0 +1,70 @@
+{
+  "at": "2026-10-26T02:35:33.223422+00:00",
+  "feature": "教师成长任务逐条审核记录",
+  "status": "passed",
+  "environment": {
+    "frontend": "http://localhost:5173",
+    "apiPort": 8000,
+    "database": "MySQL",
+    "migrationHead": "t15c8bfa310d",
+    "browser": "Chrome via project Playwright; Browser plugin not available",
+    "modes": [
+      "prototype",
+      "live"
+    ],
+    "viewports": [
+      [
+        1672,
+        941
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "desktopOnly": true
+  },
+  "checks": {
+    "productionBuild": "passed",
+    "frontendTests": 35,
+    "backendTargeted": 29,
+    "backendFull": 204,
+    "browserChecks": 6,
+    "fullE2EScripts": 32,
+    "fullE2EExitCode": 0,
+    "remainingTeacherQaAccounts": 0
+  },
+  "verified": [
+    "atomic individual review snapshots",
+    "new reviews only; no invented historical data",
+    "student resubmission and profile rename preserve old snapshot",
+    "version conflicts do not add duplicate events",
+    "batch records stay separate",
+    "teacher current-scope filtering; school/bureau history access; student forbidden",
+    "closed tasks/waves readable",
+    "stable same-time pagination and action filter",
+    "empty state and 503 retry",
+    "single and cross-page batch drafts preserved on return",
+    "MySQL migration and FK cascade cleanup",
+    "page identity/nonblank/no framework overlay/no unexpected console errors/interactions/screenshots/no horizontal overflow"
+  ],
+  "evidence": [
+    "frontend.log",
+    "backend-targeted.log",
+    "backend-full.log",
+    "browser.log",
+    "checks.json",
+    "e2e-full.log",
+    "prototype-1672-history.png",
+    "live-1366-history.png"
+  ],
+  "limitations": [
+    "Earlier individual snapshots cannot be reconstructed",
+    "No individual student search, student history page, management UI, reversal, notification or export",
+    "Safari and production load not validated"
+  ],
+  "warnings": [
+    "Existing Starlette/httpx deprecation warning",
+    "Existing frontend large chunk warning"
+  ]
+}

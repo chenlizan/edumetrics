@@ -1,0 +1,103 @@
+
+> edumetrics@1.0.0 test:e2e
+> node qa/live-smoke.mjs && node qa/live-workflows.mjs && node qa/indicator-system.mjs && node qa/collection-workflows.mjs && node qa/student-archives.mjs && node qa/analysis-evaluation.mjs && node qa/intervention-feedback.mjs && node qa/data-governance.mjs
+
+Live browser smoke passed: profile, import preview/commit, accounts, student academic view.
+Live MySQL workflow passed: import/upsert, collection, growth, intervention, messages, account reset.
+{
+  "tag": "E2EI1792573783078",
+  "waveId": "631cc200-ae91-4581-b9a5-0cc583333c5e",
+  "versionId": "399be262-eb38-475a-80ec-3c0d294fcb06",
+  "artifact": "/tmp/edumetrics-indicators",
+  "passed": "Catalogue CRUD, publication, snapshot isolation, wave binding, decimal import, persistence, four-role results, closed history, both modes and desktop layout"
+}
+collection close/write lock passed: blocked then 409, no submission changed
+wave close/write lock passed: blocked then 409, no submission changed
+Concurrent school summaries passed: both children and parent completed
+Collection browser passed: draft/network/422/version conflict/publish, teacher submit, school return/approve/summary, close, independent zero-score import, persistence and 1366/1672 layouts.
+Student archives browser checks passed [
+  {
+    mode: 'prototype',
+    viewports: [ 1672, 1366 ],
+    query: true,
+    profile: true,
+    risk: true,
+    comparison: true,
+    export: true,
+    empty: true,
+    paging: true,
+    globalSearch: true,
+    errorRetry: true,
+    consoleErrors: []
+  },
+  {
+    mode: 'live',
+    viewports: [ 1672, 1366 ],
+    query: true,
+    profile: true,
+    risk: true,
+    comparison: true,
+    export: true,
+    empty: true,
+    paging: true,
+    globalSearch: true,
+    errorRetry: true,
+    consoleErrors: []
+  },
+  {
+    mode: 'controlled-fixture',
+    fullRoster: true,
+    paging: true,
+    selection: true,
+    viewports: [ 1672, 1366 ],
+    consoleErrors: []
+  }
+]
+analysis evaluation QA passed [{"mode":"prototype","viewport":[1672,941],"dimensions":{"width":1672,"docWidth":1657,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"prototype","viewport":[1366,900],"dimensions":{"width":1366,"docWidth":1351,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"prototype","interactions":["筛选查询与主题","三图与两种分组","四标签","两校比较","排名口径弹窗","学校详情","学校搜索与空结果","列表分页","CSV下载","SVG下载","报告生成/历史/HTML下载","503重试"],"passed":true},{"mode":"live","viewport":[1672,941],"dimensions":{"width":1672,"docWidth":1657,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"live","viewport":[1366,900],"dimensions":{"width":1366,"docWidth":1351,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"live","interactions":["筛选查询与主题","三图与两种分组","四标签","两校比较","排名口径弹窗","学校详情","学校搜索与空结果","列表分页","CSV下载","SVG下载","报告生成/历史/HTML下载","503重试"],"passed":true},{"fixture":"dense browser-only response","viewports":[1672,1366],"passed":true}]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   after: null,
++   before: null,
+-   after: 62,
+-   before: 52,
+    count: 5,
+    current: 62,
++   delta: null,
+-   delta: 10,
+    name: '思想品德',
++   pairs: 0
+-   pairs: 5
+  }
+
+    at file:///Users/chenlizan/Documents/EduMetrics/qa/intervention-feedback.mjs:66:101 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    name: '思想品德',
+    current: 62,
+    count: 5,
+    pairs: 0,
+    before: null,
+    after: null,
+    delta: null
+  },
+  expected: {
+    name: '思想品德',
+    current: 62,
+    count: 5,
+    pairs: 5,
+    before: 52,
+    after: 62,
+    delta: 10
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0

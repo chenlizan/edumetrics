@@ -1,0 +1,14 @@
+{
+  "at": "2026-10-26T04:11:58.190Z",
+  "base": "http://localhost:5173",
+  "browser": "Chrome/Playwright; Browser plugin not available",
+  "checks": [
+    "MySQL same-request concurrent idempotency and competing versions 200/409",
+    "Profile/groups/seats UI, duplicate-name validation, batch grouping, occupied-seat blocking, shrink confirmation, CSV, detail, lost-response retry, version and roster conflict draft preservation",
+    "prototype/1672: nonblank page, persisted configuration across waves, history, 12x12 layout, empty class, no horizontal overflow",
+    "prototype/1366: nonblank page, persisted configuration across waves, history, 12x12 layout, empty class, no horizontal overflow",
+    "live/1672: nonblank page, persisted configuration across waves, history, 12x12 layout, empty class, no horizontal overflow",
+    "live/1366: nonblank page, persisted configuration across waves, history, 12x12 layout, empty class, no horizontal overflow",
+    "Revoked assignment denies current data and history; no unexpected browser errors"
+  ]
+}

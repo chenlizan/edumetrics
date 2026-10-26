@@ -1,0 +1,712 @@
+{
+  "passed": true,
+  "browser": "Browser plugin not available; Playwright / Chrome",
+  "checks": [
+    "Academic real history, wave switching, zero vs missing, first-wave comparison",
+    "Task pagination/search, empty submission prevention, real version conflict retains draft, return/re-submit/approve, scores unchanged",
+    "Unsaved message draft survives cancelled sidebar navigation and browser Back",
+    "Message pagination/latest page, student send/teacher reply/read, literal HTML, 503 preserves draft and manual retry",
+    "Overview failure shows retry, no mock data fallback",
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "overview",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1196.0625,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1196.0625,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "academic",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1176.171875,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1176.171875,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "tasks",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1004.1875,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1004.1875,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "feedback",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 941,
+          "top": 0,
+          "right": 1657,
+          "bottom": 941,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "archive",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1449.75,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1449.75,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1719.640625,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1719.640625,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "overview",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1169.6875,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1169.6875,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "academic",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1169.796875,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1169.796875,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "tasks",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 998,
+          "top": 0,
+          "right": 1351,
+          "bottom": 998,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "feedback",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 900,
+          "top": 0,
+          "right": 1351,
+          "bottom": 900,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "archive",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1431.5625,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1431.5625,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1713.265625,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1713.265625,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "overview",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1196.0625,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1196.0625,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "academic",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1176.171875,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1176.171875,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "tasks",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1004.1875,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1004.1875,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "feedback",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 941,
+          "top": 0,
+          "right": 1657,
+          "bottom": 941,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "archive",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1449.75,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1449.75,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1672,
+        "document": 1657,
+        "main": {
+          "x": 230,
+          "y": 0,
+          "width": 1427,
+          "height": 1719.640625,
+          "top": 0,
+          "right": 1657,
+          "bottom": 1719.640625,
+          "left": 230
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 230,
+          "height": 881,
+          "top": 60,
+          "right": 230,
+          "bottom": 941,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "overview",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1169.6875,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1169.6875,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "academic",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1169.796875,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1169.796875,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "tasks",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 998,
+          "top": 0,
+          "right": 1351,
+          "bottom": 998,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "feedback",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 900,
+          "top": 0,
+          "right": 1351,
+          "bottom": 900,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "archive",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1431.5625,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1431.5625,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "page": "literacy",
+      "layout": {
+        "viewport": 1366,
+        "document": 1351,
+        "main": {
+          "x": 214,
+          "y": 0,
+          "width": 1137,
+          "height": 1713.265625,
+          "top": 0,
+          "right": 1351,
+          "bottom": 1713.265625,
+          "left": 214
+        },
+        "sidebar": {
+          "x": 0,
+          "y": 60,
+          "width": 214,
+          "height": 840,
+          "top": 60,
+          "right": 214,
+          "bottom": 900,
+          "left": 0
+        }
+      }
+    },
+    "Real mixed indicator versions: new version has no delta; same-version delta +20; fixed results remain separate",
+    "Empty assessments and growth tasks show explicit empty states",
+    "No prior thread: create conversation with unique current teacher and send first message",
+    "Disabled teacher prevents reading old contact; archive/literacy use real private record pages in both modes"
+  ],
+  "errors": []
+}

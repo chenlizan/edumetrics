@@ -1,0 +1,126 @@
+{
+  "base": "http://localhost:5173",
+  "browser": "Chrome / Playwright (Browser plugin not available)",
+  "results": [
+    {
+      "mode": "default",
+      "width": 1366,
+      "originalValue": "E2EI1791615947770版本",
+      "triggerBox": {
+        "x": 682.5,
+        "y": 406.65625,
+        "width": 338,
+        "height": 40
+      },
+      "inputBox": {
+        "x": 330.5,
+        "y": 406.65625,
+        "width": 338,
+        "height": 40.09375
+      },
+      "panelBox": {
+        "x": 682.5,
+        "y": 452.65625,
+        "width": 338,
+        "height": 333.34375
+      },
+      "upward": {
+        "x": 682.5,
+        "y": 200.65625,
+        "width": 338,
+        "height": 350
+      },
+      "checks": "real data, selected check, ArrowUp/Down/Home/End/Enter, reset, resize, Enter search, Escape, outside click, form scroll close, upward placement, fixed search/footer, list scroll isolation, pagination size, reset page, long names, error/retry, native disabling, clear, shared filters, compact alignment, IME arrow/Escape guards, console passed"
+    },
+    {
+      "mode": "default",
+      "width": 1672,
+      "originalValue": "E2EI1791615947770版本",
+      "triggerBox": {
+        "x": 835.5,
+        "y": 408.703125,
+        "width": 338,
+        "height": 40
+      },
+      "inputBox": {
+        "x": 483.5,
+        "y": 408.703125,
+        "width": 338,
+        "height": 40.09375
+      },
+      "panelBox": {
+        "x": 835.5,
+        "y": 454.703125,
+        "width": 338,
+        "height": 350
+      },
+      "upward": {
+        "x": 835.5,
+        "y": 202.703125,
+        "width": 338,
+        "height": 350
+      },
+      "checks": "real data, selected check, ArrowUp/Down/Home/End/Enter, reset, resize, Enter search, Escape, outside click, form scroll close, upward placement, fixed search/footer, list scroll isolation, pagination size, reset page, long names, error/retry, native disabling, clear, shared filters, compact alignment, IME arrow/Escape guards, console passed"
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "originalValue": "E2EI1791615947770版本",
+      "triggerBox": {
+        "x": 682.5,
+        "y": 406.65625,
+        "width": 338,
+        "height": 40
+      },
+      "inputBox": {
+        "x": 330.5,
+        "y": 406.65625,
+        "width": 338,
+        "height": 40.09375
+      },
+      "panelBox": {
+        "x": 682.5,
+        "y": 452.65625,
+        "width": 338,
+        "height": 333.34375
+      },
+      "upward": {
+        "x": 682.5,
+        "y": 200.65625,
+        "width": 338,
+        "height": 350
+      },
+      "checks": "real data, selected check, ArrowUp/Down/Home/End/Enter, reset, resize, Enter search, Escape, outside click, form scroll close, upward placement, fixed search/footer, list scroll isolation, pagination size, reset page, long names, error/retry, native disabling, clear, shared filters, compact alignment, IME arrow/Escape guards, console passed"
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "originalValue": "E2EI1791615947770版本",
+      "triggerBox": {
+        "x": 835.5,
+        "y": 408.703125,
+        "width": 338,
+        "height": 40
+      },
+      "inputBox": {
+        "x": 483.5,
+        "y": 408.703125,
+        "width": 338,
+        "height": 40.09375
+      },
+      "panelBox": {
+        "x": 835.5,
+        "y": 454.703125,
+        "width": 338,
+        "height": 350
+      },
+      "upward": {
+        "x": 835.5,
+        "y": 202.703125,
+        "width": 338,
+        "height": 350
+      },
+      "checks": "real data, selected check, ArrowUp/Down/Home/End/Enter, reset, resize, Enter search, Escape, outside click, form scroll close, upward placement, fixed search/footer, list scroll isolation, pagination size, reset page, long names, error/retry, native disabling, clear, shared filters, compact alignment, IME arrow/Escape guards, console passed"
+    }
+  ]
+}

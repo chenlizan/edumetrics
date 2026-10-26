@@ -1,0 +1,59 @@
+
+> edumetrics@1.0.0 test:e2e
+> node qa/live-smoke.mjs && node qa/live-workflows.mjs && node qa/indicator-system.mjs && node qa/collection-workflows.mjs && node qa/student-archives.mjs && node qa/analysis-evaluation.mjs && node qa/intervention-feedback.mjs && node qa/data-governance.mjs && node qa/bureau-dashboard.mjs
+
+Live browser smoke passed: profile, import preview/commit, accounts, student academic view.
+Live MySQL workflow passed: import/upsert, collection, growth, intervention, messages, account reset.
+{
+  "tag": "E2EI1792575952520",
+  "waveId": "b20bc62c-8533-4d6e-bdfd-27ac66d8d64a",
+  "versionId": "bc261a83-daca-447e-8e95-fc2a5710efb9",
+  "artifact": "/tmp/edumetrics-indicators",
+  "passed": "Catalogue CRUD, publication, snapshot isolation, wave binding, decimal import, persistence, four-role results, closed history, both modes and desktop layout"
+}
+collection close/write lock passed: blocked then 409, no submission changed
+wave close/write lock passed: blocked then 409, no submission changed
+Concurrent school summaries passed: both children and parent completed
+Collection browser passed: draft/network/422/version conflict/publish, teacher submit, school return/approve/summary, close, independent zero-score import, persistence and 1366/1672 layouts.
+Student archives browser checks passed [
+  {
+    mode: 'prototype',
+    viewports: [ 1672, 1366 ],
+    query: true,
+    profile: true,
+    risk: true,
+    comparison: true,
+    export: true,
+    empty: true,
+    paging: true,
+    globalSearch: true,
+    errorRetry: true,
+    consoleErrors: []
+  },
+  {
+    mode: 'live',
+    viewports: [ 1672, 1366 ],
+    query: true,
+    profile: true,
+    risk: true,
+    comparison: true,
+    export: true,
+    empty: true,
+    paging: true,
+    globalSearch: true,
+    errorRetry: true,
+    consoleErrors: []
+  },
+  {
+    mode: 'controlled-fixture',
+    fullRoster: true,
+    paging: true,
+    selection: true,
+    viewports: [ 1672, 1366 ],
+    consoleErrors: []
+  }
+]
+analysis evaluation QA passed [{"mode":"prototype","viewport":[1672,941],"dimensions":{"width":1672,"docWidth":1657,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"prototype","viewport":[1366,900],"dimensions":{"width":1366,"docWidth":1351,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"prototype","interactions":["筛选查询与主题","三图与两种分组","四标签","两校比较","排名口径弹窗","学校详情","学校搜索与空结果","列表分页","CSV下载","SVG下载","报告生成/历史/HTML下载","503重试"],"passed":true},{"mode":"live","viewport":[1672,941],"dimensions":{"width":1672,"docWidth":1657,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"live","viewport":[1366,900],"dimensions":{"width":1366,"docWidth":1351,"brokenImages":0,"charts":3},"identity":"分析评价中心","console":[]},{"mode":"live","interactions":["筛选查询与主题","三图与两种分组","四标签","两校比较","排名口径弹窗","学校详情","学校搜索与空结果","列表分页","CSV下载","SVG下载","报告生成/历史/HTML下载","503重试"],"passed":true},{"fixture":"dense browser-only response","viewports":[1672,1366],"passed":true}]
+intervention feedback QA passed [{"mode":"prototype","viewport":[1672,941],"dims":{"docWidth":1657,"width":1672,"brokenImages":0,"charts":2,"rows":[33,33,33,33,33,33,33,33,33],"cellStyles":[{"s":".if-roster td","h":33,"padding":"6px 4px","minHeight":"0px","lineHeight":"18px"},{"s":".if-roster td button","h":18,"padding":"0px","minHeight":"0px","lineHeight":"18px"},{"s":".if-roster td input","h":13,"padding":"0px","minHeight":"0px","lineHeight":"18px"}]}},{"mode":"prototype","viewport":[1366,900],"dims":{"docWidth":1351,"width":1366,"brokenImages":0,"charts":2,"rows":[32,32,32,32,32,32,32,32,32],"cellStyles":[{"s":".if-roster td","h":32,"padding":"4px 2px","minHeight":"0px","lineHeight":"15px"},{"s":".if-roster td button","h":15,"padding":"0px","minHeight":"0px","lineHeight":"15px"},{"s":".if-roster td input","h":13,"padding":"0px","minHeight":"0px","lineHeight":"15px"}]}},{"mode":"prototype","interactions":["三层列表/筛选/分页","勾选CSV/报告HTML","班级完整状态机/退回","行动/409保留输入/刷新","人工评估/历史快照/典型案例","学生和学校方案","空态/503重试","MySQL并发创建/行动冲突"],"passed":true},{"mode":"live","viewport":[1672,941],"dims":{"docWidth":1657,"width":1672,"brokenImages":0,"charts":2,"rows":[33,33,33,33,33,33,33,33,33],"cellStyles":[{"s":".if-roster td","h":33,"padding":"6px 4px","minHeight":"0px","lineHeight":"18px"},{"s":".if-roster td button","h":18,"padding":"0px","minHeight":"0px","lineHeight":"18px"},{"s":".if-roster td input","h":13,"padding":"0px","minHeight":"0px","lineHeight":"18px"}]}},{"mode":"live","viewport":[1366,900],"dims":{"docWidth":1351,"width":1366,"brokenImages":0,"charts":2,"rows":[32,32,32,32,32,32,32,32,32],"cellStyles":[{"s":".if-roster td","h":32,"padding":"4px 2px","minHeight":"0px","lineHeight":"15px"},{"s":".if-roster td button","h":15,"padding":"0px","minHeight":"0px","lineHeight":"15px"},{"s":".if-roster td input","h":13,"padding":"0px","minHeight":"0px","lineHeight":"15px"}]}},{"mode":"live","interactions":["三层列表/筛选/分页","勾选CSV/报告HTML","班级完整状态机/退回","行动/409保留输入/刷新","人工评估/历史快照/典型案例","学生和学校方案","空态/503重试","MySQL并发创建/行动冲突"],"passed":true}]
+data governance QA passed [{"mode":"prototype","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"rows":8,"trend":4}},{"mode":"prototype","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"rows":8,"trend":4}},{"mode":"prototype","passed":true,"interactions":["真实四次检查快照/null与0","元数据搜索/分页/详情","问题分页/关键词/严重程度/域/波次","自定义规则创建/停用","内部映射/审计事件详情/质量快照","问题处理/409保留输入","选择CSV/修复预览/原子提交/HTML","初始空态/筛选空态/503重试","MySQL并发扫描/问题/规则409及修复幂等"]},{"mode":"live","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"rows":8,"trend":4}},{"mode":"live","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"rows":8,"trend":4}},{"mode":"live","passed":true,"interactions":["真实四次检查快照/null与0","元数据搜索/分页/详情","问题分页/关键词/严重程度/域/波次","自定义规则创建/停用","内部映射/审计事件详情/质量快照","问题处理/409保留输入","选择CSV/修复预览/原子提交/HTML","初始空态/筛选空态/503重试","MySQL并发扫描/问题/规则409及修复幂等"]}]
+bureau dashboard QA passed [{"mode":"prototype","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"prototype","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"prototype","passed":true,"interactions":["五筛选/重置/学校搜索/刷新","近2和4次趋势/学校分页键盘详情/学段重算/雷达对照/热力图","风险学校班级/排序/分页/详情","地图未接入/真实分布","CSV/HTML/既有报告下载","四类动态/分页/详情/波次跳转","全区提醒分页/详情单弹窗","低样本/无结果/503重试","动态八主题分页/单主题趋势/不足三轴提示"]},{"mode":"live","viewport":[1672,941],"dims":{"width":1672,"scroll":1657,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"live","viewport":[1366,900],"dims":{"width":1366,"scroll":1351,"broken":0,"metrics":5,"panels":6,"bars":6,"overlay":false}},{"mode":"live","passed":true,"interactions":["五筛选/重置/学校搜索/刷新","近2和4次趋势/学校分页键盘详情/学段重算/雷达对照/热力图","风险学校班级/排序/分页/详情","地图未接入/真实分布","CSV/HTML/既有报告下载","四类动态/分页/详情/波次跳转","全区提醒分页/详情单弹窗","低样本/无结果/503重试","动态八主题分页/单主题趋势/不足三轴提示"]}]

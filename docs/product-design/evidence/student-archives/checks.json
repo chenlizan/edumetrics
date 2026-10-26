@@ -1,0 +1,47 @@
+[
+  {
+    "mode": "prototype",
+    "viewports": [
+      1672,
+      1366
+    ],
+    "query": true,
+    "profile": true,
+    "risk": true,
+    "comparison": true,
+    "export": true,
+    "empty": true,
+    "paging": true,
+    "globalSearch": true,
+    "errorRetry": true,
+    "consoleErrors": []
+  },
+  {
+    "mode": "live",
+    "viewports": [
+      1672,
+      1366
+    ],
+    "query": true,
+    "profile": true,
+    "risk": true,
+    "comparison": true,
+    "export": true,
+    "empty": true,
+    "paging": true,
+    "globalSearch": true,
+    "errorRetry": true,
+    "consoleErrors": []
+  },
+  {
+    "mode": "controlled-fixture",
+    "fullRoster": true,
+    "paging": true,
+    "selection": true,
+    "viewports": [
+      1672,
+      1366
+    ],
+    "consoleErrors": []
+  }
+]

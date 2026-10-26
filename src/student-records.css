@@ -1,0 +1,29 @@
+.student-records-card .student-records-counts{display:flex;gap:18px;color:#66758a;font-size:12px;margin-bottom:9px}
+.student-records-counts b{font-size:19px;color:#2260b5;margin-right:3px;font-variant-numeric:tabular-nums}
+.student-records-card .student-records-preview{margin:0;font-size:12px;color:#4e6075;line-height:1.6;min-height:52px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.student-records-preview small{display:block;color:#8491a3;font-size:11px}
+.student-records-card .student-records-summary{display:block;-webkit-line-clamp:unset}
+.student-records-card-footer{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:6px}
+.student-records-card-footer small{font-size:11px;color:#8491a3}
+.student-records-dialog{color:#35465e;font-size:13px;line-height:1.6;padding:20px 24px}
+.student-records-dialog .settings-dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;padding-top:15px;border-top:1px solid #e5ebf2}
+.student-records-privacy{margin:0 0 16px;padding:10px 12px;background:#f1f6ff;border-radius:6px;color:#42658d;font-size:12px}
+.student-records-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0}
+.student-records-toolbar h3{margin:0;font-size:16px}
+.student-records-item{padding:16px;border:1px solid #e1e8f0;border-radius:8px;margin:12px 0;background:#fff}
+.student-records-item header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.student-records-item header>span:last-child{margin-left:auto;color:#718096;font-size:12px}
+.student-records-item small{color:#718096}
+.student-records-body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;margin:10px 0}
+.student-records-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:12px}
+.student-records-result,.student-records-latest{background:#f5f8fc;border-radius:6px;padding:12px}
+.student-records-latest{margin:12px 0;border-left:3px solid #8bb0df}
+.student-records-form fieldset{padding:0;border:0;margin:0;min-width:0}
+.student-records-form label{display:flex;flex-direction:column;gap:7px;margin:12px 0;font-weight:500}
+.student-records-fields{display:flex;gap:16px;flex-wrap:wrap}
+.student-records-fields label{flex:1;min-width:145px}
+.student-records-form input,.student-records-form textarea,.student-records-form select{box-sizing:border-box;width:100%;border:1px solid #ccd8e5;background:#fff;border-radius:6px;padding:9px 11px;font:inherit;color:inherit}
+.student-records-form textarea{resize:vertical;min-height:80px}
+.student-records-form :is(input,textarea,select):focus{outline:2px solid #b9d5ff;outline-offset:1px;border-color:#5891dc}
+.student-records-form :disabled{opacity:.65}
+.student-records-notice{padding:10px 12px;background:#eef9f4;border-radius:6px;color:#267450}

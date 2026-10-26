@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-23",
+  "scope": "教师端现有业务收尾",
+  "frontend": "http://localhost:5173",
+  "apiPort": 8000,
+  "browser": "Playwright / Chrome; Browser plugin not available",
+  "viewports": [
+    [
+      1672,
+      941
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "modes": [
+    "prototype",
+    "live"
+  ],
+  "build": "passed",
+  "frontendTests": 35,
+  "backendTests": 110,
+  "e2e": {
+    "coverage": 18,
+    "singleUninterruptedRun": false,
+    "passedFirst15": "e2e-final-20261023.log",
+    "passedTeacherWorkbenchAndClasses": "e2e-teacher-resume-20261023.log",
+    "passedTeacherModules": "modules-final-20261023.log",
+    "sharedWorkflowAfterFinalBackendFix": "workflows-final-20261023.log"
+  },
+  "shellMeasurements": 40,
+  "pageChecks": {
+    "teacher-workbench": "../teacher-workbench/checks.json",
+    "teacher-classes": "../teacher-classes/checks.json",
+    "teacher-student-archives": "../teacher-student-archives/checks.json",
+    "teacher-analysis": "../teacher-analysis/checks.json",
+    "teacher-intervention": "../teacher-intervention/checks.json",
+    "teacher-communication": "../teacher-communication/checks.json",
+    "teacher-tasks": "../teacher-tasks/checks.json"
+  },
+  "limitations": [
+    "家长、评语等非目标扩展未实现",
+    "移动端、Safari、生产规模性能未验证",
+    "复用本地已有依赖镜像，干净联网依赖安装未复验"
+  ]
+}

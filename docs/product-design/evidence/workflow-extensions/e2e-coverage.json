@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-26",
+  "singleCommandPassed": false,
+  "allScriptsCovered": true,
+  "scripts": [
+    {
+      "number": 1,
+      "command": "node qa/live-smoke.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 2,
+      "command": "node qa/live-workflows.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 3,
+      "command": "node qa/indicator-system.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 4,
+      "command": "node qa/collection-workflows.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 5,
+      "command": "node qa/student-archives.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 6,
+      "command": "node qa/analysis-evaluation.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 7,
+      "command": "node qa/intervention-feedback.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 8,
+      "command": "node qa/data-governance.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 9,
+      "command": "node qa/bureau-dashboard.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 10,
+      "command": "node qa/school-overview.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 11,
+      "command": "node qa/school-class-monitoring.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 12,
+      "command": "node qa/school-class-management.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 13,
+      "command": "node qa/school-student-archives.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 14,
+      "command": "node qa/school-analysis.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 15,
+      "command": "node qa/school-intervention.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 16,
+      "command": "node qa/school-reports.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 17,
+      "command": "node qa/teacher-workbench.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 18,
+      "command": "node qa/teacher-classes.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 19,
+      "command": "node qa/teacher-modules.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 20,
+      "command": "node qa/student-records.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 21,
+      "command": "node qa/class-management.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 22,
+      "command": "node qa/class-daily.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 23,
+      "command": "node qa/class-daily-trend.mjs",
+      "result": "passed",
+      "evidence": "e2e-third-attempt.log"
+    },
+    {
+      "number": 24,
+      "command": "node qa/class-homework.mjs",
+      "result": "passed",
+      "evidence": "homework-recheck.log"
+    },
+    {
+      "number": 25,
+      "command": "node qa/task-attachments.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 26,
+      "command": "node qa/task-editing.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 27,
+      "command": "node qa/task-batch-review.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 28,
+      "command": "node qa/task-cross-page-review.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 29,
+      "command": "node qa/task-review-history.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 30,
+      "command": "node qa/task-individual-review.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 31,
+      "command": "node qa/student-portal.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 32,
+      "command": "node qa/student-development.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 33,
+      "command": "node qa/student-attachments.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    },
+    {
+      "number": 34,
+      "command": "node qa/workflow-extensions.mjs",
+      "result": "passed",
+      "evidence": "e2e-remainder.log"
+    }
+  ]
+}

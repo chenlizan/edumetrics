@@ -1,0 +1,126 @@
+[
+  {
+    "mode": "live",
+    "width": 1672,
+    "layout": {
+      "panels": [
+        {
+          "y": 657.296875,
+          "x": 231,
+          "width": 538
+        },
+        {
+          "y": 657.296875,
+          "x": 780.796875,
+          "width": 441
+        }
+      ],
+      "tables": [
+        {
+          "width": 508,
+          "content": 508
+        },
+        {
+          "width": 411,
+          "content": 411
+        }
+      ],
+      "overlappingActions": 0,
+      "pageWidth": 1657
+    },
+    "checks": "identity/nonblank/overlay/console/screenshot/more/direct-view/read-only/detail-edit/direct-edit/counts/ellipsis passed"
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "layout": {
+      "panels": [
+        {
+          "y": 624.5,
+          "x": 231,
+          "width": 381
+        },
+        {
+          "y": 624.5,
+          "x": 624.375,
+          "width": 381
+        }
+      ],
+      "tables": [
+        {
+          "width": 351,
+          "content": 351
+        },
+        {
+          "width": 351,
+          "content": 351
+        }
+      ],
+      "overlappingActions": 0,
+      "pageWidth": 1351
+    },
+    "checks": "identity/nonblank/overlay/console/screenshot/more/direct-view/read-only/detail-edit/direct-edit/counts/ellipsis passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "layout": {
+      "panels": [
+        {
+          "y": 657.296875,
+          "x": 231,
+          "width": 538
+        },
+        {
+          "y": 657.296875,
+          "x": 780.796875,
+          "width": 441
+        }
+      ],
+      "tables": [
+        {
+          "width": 508,
+          "content": 508
+        },
+        {
+          "width": 411,
+          "content": 411
+        }
+      ],
+      "overlappingActions": 0,
+      "pageWidth": 1657
+    },
+    "checks": "identity/nonblank/overlay/console/screenshot/more/direct-view/read-only/detail-edit/direct-edit/counts/ellipsis passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "layout": {
+      "panels": [
+        {
+          "y": 624.5,
+          "x": 231,
+          "width": 381
+        },
+        {
+          "y": 624.5,
+          "x": 624.375,
+          "width": 381
+        }
+      ],
+      "tables": [
+        {
+          "width": 351,
+          "content": 351
+        },
+        {
+          "width": 351,
+          "content": 351
+        }
+      ],
+      "overlappingActions": 0,
+      "pageWidth": 1351
+    },
+    "checks": "identity/nonblank/overlay/console/screenshot/more/direct-view/read-only/detail-edit/direct-edit/counts/ellipsis passed"
+  }
+]

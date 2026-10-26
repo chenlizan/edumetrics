@@ -1,0 +1,17 @@
+/* Shared bureau chrome: route-specific styles must not resize the application frame. */
+html:has(.app.role-app.role-bureau){scrollbar-gutter:stable}
+.app.role-app.role-bureau{--sidebar:216px;--header:56px!important}
+.app.role-app.role-bureau>.app-header{position:fixed;inset:0 0 auto;height:56px!important;gap:18px;padding:0 24px}
+.app.role-app.role-bureau .brand{font-size:24px;gap:12px}
+.app.role-app.role-bureau .brand img{width:37px;height:37px}
+.app.role-app.role-bureau>.sidebar{width:var(--sidebar);top:56px!important}
+.app.role-app.role-bureau>.sidebar nav{padding:10px 9px}
+.app.role-app.role-bureau>.sidebar a{height:46px;margin-bottom:5px;padding:0 16px;gap:18px;font-size:16px;font-weight:700}
+.app.role-app.role-bureau>.sidebar a>svg{width:24px;height:24px}
+.app.role-app.role-bureau>main{margin-left:var(--sidebar);padding:72px 18px 18px 12px!important}
+@media(max-width:1450px){
+ .app.role-app.role-bureau{--sidebar:185px}
+ .app.role-app.role-bureau>.app-header{gap:13px;padding:0 17px}
+ .app.role-app.role-bureau .brand{font-size:21px;gap:9px}
+ .app.role-app.role-bureau>.sidebar a{font-size:14px;gap:12px}
+}

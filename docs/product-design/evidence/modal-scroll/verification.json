@@ -1,0 +1,82 @@
+{
+  "base": "http://localhost:5173",
+  "browser": "Chrome / Playwright (Browser plugin not available)",
+  "results": [
+    {
+      "mode": "default",
+      "width": 1366,
+      "initial": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "heading": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "checks": "header, footer, backdrop, school scroll, form scroll, top/bottom edges, opening position/layout, cancel restore, reopen, Escape restore, shared catalogue/form dialog replacement, console and overlay passed"
+    },
+    {
+      "mode": "default",
+      "width": 1672,
+      "initial": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "heading": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "checks": "header, footer, backdrop, school scroll, form scroll, top/bottom edges, opening position/layout, cancel restore, reopen, Escape restore, shared catalogue/form dialog replacement, console and overlay passed"
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "initial": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "heading": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "checks": "header, footer, backdrop, school scroll, form scroll, top/bottom edges, opening position/layout, cancel restore, reopen, Escape restore, shared catalogue/form dialog replacement, console and overlay passed"
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "initial": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "heading": {
+        "windowY": 120,
+        "body": 0,
+        "schools": 0,
+        "htmlOverflow": "hidden",
+        "bodyOverflow": "hidden"
+      },
+      "checks": "header, footer, backdrop, school scroll, form scroll, top/bottom edges, opening position/layout, cancel restore, reopen, Escape restore, shared catalogue/form dialog replacement, console and overlay passed"
+    }
+  ]
+}

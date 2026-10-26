@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-26",
+  "feature": "学校端班级监测 → 日常管理",
+  "status": "passed",
+  "ports": {
+    "frontend": 5173,
+    "api": 8000
+  },
+  "desktopOnly": true,
+  "viewports": [
+    [
+      1672,
+      941
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "modes": [
+    "prototype",
+    "live"
+  ],
+  "build": {
+    "passed": true,
+    "log": "frontend.log"
+  },
+  "frontend": {
+    "passed": 35,
+    "failed": 0,
+    "log": "frontend.log"
+  },
+  "backend": {
+    "passed": 214,
+    "failed": 0,
+    "log": "backend-full.log"
+  },
+  "backendTargeted": {
+    "passed": 31,
+    "failed": 0,
+    "log": "backend-targeted.log"
+  },
+  "browser": {
+    "passed": 6,
+    "log": "browser.log",
+    "checks": "checks.json",
+    "runner": "Project Playwright + Chrome; Browser plugin not available"
+  },
+  "fullE2E": {
+    "scripts": 33,
+    "status": "passed",
+    "log": "e2e-full.log",
+    "exitCode": 0
+  },
+  "permissions": {
+    "school": "本校只读查询、汇总和CSV导出",
+    "teacher": "维护负责班级，同源数据",
+    "schoolWrites": "403",
+    "otherRolesOnSchoolRoutes": "403",
+    "crossSchool": "404"
+  },
+  "migration": {
+    "newMigration": false,
+    "head": "t15c8bfa310d"
+  },
+  "limitations": [
+    "学校编辑／补录／校正未开放",
+    "维护历史仅资料、分组和座位配置",
+    "历史按当前名册回看",
+    "成长任务提交率不代表全部学科作业",
+    "未验收Safari、Firefox、生产负载与正式部署"
+  ],
+  "fixtureCleanup": {
+    "teacherqaRemaining": 0
+  }
+}

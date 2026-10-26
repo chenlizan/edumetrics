@@ -1,0 +1,352 @@
+{
+  "date": "2026-10-10",
+  "base": "http://localhost:5173",
+  "browser": "Playwright + Google Chrome",
+  "browserPlugin": "not available",
+  "checks": [
+    {
+      "label": "prototype/bureau/waves",
+      "url": "http://localhost:5173/#bureau/waves",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "selects": [
+        {
+          "label": "筛选学年",
+          "width": 141,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选类型",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选状态",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选学段",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "日程学年",
+          "width": 141,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        }
+      ]
+    },
+    {
+      "label": "prototype/bureau/waves",
+      "url": "http://localhost:5173/#bureau/waves",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "selects": [
+        {
+          "label": "筛选学年",
+          "width": 141,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选类型",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选状态",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "筛选学段",
+          "width": 125,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        },
+        {
+          "label": "日程学年",
+          "width": 141,
+          "height": 36,
+          "appearance": "auto",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "10px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": false
+        }
+      ]
+    },
+    {
+      "label": "prototype/bureau/dashboard",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "selects": [
+        {
+          "label": "学段",
+          "width": 125.453125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "年级",
+          "width": 125.453125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "学校",
+          "width": 125.453125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "波次",
+          "width": 204.1875,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "指标主题",
+          "width": 101.453125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        }
+      ]
+    },
+    {
+      "label": "prototype/bureau/dashboard",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "selects": [
+        {
+          "label": "学段",
+          "width": 157.265625,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "年级",
+          "width": 157.28125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "学校",
+          "width": 157.28125,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "波次",
+          "width": 254.90625,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        },
+        {
+          "label": "指标主题",
+          "width": 131.265625,
+          "height": 34,
+          "appearance": "none",
+          "image": "none",
+          "position": "0% 0%",
+          "size": "auto",
+          "repeat": "repeat",
+          "padding": "31px",
+          "multiple": false,
+          "listSize": 0,
+          "disabled": false,
+          "overlay": true
+        }
+      ]
+    },
+    {
+      "label": "prototype/bureau/console",
+      "passed": true
+    }
+  ]
+}

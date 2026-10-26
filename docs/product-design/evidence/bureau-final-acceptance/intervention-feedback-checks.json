@@ -1,0 +1,218 @@
+[
+  {
+    "mode": "prototype",
+    "viewport": [
+      1672,
+      941
+    ],
+    "dims": {
+      "docWidth": 1657,
+      "width": 1672,
+      "brokenImages": 0,
+      "charts": 2,
+      "rows": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "cellStyles": [
+        {
+          "s": ".if-roster td",
+          "h": 33,
+          "padding": "6px 4px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        },
+        {
+          "s": ".if-roster td button",
+          "h": 18,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        },
+        {
+          "s": ".if-roster td input",
+          "h": 13,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        }
+      ]
+    }
+  },
+  {
+    "mode": "prototype",
+    "viewport": [
+      1366,
+      900
+    ],
+    "dims": {
+      "docWidth": 1351,
+      "width": 1366,
+      "brokenImages": 0,
+      "charts": 2,
+      "rows": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "cellStyles": [
+        {
+          "s": ".if-roster td",
+          "h": 32,
+          "padding": "4px 2px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        },
+        {
+          "s": ".if-roster td button",
+          "h": 15,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        },
+        {
+          "s": ".if-roster td input",
+          "h": 13,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        }
+      ]
+    }
+  },
+  {
+    "mode": "prototype",
+    "interactions": [
+      "三层列表/筛选/分页",
+      "勾选CSV/报告HTML",
+      "班级完整状态机/退回",
+      "行动/409保留输入/刷新",
+      "人工评估/历史快照/典型案例",
+      "学生和学校方案",
+      "空态/503重试",
+      "MySQL并发创建/行动冲突"
+    ],
+    "passed": true
+  },
+  {
+    "mode": "live",
+    "viewport": [
+      1672,
+      941
+    ],
+    "dims": {
+      "docWidth": 1657,
+      "width": 1672,
+      "brokenImages": 0,
+      "charts": 2,
+      "rows": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "cellStyles": [
+        {
+          "s": ".if-roster td",
+          "h": 33,
+          "padding": "6px 4px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        },
+        {
+          "s": ".if-roster td button",
+          "h": 18,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        },
+        {
+          "s": ".if-roster td input",
+          "h": 13,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "18px"
+        }
+      ]
+    }
+  },
+  {
+    "mode": "live",
+    "viewport": [
+      1366,
+      900
+    ],
+    "dims": {
+      "docWidth": 1351,
+      "width": 1366,
+      "brokenImages": 0,
+      "charts": 2,
+      "rows": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "cellStyles": [
+        {
+          "s": ".if-roster td",
+          "h": 32,
+          "padding": "4px 2px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        },
+        {
+          "s": ".if-roster td button",
+          "h": 15,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        },
+        {
+          "s": ".if-roster td input",
+          "h": 13,
+          "padding": "0px",
+          "minHeight": "0px",
+          "lineHeight": "15px"
+        }
+      ]
+    }
+  },
+  {
+    "mode": "live",
+    "interactions": [
+      "三层列表/筛选/分页",
+      "勾选CSV/报告HTML",
+      "班级完整状态机/退回",
+      "行动/409保留输入/刷新",
+      "人工评估/历史快照/典型案例",
+      "学生和学校方案",
+      "空态/503重试",
+      "MySQL并发创建/行动冲突"
+    ],
+    "passed": true
+  }
+]

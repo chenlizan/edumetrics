@@ -1,0 +1,224 @@
+
+> edumetrics@1.0.0 test
+> node --experimental-strip-types --test src/services/*.test.ts
+
+TAP version 13
+# Subtest: filters combine school, risk and keyword without modifying records
+ok 1 - filters combine school, risk and keyword without modifying records
+  ---
+  duration_ms: 1.119625
+  type: 'test'
+  ...
+# Subtest: mock service creates, updates and isolates returned data
+ok 2 - mock service creates, updates and isolates returned data
+  ---
+  duration_ms: 608.887334
+  type: 'test'
+  ...
+# Subtest: CSV handles commas, quotes, Chinese, and spreadsheet formulas
+ok 3 - CSV handles commas, quotes, Chinese, and spreadsheet formulas
+  ---
+  duration_ms: 0.326125
+  type: 'test'
+  ...
+# Subtest: overview aggregates exactly the filtered cohort, including empty results
+ok 4 - overview aggregates exactly the filtered cohort, including empty results
+  ---
+  duration_ms: 283.077792
+  type: 'test'
+  ...
+# Subtest: indicator direction, zero baseline, unchanged values and contradictory outcomes
+ok 5 - indicator direction, zero baseline, unchanged values and contradictory outcomes
+  ---
+  duration_ms: 136.695375
+  type: 'test'
+  ...
+# Subtest: intervention requires evidence and valid ordered transitions, logs review and closure
+ok 6 - intervention requires evidence and valid ordered transitions, logs review and closure
+  ---
+  duration_ms: 1228.42175
+  type: 'test'
+  ...
+# Subtest: authentication rejects incorrect credentials, restores canonical identity and clears logout
+ok 7 - authentication rejects incorrect credentials, restores canonical identity and clears logout
+  ---
+  duration_ms: 2.737209
+  type: 'test'
+  ...
+# Subtest: all roles have stable and isolated data scopes, filters cannot widen access
+ok 8 - all roles have stable and isolated data scopes, filters cannot widen access
+  ---
+  duration_ms: 168.949583
+  type: 'test'
+  ...
+# Subtest: overview cards, roster and related resources use the same combined cohort filters
+ok 9 - overview cards, roster and related resources use the same combined cohort filters
+  ---
+  duration_ms: 35.677375
+  type: 'test'
+  ...
+# Subtest: teacher report submission, school return, resubmission, approval and aggregate commit link across accounts
+ok 10 - teacher report submission, school return, resubmission, approval and aggregate commit link across accounts
+  ---
+  duration_ms: 80.611625
+  type: 'test'
+  ...
+# Subtest: bureau publishes collection task to school and teacher through the existing data service
+ok 11 - bureau publishes collection task to school and teacher through the existing data service
+  ---
+  duration_ms: 146.70175
+  type: 'test'
+  ...
+# Subtest: growth task publication, student submission, teacher review and return preserve academic scores
+ok 12 - growth task publication, student submission, teacher review and return preserve academic scores
+  ---
+  duration_ms: 51.628542
+  type: 'test'
+  ...
+# Subtest: case workflow enforces teacher/school separation, notes, ordered review and closure
+ok 13 - case workflow enforces teacher/school separation, notes, ordered review and closure
+  ---
+  duration_ms: 202.135376
+  type: 'test'
+  ...
+# Subtest: student/teacher feedback shares threads, read status and parent conversations remain isolated
+ok 14 - student/teacher feedback shares threads, read status and parent conversations remain isolated
+  ---
+  duration_ms: 40.819625
+  type: 'test'
+  ...
+# Subtest: local persistence survives reconciliation and reset restores all role datasets
+ok 15 - local persistence survives reconciliation and reset restores all role datasets
+  ---
+  duration_ms: 43.736
+  type: 'test'
+  ...
+# Subtest: scoped exports contain only permitted students and escape spreadsheet formulas
+ok 16 - scoped exports contain only permitted students and escape spreadsheet formulas
+  ---
+  duration_ms: 13.9045
+  type: 'test'
+  ...
+# Subtest: class filter retains class metrics and completed task progress is 100 percent
+ok 17 - class filter retains class metrics and completed task progress is 100 percent
+  ---
+  duration_ms: 14.51125
+  type: 'test'
+  ...
+# Subtest: corrupt persisted data recovers to the seed and zero/missing comparisons are explicit
+ok 18 - corrupt persisted data recovers to the seed and zero/missing comparisons are explicit
+  ---
+  duration_ms: 17.8855
+  type: 'test'
+  ...
+# Subtest: missing numeric values preserve dimension positions and do not become zero scores
+ok 19 - missing numeric values preserve dimension positions and do not become zero scores
+  ---
+  duration_ms: 0.177291
+  type: 'test'
+  ...
+# Subtest: bureau comparisons deduplicate schools/classes and student edits share the domain data
+ok 20 - bureau comparisons deduplicate schools/classes and student edits share the domain data
+  ---
+  duration_ms: 653.256292
+  type: 'test'
+  ...
+# Subtest: school cohort filters retain collection tasks targeted at the whole school
+ok 21 - school cohort filters retain collection tasks targeted at the whole school
+  ---
+  duration_ms: 18.14125
+  type: 'test'
+  ...
+# Subtest: school and class edits preserve stable IDs and propagate labels across role data
+ok 22 - school and class edits preserve stable IDs and propagate labels across role data
+  ---
+  duration_ms: 160.84625
+  type: 'test'
+  ...
+# Subtest: settings and legacy accounts share both modes without granting teacher/student access
+ok 23 - settings and legacy accounts share both modes without granting teacher/student access
+  ---
+  duration_ms: 2.075375
+  type: 'test'
+  ...
+# Subtest: indicator management stays bureau-only and scoped results are shared in both modes
+ok 24 - indicator management stays bureau-only and scoped results are shared in both modes
+  ---
+  duration_ms: 0.4415
+  type: 'test'
+  ...
+# Subtest: real collection is shared for bureau school teacher and denied to students in both modes
+ok 25 - real collection is shared for bureau school teacher and denied to students in both modes
+  ---
+  duration_ms: 0.122416
+  type: 'test'
+  ...
+# Subtest: bureau analysis resolves in both modes and rejects other role paths
+ok 26 - bureau analysis resolves in both modes and rejects other role paths
+  ---
+  duration_ms: 0.148792
+  type: 'test'
+  ...
+# Subtest: data governance is bureau-only with one menu entry in both modes
+ok 27 - data governance is bureau-only with one menu entry in both modes
+  ---
+  duration_ms: 0.390583
+  type: 'test'
+  ...
+# Subtest: teacher resource queries find Wang Li and summary/export share filtered rows without pupil dependencies
+ok 28 - teacher resource queries find Wang Li and summary/export share filtered rows without pupil dependencies
+  ---
+  duration_ms: 22.811542
+  type: 'test'
+  ...
+# Subtest: student current and previous values match cards, personal trends, dimensions and academic history
+ok 29 - student current and previous values match cards, personal trends, dimensions and academic history
+  ---
+  duration_ms: 17.110917
+  type: 'test'
+  ...
+# Subtest: missing assessment values retain positions, changes and averages never turn missing into zero
+ok 30 - missing assessment values retain positions, changes and averages never turn missing into zero
+  ---
+  duration_ms: 0.203833
+  type: 'test'
+  ...
+# Subtest: task overdue boundaries, sorting, buckets and summary follow the same filtered task IDs
+ok 31 - task overdue boundaries, sorting, buckets and summary follow the same filtered task IDs
+  ---
+  duration_ms: 5.077625
+  type: 'test'
+  ...
+# Subtest: resource summaries count relevant entities and missing coverage is explicit
+ok 32 - resource summaries count relevant entities and missing coverage is explicit
+  ---
+  duration_ms: 21.592958
+  type: 'test'
+  ...
+# Subtest: v2 migration keeps submissions, case logs, messages, sequence and old storage while adding history
+ok 33 - v2 migration keeps submissions, case logs, messages, sequence and old storage while adding history
+  ---
+  duration_ms: 70.929083
+  type: 'test'
+  ...
+# Subtest: history remains unchanged by task completion and growth review
+ok 34 - history remains unchanged by task completion and growth review
+  ---
+  duration_ms: 31.637208
+  type: 'test'
+  ...
+# Subtest: stored monitoring history overrides stale compatibility fields in all service read views
+ok 35 - stored monitoring history overrides stale compatibility fields in all service read views
+  ---
+  duration_ms: 145.851625
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2408.559625

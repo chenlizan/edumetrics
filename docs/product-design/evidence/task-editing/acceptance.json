@@ -1,0 +1,51 @@
+{
+  "at": "2026-10-26T00:55:26.574824+00:00",
+  "frontendPort": 5173,
+  "apiPort": 8000,
+  "migration": "r13a4d9e621b",
+  "backend": {
+    "tests": 175,
+    "exitCode": 0,
+    "log": "backend-full.log"
+  },
+  "frontend": {
+    "tests": 35,
+    "build": "passed",
+    "exitCode": 0,
+    "log": "frontend.log"
+  },
+  "browser": {
+    "checks": 8,
+    "modes": [
+      "prototype",
+      "live"
+    ],
+    "viewports": [
+      [
+        1672,
+        941
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "log": "checks.json",
+    "visualReview": "Editor spacing, primary actions, before/after history and overflow checked"
+  },
+  "e2e": {
+    "scripts": 28,
+    "exitCode": 0,
+    "singleFullCommand": true,
+    "log": "e2e-full.log"
+  },
+  "cleanup": {
+    "remainingTeacherQaUsers": 0
+  },
+  "remaining": [
+    "Batch review/edit",
+    "Automatic change notifications",
+    "Management UI for history (authorized API available)",
+    "History rollback"
+  ]
+}

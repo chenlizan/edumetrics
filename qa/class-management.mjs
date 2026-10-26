@@ -1,0 +1,88 @@
+import assert from 'node:assert/strict';
+import {randomUUID} from 'node:crypto';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {chromium} from 'playwright';
+import {base,python,createTeacherFixture,teacherContext,cleanupTeacherFixture} from './helpers/teacher-fixture.mjs';
+// Browser plugin not available. Flow: class -> edit profile/groups/seats -> save -> roster/export/history.
+const dir='docs/product-design/evidence/class-management';mkdirSync(dir,{recursive:true});
+const f=createTeacherFixture(),checks=[],errors=[],cid=f.classes[0],root='/api/v1/class-management/';
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_BIN||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+let active;
+const capture=async(p,name)=>{await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${dir}/${name}.png`,animations:'disabled'});};
+const attach=p=>{p.setDefaultTimeout(15000);p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource.*(?:503|409)/.test(m.text()))errors.push(m.text());});};
+const state=async c=>await(await c.request.get(base+root+cid)).json();
+const payload=(s,value)=>({expectedVersion:s.version,rosterToken:s.rosterToken,reason:'真实验收',requestId:randomUUID(),...value});
+const save=async(c,kind,data)=>c.request.put(base+root+cid+'/'+kind,{data});
+try{
+ const context=await teacherContext(browser,f),p=await context.newPage();active=p;attach(p);
+ const initial=await state(context);
+ const original=await(await context.request.get(base+'/api/v1/teacher-classes?classId='+cid)).json();
+ const same=payload(initial,{profile:{motto:'并发幂等验证',description:'',foundedOn:null}});
+ const duplicates=await Promise.all([save(context,'profile',same),save(context,'profile',same)]);
+ assert.deepEqual(duplicates.map(r=>r.status()),[200,200]);assert.equal((await state(context)).version,1);
+ const current=await state(context);
+ const races=await Promise.all(['甲','乙'].map(motto=>save(context,'profile',payload(current,{profile:{motto,description:'',foundedOn:null}}))));
+ assert.deepEqual(races.map(r=>r.status()).sort(),[200,409]);
+ assert.equal((await(await context.request.get(base+root+cid+'/events')).json()).total,2);
+ checks.push('MySQL same-request concurrent idempotency and competing versions 200/409');
+ await p.goto(base+'/#teacher/classes');await p.locator('.tc-profile').getByRole('button',{name:'编辑',exact:true}).waitFor();
+ await p.locator('.tc-profile').getByRole('button',{name:'编辑',exact:true}).click();
+ await p.getByLabel('建班日期',{exact:true}).fill('2024-09-01');await p.getByLabel('班级口号',{exact:true}).fill('笃行致远 · 一起成长');
+ await p.getByLabel('班级简介',{exact:true}).fill('团结互助，勤学善思。<script>window.classLeak=1</script>');await p.getByLabel('变更说明',{exact:true}).fill('登记本学期班级资料');
+ const profileUrl='**/api/v1/class-management/'+cid+'/profile';
+ await p.route(profileUrl,async route=>{await route.fetch();await route.fulfill({status:503,json:{detail:'模拟保存响应丢失'}});});
+ await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('alert').filter({hasText:'模拟保存响应丢失'}).waitFor();
+ assert.equal(await p.getByLabel('班级口号',{exact:true}).inputValue(),'笃行致远 · 一起成长');await p.getByRole('button',{name:'重试原提交',exact:true}).waitFor();await capture(p,'profile-retry');
+ await p.unroute(profileUrl);await p.getByRole('button',{name:'重试原提交',exact:true}).click();await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByText('班级配置已保存，名册与概览已更新。',{exact:true}).waitFor();
+ assert.equal((await state(context)).version,3);assert.equal(await p.evaluate(()=>window.classLeak),undefined);
+ await p.getByRole('button',{name:'调整分组',exact:true}).first().click();
+ await p.getByRole('button',{name:'新增小组',exact:true}).click();await p.getByLabel('第1组名称',{exact:true}).fill('探索组');await p.getByRole('button',{name:'新增小组',exact:true}).click();await p.getByLabel('第2组名称',{exact:true}).fill('探索组');
+ await p.getByLabel('变更说明',{exact:true}).fill('建立学习小组');await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('alert').filter({hasText:'小组名称不能为空或重复'}).waitFor();await p.getByLabel('第2组名称',{exact:true}).fill('协作组');
+ await p.getByLabel('选择学生0-00',{exact:true}).check();await p.getByLabel('选择学生0-01',{exact:true}).check();const groupOne=await p.getByLabel('批量分配至',{exact:true}).locator('option').nth(1).getAttribute('value');
+ await p.getByLabel('批量分配至',{exact:true}).selectOption(groupOne);await p.getByRole('button',{name:'应用到已选 2 人',exact:true}).click();
+ const groupTwo=await p.getByLabel('学生0-02的学习小组',{exact:true}).locator('option').nth(2).getAttribute('value');await p.getByLabel('学生0-02的学习小组',{exact:true}).selectOption(groupTwo);
+ await capture(p,'groups-editor');await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('dialog').waitFor({state:'hidden'});
+ await p.getByLabel('学习分组',{exact:true}).selectOption(groupOne);await p.waitForFunction(()=>document.querySelectorAll('.tc-roster tbody tr').length===2);
+ assert.equal((await(await context.request.get(base+'/api/v1/teacher-classes/students?classId='+cid+'&groupId=ungrouped')).json()).total,9);
+ const [download]=await Promise.all([p.waitForEvent('download'),p.getByRole('button',{name:/导出名单/}).click()]);await download.saveAs(dir+'/group-roster.csv');
+ await p.getByRole('button',{name:'重置',exact:true}).click();await p.getByRole('button',{name:'编辑座位',exact:true}).click();
+ await p.getByLabel('座位排数',{exact:true}).selectOption('2');await p.getByLabel('每排列数',{exact:true}).selectOption('3');
+ await p.getByLabel('学生0-00的座位',{exact:true}).selectOption('1/1');await p.getByLabel('学生0-01的座位',{exact:true}).selectOption('2/3');
+ assert.equal(await p.getByLabel('学生0-02的座位',{exact:true}).locator('option[value="1/1"]').isDisabled(),true);
+ p.once('dialog',d=>d.dismiss());await p.getByLabel('座位排数',{exact:true}).selectOption('1');assert.equal(await p.getByLabel('座位排数',{exact:true}).inputValue(),'2');
+ p.once('dialog',d=>d.accept());await p.getByLabel('座位排数',{exact:true}).selectOption('1');assert.equal(await p.getByLabel('学生0-01的座位',{exact:true}).inputValue(),'');
+ await p.getByLabel('座位排数',{exact:true}).selectOption('2');await p.getByLabel('学生0-01的座位',{exact:true}).selectOption('2/3');await p.getByLabel('变更说明',{exact:true}).fill('设置两排三列座位，保留未安排学生');await capture(p,'seats-editor');await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('dialog').waitFor({state:'hidden'});
+ const afterSeats=await state(context);assert.equal(afterSeats.seats.assignments.length,2);
+ await p.getByRole('button',{name:'查看学生0-01',exact:true}).click();await p.getByRole('dialog').getByText('2排3座',{exact:true}).waitFor();await p.keyboard.press('Escape');
+ // Two teachers share one configuration. The editor must preserve a conflicting draft.
+ await p.locator('.tc-profile').getByRole('button',{name:'编辑',exact:true}).click();await p.getByLabel('班级口号',{exact:true}).fill('本地草稿：每日进步');await p.getByLabel('变更说明',{exact:true}).fill('补充班级口号');
+ await save(context,'profile',payload(afterSeats,{profile:{...afterSeats.profile,motto:'另一窗口已修改'}}));
+ await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('button',{name:'保留我的修改并合并最新名册',exact:true}).waitFor();assert.equal(await p.getByLabel('班级口号',{exact:true}).inputValue(),'本地草稿：每日进步');await p.getByText('查看服务器最新内容',{exact:true}).click();await capture(p,'version-conflict');
+ await p.getByRole('button',{name:'保留我的修改并合并最新名册',exact:true}).click();await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('dialog').waitFor({state:'hidden'});
+ // Roster changes while editing also require explicit reconciliation.
+ await p.getByRole('button',{name:'调整分组',exact:true}).first().click();await p.getByLabel('变更说明',{exact:true}).fill('名册变更后调整');
+ python(`from app.db import SessionLocal;from app.models import Student;db=SessionLocal();db.get(Student,'${f.own[1]}').class_id='${f.classes[1]}';db.commit()`);
+ await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('button',{name:'保留我的修改并合并最新名册',exact:true}).waitFor();await p.getByRole('button',{name:'保留我的修改并合并最新名册',exact:true}).click();assert.equal(await p.getByLabel('学生0-01的学习小组',{exact:true}).count(),0);
+ await p.getByRole('button',{name:'保存修改',exact:true}).click();await p.getByRole('dialog').waitFor({state:'hidden'});
+ const reconciled=await state(context);assert.equal(reconciled.seats.assignments.length,1);assert.equal(reconciled.groups[0].studentIds.length,1);
+ python(`from app.db import SessionLocal;from app.models import Student;db=SessionLocal();db.get(Student,'${f.own[1]}').class_id='${cid}';db.commit()`);
+ checks.push('Profile/groups/seats UI, duplicate-name validation, batch grouping, occupied-seat blocking, shrink confirmation, CSV, detail, lost-response retry, version and roster conflict draft preservation');
+ for(const mode of ['prototype','live'])for(const width of [1672,1366]){
+  const c=await teacherContext(browser,f,width),page=await c.newPage();active=page;attach(page);await page.goto(`${base}/${mode==='live'?'?mode=live':''}#teacher/classes`);await page.locator('.cm-seat-summary').waitFor();
+  assert.equal(await page.title(),'学生发展监测与评价平台');assert.match(page.url(),/#teacher\/classes/);assert.equal(await page.locator('h1').innerText(),'班级管理');assert.equal(await page.locator('vite-error-overlay').count(),0);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  assert.equal(await page.locator('.tc-quick').evaluate(el=>[...el.querySelectorAll('button')].every(b=>b.getBoundingClientRect().bottom<=el.getBoundingClientRect().bottom-4)),true,'quick actions fit panel');
+  await capture(page,`${mode}-${width}`);
+  const fixed=await(await c.request.get(base+'/api/v1/teacher-classes?classId='+cid)).json();assert.equal(fixed.summary.average,original.summary.average);
+  await page.getByLabel('学年',{exact:true}).selectOption('2024-2025');await page.getByLabel('发展波次',{exact:true}).selectOption(f.waves[1]);await page.locator('.cm-seat-summary').waitFor();assert.match(await page.locator('.tc-profile').innerText(),/本地草稿：每日进步/);
+  await page.getByRole('button',{name:'变更记录',exact:true}).click();await page.locator('.cm-event').first().waitFor();await capture(page,`${mode}-${width}-history`);await page.keyboard.press('Escape');
+  await page.getByRole('button',{name:'编辑座位',exact:true}).click();await page.getByLabel('座位排数',{exact:true}).selectOption('12');await page.getByLabel('每排列数',{exact:true}).selectOption('12');assert.equal(await page.getByRole('dialog').locator('.cm-seat').count(),144);assert.equal(await page.getByRole('dialog').evaluate(el=>el.scrollWidth>el.clientWidth),false);await capture(page,`${mode}-${width}-large-seat-layout`);page.once('dialog',d=>d.accept());await page.keyboard.press('Escape');
+  await page.getByLabel('班级',{exact:true}).selectOption(f.classes[3]);await page.getByText('暂无符合条件的学生',{exact:true}).waitFor();await capture(page,`${mode}-${width}-empty`);
+  for(const id of [f.classes[4],f.outsideClass])assert.equal((await c.request.get(base+root+id)).status(),404);
+  checks.push(`${mode}/${width}: nonblank page, persisted configuration across waves, history, 12x12 layout, empty class, no horizontal overflow`);await c.close();
+ }
+ python(`from app.db import SessionLocal;from app.models import TeacherClass;from sqlalchemy import delete;db=SessionLocal();db.execute(delete(TeacherClass).where(TeacherClass.user_id=='${f.user}'));db.commit()`);
+ assert.equal((await context.request.get(base+root+cid)).status(),404);assert.equal((await context.request.get(base+root+cid+'/events')).status(),404);
+ assert.deepEqual(errors,[]);checks.push('Revoked assignment denies current data and history; no unexpected browser errors');
+ writeFileSync(dir+'/checks.json',JSON.stringify({at:new Date().toISOString(),base,browser:'Chrome/Playwright; Browser plugin not available',checks},null,2));console.log('Class management QA passed',checks.length,'checks');
+}catch(e){if(active)await capture(active,'failure').catch(()=>{});throw e;}finally{await browser.close();cleanupTeacherFixture(f);}

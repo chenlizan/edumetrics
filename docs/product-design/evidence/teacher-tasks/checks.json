@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "key": "tasks",
+      "mode": "prototype",
+      "width": 1672,
+      "dims": {
+        "width": 1672,
+        "scroll": 1657,
+        "broken": 0,
+        "overlay": false
+      },
+      "passed": true
+    },
+    {
+      "key": "tasks",
+      "mode": "prototype",
+      "width": 1366,
+      "dims": {
+        "width": 1366,
+        "scroll": 1351,
+        "broken": 0,
+        "overlay": false
+      },
+      "passed": true
+    },
+    {
+      "key": "tasks",
+      "mode": "live",
+      "width": 1672,
+      "dims": {
+        "width": 1672,
+        "scroll": 1657,
+        "broken": 0,
+        "overlay": false
+      },
+      "passed": true
+    },
+    {
+      "key": "tasks",
+      "mode": "live",
+      "width": 1366,
+      "dims": {
+        "width": 1366,
+        "scroll": 1351,
+        "broken": 0,
+        "overlay": false
+      },
+      "passed": true
+    }
+  ],
+  "realWorkflows": true,
+  "extendedChecks": [
+    "真实任务退回重交通过",
+    "教师干预制定跟踪提交",
+    "并发冲突弹窗刷新保留草稿",
+    "档案建立干预并定位",
+    "分析跳转保留学生及历史波次",
+    "超过200联系人搜索",
+    "超过200消息最新页及上一页",
+    "撤权后会话拒绝访问"
+  ],
+  "browser": "Playwright / Chrome",
+  "frontend": "http://localhost:5173"
+}

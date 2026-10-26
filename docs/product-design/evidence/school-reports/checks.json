@@ -1,0 +1,78 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "dims": {
+      "scroll": 1657,
+      "width": 1672,
+      "overlay": false,
+      "broken": 0
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "旧分析历史互通/双模板生成/低样本/422保留表单",
+      "分页/类型/标题/空态",
+      "HTML/CSV/打印正文及PDF证据",
+      "503重试",
+      "快照不变/本校班级和教育局隔离"
+    ]
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "dims": {
+      "scroll": 1351,
+      "width": 1366,
+      "overlay": false,
+      "broken": 0
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "旧分析历史互通/双模板生成/低样本/422保留表单",
+      "分页/类型/标题/空态",
+      "HTML/CSV/打印正文及PDF证据",
+      "503重试",
+      "快照不变/本校班级和教育局隔离"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "dims": {
+      "scroll": 1657,
+      "width": 1672,
+      "overlay": false,
+      "broken": 0
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "旧分析历史互通/双模板生成/低样本/422保留表单",
+      "分页/类型/标题/空态",
+      "HTML/CSV/打印正文及PDF证据",
+      "503重试",
+      "快照不变/本校班级和教育局隔离"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "dims": {
+      "scroll": 1351,
+      "width": 1366,
+      "overlay": false,
+      "broken": 0
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "旧分析历史互通/双模板生成/低样本/422保留表单",
+      "分页/类型/标题/空态",
+      "HTML/CSV/打印正文及PDF证据",
+      "503重试",
+      "快照不变/本校班级和教育局隔离"
+    ]
+  }
+]

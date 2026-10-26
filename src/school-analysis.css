@@ -1,0 +1,14 @@
+/* Reuse the accepted analysis information hierarchy within the fixed school frame. */
+.school-analysis .ae-filters label{flex:1;min-width:0}
+.school-analysis .ae-filters label:first-child{flex:1.5}
+.school-analysis .ae-filters label:nth-child(5){flex:1.4}
+.school-analysis .ae-tabs [role=tab]{padding:0 16px}
+.school-analysis .ae-chart text{font-size:12px!important}
+.school-analysis .ae-school-table th:nth-child(2){width:22%}
+.school-analysis .ae-school-table th:last-child{width:26%}
+@media(max-width:1450px){
+ .school-analysis .ae-tabs [role=tab]{padding:0 10px}
+ .school-analysis .ae-filters{gap:7px}
+ .school-analysis .ae-filters label{gap:5px}
+ .school-analysis .ae-charts .panel-heading h2{font-size:12px!important}
+}

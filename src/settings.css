@@ -1,0 +1,530 @@
+/* Keep the shared settings shell independent of styles loaded by other modes. */
+.settings-workspace .app-header {
+  position: fixed;
+  inset: 0 0 auto;
+}
+.settings-workspace main {
+  padding-top: 75px;
+  min-height: 100vh;
+}
+.settings-workspace .header-spacer {
+  flex: 1;
+}
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.settings-content > .page-title {
+  margin-bottom: 0;
+}
+.settings-content > .tabs {
+  margin-bottom: 0;
+}
+.settings-content .metrics {
+  margin: 0;
+}
+.settings-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 4px 0 18px;
+}
+.settings-filters > input {
+  min-width: 240px;
+  flex: 1;
+  max-width: 380px;
+}
+.settings-filters input,
+.settings-filters select,
+.settings-form input,
+.settings-form select,
+.settings-picker-search input,
+.settings-password input {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 9px 12px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  min-height: 38px;
+}
+.settings-form input:disabled,
+.settings-form select:disabled {
+  background: #f2f6fc;
+  color: #667f9e;
+}
+.settings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.settings-table th {
+  background: #edf4fc;
+  color: #344e7f;
+  text-align: left;
+  font-weight: 600;
+  padding: 13px 12px;
+  white-space: nowrap;
+}
+.settings-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+.settings-table tbody tr:hover {
+  background: #f8fbff;
+}
+.settings-row-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-width: 180px;
+}
+.settings-row-actions button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #066aff;
+  cursor: pointer;
+  font: inherit;
+  white-space: nowrap;
+}
+.settings-row-actions button:disabled {
+  color: #9cafc7;
+  cursor: default;
+}
+.settings-pager {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 0 0;
+  font-size: 13px;
+  color: #6d82a5;
+}
+.settings-pager > span {
+  margin-right: auto;
+}
+.settings-empty {
+  text-align: center;
+  padding: 42px 18px;
+  color: #7185a3;
+}
+.settings-error {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #cc3348;
+  background: #fff4f5;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+.settings-note {
+  color: #657d9f;
+  background: #f3f8ff;
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+.settings-roles {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.settings-roles article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 22px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.settings-roles h3 {
+  font-size: 16px;
+  margin: 0;
+}
+.settings-roles p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #7084a2;
+  margin: 0;
+  flex: 1;
+}
+.settings-roles b {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0873ff;
+}
+.settings-modal {
+  width: 740px;
+}
+.settings-form {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.settings-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.settings-form label,
+.settings-password {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.settings-password {
+  margin-bottom: 18px;
+}
+.settings-picker {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 12px 14px;
+  margin: 16px 0;
+  min-width: 0;
+}
+.settings-picker legend {
+  padding: 0 6px;
+  color: #344e7f;
+  font-weight: 600;
+}
+.settings-picker-selected {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.settings-picker-selected > span:not(.muted) {
+  background: #edf5ff;
+  color: #126bd7;
+  border-radius: 5px;
+  padding: 4px 9px;
+  display: flex;
+  gap: 9px;
+}
+.settings-picker-selected button {
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font-size: 17px;
+}
+.settings-picker-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.settings-picker-search input {
+  flex: 1;
+  min-width: 0;
+}
+.settings-picker-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  max-height: 210px;
+  overflow: auto;
+}
+.settings-picker-options label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 6px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.settings-picker-options input {
+  min-height: 0;
+  padding: 0;
+  width: 15px;
+  flex-shrink: 0;
+  accent-color: #0675ff;
+}
+.settings-confirm {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-top: 20px;
+}
+.settings-confirm input {
+  accent-color: #0675ff;
+}
+.settings-import-actions {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+.settings-action-code {
+  display: block;
+  color: #8193ad;
+  font-size: 11px;
+  margin-top: 3px;
+}
+.settings-id {
+  max-width: 245px;
+  font-size: 12px;
+  color: #6880a1;
+}
+.settings-detail {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 20px;
+}
+.settings-detail dd {
+  margin: 0;
+}
+.settings-table th:last-child {
+  min-width: 100px;
+}
+@media (max-width: 1400px) {
+  .settings-roles {
+    gap: 12px;
+  }
+  .settings-row-actions {
+    gap: 8px;
+    min-width: 145px;
+  }
+  .settings-table td,
+  .settings-table th {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+/* Compact school-management card follows the system-settings design reference. */
+.school-management-panel {
+  padding: 12px 14px 0;
+  border-radius: 10px;
+  min-width: 0;
+}
+.school-management-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 9px;
+  flex-wrap: wrap;
+}
+.school-management-heading h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.school-management-tools {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.school-section-tabs {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  align-self: stretch;
+  white-space: nowrap;
+}
+.school-section-tabs button {
+  padding: 8px 0;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  font-size: 12px;
+  color: #6d80a3;
+}
+.school-section-tabs button.active {
+  color: #0067ff;
+  border-bottom-color: #0067ff;
+  font-weight: 600;
+}
+.school-section-tabs button:disabled {
+  color: #8c9db6;
+  cursor: not-allowed;
+}
+.school-management-filters {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.school-management-filters select {
+  height: 30px;
+  max-width: 125px;
+  padding: 0 7px;
+  border: 1px solid #dce7f8;
+  border-radius: 5px;
+  color: #4e648d;
+  background: #fff;
+  font-size: 12px;
+}
+.school-management-filters select:disabled {
+  color: #97a5bb;
+  background: #f9fbfe;
+  cursor: not-allowed;
+}
+.school-search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 205px;
+  height: 30px;
+  padding: 0 9px;
+  border: 1px solid #dce7f8;
+  border-radius: 5px;
+  background: #fafdff;
+  color: #819bc5;
+}
+.school-search input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  font-size: 12px;
+  color: #344e7f;
+}
+.school-search input::placeholder {
+  color: #91a4c1;
+}
+.school-search button {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #819bc5;
+}
+.school-management-filters .button.small {
+  height: 30px;
+  min-height: 30px;
+  padding: 0 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.school-management-table {
+  table-layout: fixed;
+}
+.school-management-table .school-col-index {
+  width: 6%;
+}
+.school-management-table .school-col-name {
+  width: 26%;
+}
+.school-management-table .school-col-actions {
+  width: 160px;
+}
+.settings-workspace main .school-management-table th {
+  font-size: 12px;
+  padding: 8px 10px;
+  text-align: left;
+}
+.settings-workspace main .school-management-table td {
+  font-size: 12px;
+  padding: 9px 10px;
+  line-height: 1.45;
+  background: white;
+}
+.school-management-table th:first-child {
+  border-radius: 5px 0 0 0;
+}
+.school-management-table th:last-child {
+  border-radius: 0 5px 0 0;
+}
+.school-management-table td:nth-child(6) {
+  font-variant-numeric: tabular-nums;
+}
+.school-management-table .badge {
+  font-size: 11px;
+  padding: 3px 8px;
+}
+.school-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.school-row-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 12px;
+  color: #0067ff;
+}
+.school-row-actions button:disabled {
+  color: #9eaec5;
+  cursor: not-allowed;
+}
+.school-row-actions i {
+  height: 11px;
+  width: 1px;
+  background: #dee8f5;
+}
+.school-more {
+  position: relative;
+}
+.school-more-menu {
+  position: absolute;
+  right: 0;
+  top: 22px;
+  z-index: 10;
+  min-width: 108px;
+  background: #fff;
+  border: 1px solid #e1eafb;
+  border-radius: 6px;
+  padding: 5px;
+  box-shadow: 0 5px 18px #193d7320;
+}
+.school-more-menu button {
+  padding: 8px;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.school-more-menu button:hover {
+  background: #f0f7ff;
+}
+.school-table-scroll {
+  overflow: visible;
+}
+.school-management-panel .settings-pager {
+  padding: 12px 0;
+  font-size: 12px;
+}
+@media (max-width: 1450px) {
+  .school-management-tools {
+    flex-basis: 100%;
+    justify-content: space-between;
+  }
+  .school-management-heading {
+    gap: 5px;
+  }
+  .school-section-tabs {
+    gap: 16px;
+  }
+  .school-management-filters {
+    gap: 6px;
+  }
+  .school-search {
+    width: 210px;
+  }
+}

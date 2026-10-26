@@ -1,0 +1,31 @@
+{
+  "name": "edumetrics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test src/services/*.test.ts",
+    "test:e2e": "node qa/live-smoke.mjs && node qa/live-workflows.mjs && node qa/indicator-system.mjs && node qa/collection-workflows.mjs && node qa/student-archives.mjs && node qa/analysis-evaluation.mjs && node qa/intervention-feedback.mjs && node qa/data-governance.mjs && node qa/bureau-dashboard.mjs && node qa/school-overview.mjs && node qa/school-class-monitoring.mjs && node qa/school-class-management.mjs && node qa/school-student-archives.mjs && node qa/school-analysis.mjs && node qa/school-intervention.mjs && node qa/school-reports.mjs && node qa/teacher-workbench.mjs && node qa/teacher-classes.mjs && node qa/teacher-modules.mjs && node qa/student-records.mjs && node qa/class-management.mjs && node qa/class-daily.mjs && node qa/class-daily-trend.mjs && node qa/class-homework.mjs && node qa/task-attachments.mjs && node qa/task-editing.mjs && node qa/task-batch-review.mjs && node qa/task-cross-page-review.mjs && node qa/task-review-history.mjs && node qa/task-individual-review.mjs && node qa/student-portal.mjs && node qa/student-development.mjs && node qa/student-attachments.mjs && node qa/workflow-extensions.mjs"
+  },
+  "dependencies": {
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.1.7",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "playwright": "^1.64.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.0",
+    "xlsx": "^0.18.5"
+  }
+}

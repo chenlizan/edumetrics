@@ -1,0 +1,2729 @@
+{
+  "date": "2026-10-09",
+  "origin": "http://localhost:5174",
+  "isolatedFromUserDemo": true,
+  "checks": [
+    {
+      "name": "school-学校总览",
+      "path": "qa/ui-corrections/screenshots/school-学校总览-1672.jpg",
+      "brokenImages": 0,
+      "heading": "学校发展总览",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/overview",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-数据填报",
+      "path": "qa/ui-corrections/screenshots/school-数据填报-1672.jpg",
+      "brokenImages": 0,
+      "heading": "数据填报",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/collection",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-波次管理",
+      "path": "qa/ui-corrections/screenshots/school-波次管理-1672.jpg",
+      "brokenImages": 0,
+      "heading": "波次管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 1
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#school/waves",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-班级监测",
+      "path": "qa/ui-corrections/screenshots/school-班级监测-1672.jpg",
+      "brokenImages": 0,
+      "heading": "班级监测中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 62,
+          "rows": 9
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/classes",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/school-学生成长档案-1672.jpg",
+      "brokenImages": 0,
+      "heading": "学生成长档案",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#school/students",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-分析评价",
+      "path": "qa/ui-corrections/screenshots/school-分析评价-1672.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#school/analysis",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-干预反馈",
+      "path": "qa/ui-corrections/screenshots/school-干预反馈-1672.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 54
+        }
+      ],
+      "url": "http://localhost:5174/#school/intervention",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-报表中心",
+      "path": "qa/ui-corrections/screenshots/school-报表中心-1672.jpg",
+      "brokenImages": 0,
+      "heading": "报表中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#school/reports",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-系统设置",
+      "path": "qa/ui-corrections/screenshots/school-系统设置-1672.jpg",
+      "brokenImages": 0,
+      "heading": "系统设置",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/settings",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "school-学校总览",
+      "path": "qa/ui-corrections/screenshots/school-学校总览-1366.jpg",
+      "brokenImages": 0,
+      "heading": "学校发展总览",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/overview",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-数据填报",
+      "path": "qa/ui-corrections/screenshots/school-数据填报-1366.jpg",
+      "brokenImages": 0,
+      "heading": "数据填报",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/collection",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-波次管理",
+      "path": "qa/ui-corrections/screenshots/school-波次管理-1366.jpg",
+      "brokenImages": 0,
+      "heading": "波次管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 1
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#school/waves",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-班级监测",
+      "path": "qa/ui-corrections/screenshots/school-班级监测-1366.jpg",
+      "brokenImages": 0,
+      "heading": "班级监测中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 62,
+          "rows": 9
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/classes",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/school-学生成长档案-1366.jpg",
+      "brokenImages": 0,
+      "heading": "学生成长档案",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#school/students",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-分析评价",
+      "path": "qa/ui-corrections/screenshots/school-分析评价-1366.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#school/analysis",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-干预反馈",
+      "path": "qa/ui-corrections/screenshots/school-干预反馈-1366.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 54
+        }
+      ],
+      "url": "http://localhost:5174/#school/intervention",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-报表中心",
+      "path": "qa/ui-corrections/screenshots/school-报表中心-1366.jpg",
+      "brokenImages": 0,
+      "heading": "报表中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#school/reports",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "school-系统设置",
+      "path": "qa/ui-corrections/screenshots/school-系统设置-1366.jpg",
+      "brokenImages": 0,
+      "heading": "系统设置",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/settings",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-我的工作台",
+      "path": "qa/ui-corrections/screenshots/teacher-我的工作台-1672.jpg",
+      "brokenImages": 0,
+      "heading": "我的工作台",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/workbench",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-班级管理",
+      "path": "qa/ui-corrections/screenshots/teacher-班级管理-1672.jpg",
+      "brokenImages": 0,
+      "heading": "班级管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 48
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/classes",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/teacher-学生成长档案-1672.jpg",
+      "brokenImages": 0,
+      "heading": "学生成长档案",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/students",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-分析评价",
+      "path": "qa/ui-corrections/screenshots/teacher-分析评价-1672.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/analysis",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-干预反馈",
+      "path": "qa/ui-corrections/screenshots/teacher-干预反馈-1672.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/intervention",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-家校沟通",
+      "path": "qa/ui-corrections/screenshots/teacher-家校沟通-1672.jpg",
+      "brokenImages": 0,
+      "heading": "家校沟通",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [],
+      "url": "http://localhost:5174/#teacher/communication",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-任务中心",
+      "path": "qa/ui-corrections/screenshots/teacher-任务中心-1672.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "teacher-我的工作台",
+      "path": "qa/ui-corrections/screenshots/teacher-我的工作台-1366.jpg",
+      "brokenImages": 0,
+      "heading": "我的工作台",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/workbench",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-班级管理",
+      "path": "qa/ui-corrections/screenshots/teacher-班级管理-1366.jpg",
+      "brokenImages": 0,
+      "heading": "班级管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 48
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/classes",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/teacher-学生成长档案-1366.jpg",
+      "brokenImages": 0,
+      "heading": "学生成长档案",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/students",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-分析评价",
+      "path": "qa/ui-corrections/screenshots/teacher-分析评价-1366.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/analysis",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-干预反馈",
+      "path": "qa/ui-corrections/screenshots/teacher-干预反馈-1366.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/intervention",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-家校沟通",
+      "path": "qa/ui-corrections/screenshots/teacher-家校沟通-1366.jpg",
+      "brokenImages": 0,
+      "heading": "家校沟通",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [],
+      "url": "http://localhost:5174/#teacher/communication",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-任务中心",
+      "path": "qa/ui-corrections/screenshots/teacher-任务中心-1366.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "teacher-pending-drawer",
+      "path": "qa/ui-corrections/screenshots/teacher-pending-drawer-1366.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1366,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40.296875,
+          "rows": 14
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40.296875,
+          "rows": 48
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks?record=submission-growth-task-0-student-6-3",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-我的首页",
+      "path": "qa/ui-corrections/screenshots/student-我的首页-1672.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长总览",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/overview",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-我的成长档案",
+      "path": "qa/ui-corrections/screenshots/student-我的成长档案-1672.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长档案",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/archive",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-学业表现",
+      "path": "qa/ui-corrections/screenshots/student-学业表现-1672.jpg",
+      "brokenImages": 0,
+      "heading": "学业表现",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/academic",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-综合素养",
+      "path": "qa/ui-corrections/screenshots/student-综合素养-1672.jpg",
+      "brokenImages": 0,
+      "heading": "综合素养",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/literacy",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-成长任务",
+      "path": "qa/ui-corrections/screenshots/student-成长任务-1672.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-互动反馈",
+      "path": "qa/ui-corrections/screenshots/student-互动反馈-1672.jpg",
+      "brokenImages": 0,
+      "heading": "互动反馈",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/feedback",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "student-我的首页",
+      "path": "qa/ui-corrections/screenshots/student-我的首页-1366.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长总览",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/overview",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-我的成长档案",
+      "path": "qa/ui-corrections/screenshots/student-我的成长档案-1366.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长档案",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.5,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/archive",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-学业表现",
+      "path": "qa/ui-corrections/screenshots/student-学业表现-1366.jpg",
+      "brokenImages": 0,
+      "heading": "学业表现",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/academic",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-综合素养",
+      "path": "qa/ui-corrections/screenshots/student-综合素养-1366.jpg",
+      "brokenImages": 0,
+      "heading": "综合素养",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/literacy",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-成长任务",
+      "path": "qa/ui-corrections/screenshots/student-成长任务-1366.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "student-互动反馈",
+      "path": "qa/ui-corrections/screenshots/student-互动反馈-1366.jpg",
+      "brokenImages": 0,
+      "heading": "互动反馈",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#student/feedback",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "workflow-school-case",
+      "path": "qa/ui-corrections/screenshots/workflow-school-case-1366.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 245.5,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 60.59375,
+          "rows": 54
+        }
+      ],
+      "url": "http://localhost:5174/#school/intervention",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-首页驾驶舱",
+      "path": "qa/ui-corrections/screenshots/bureau-首页驾驶舱-1672.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生发展监测驾驶舱",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/dashboard",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-数据采集",
+      "path": "qa/ui-corrections/screenshots/bureau-数据采集-1672.jpg",
+      "brokenImages": 0,
+      "heading": "数据采集管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 11
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/collection",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-波次管理",
+      "path": "qa/ui-corrections/screenshots/bureau-波次管理-1672.jpg",
+      "brokenImages": 0,
+      "heading": "波次管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/waves",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-指标体系",
+      "path": "qa/ui-corrections/screenshots/bureau-指标体系-1672.jpg",
+      "brokenImages": 0,
+      "heading": "指标体系管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/indicators",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/bureau-学生成长档案-1672.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生成长档案",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/students",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-分析评价",
+      "path": "qa/ui-corrections/screenshots/bureau-分析评价-1672.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 1
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/analysis",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-干预反馈",
+      "path": "qa/ui-corrections/screenshots/bureau-干预反馈-1672.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-数据治理",
+      "path": "qa/ui-corrections/screenshots/bureau-数据治理-1672.jpg",
+      "brokenImages": 0,
+      "heading": "数据治理中心",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/governance",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-系统设置",
+      "path": "qa/ui-corrections/screenshots/bureau-系统设置-1672.jpg",
+      "brokenImages": 0,
+      "heading": "系统设置",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1657,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 10
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 0
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/settings",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "bureau-首页驾驶舱",
+      "path": "qa/ui-corrections/screenshots/bureau-首页驾驶舱-1366.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生发展监测驾驶舱",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/dashboard",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-数据采集",
+      "path": "qa/ui-corrections/screenshots/bureau-数据采集-1366.jpg",
+      "brokenImages": 0,
+      "heading": "数据采集管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 11
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/collection",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-波次管理",
+      "path": "qa/ui-corrections/screenshots/bureau-波次管理-1366.jpg",
+      "brokenImages": 0,
+      "heading": "波次管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 62,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/waves",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-指标体系",
+      "path": "qa/ui-corrections/screenshots/bureau-指标体系-1366.jpg",
+      "brokenImages": 0,
+      "heading": "指标体系管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/indicators",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-学生成长档案",
+      "path": "qa/ui-corrections/screenshots/bureau-学生成长档案-1366.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生成长档案",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/students",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-分析评价",
+      "path": "qa/ui-corrections/screenshots/bureau-分析评价-1366.jpg",
+      "brokenImages": 0,
+      "heading": "分析评价中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 1
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/analysis",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-干预反馈",
+      "path": "qa/ui-corrections/screenshots/bureau-干预反馈-1366.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-数据治理",
+      "path": "qa/ui-corrections/screenshots/bureau-数据治理-1366.jpg",
+      "brokenImages": 0,
+      "heading": "数据治理中心",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.3671875,
+          "rows": 8
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/governance",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-系统设置",
+      "path": "qa/ui-corrections/screenshots/bureau-系统设置-1366.jpg",
+      "brokenImages": 0,
+      "heading": "系统设置",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1351,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 10
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/settings",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-intervention-drawer",
+      "path": "qa/ui-corrections/screenshots/bureau-intervention-drawer-1366.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1366,
+      "scrollY": 25.5,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.5,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-首页驾驶舱",
+      "path": "qa/ui-corrections/screenshots/bureau-首页驾驶舱-2560.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生发展监测驾驶舱",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2545,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/dashboard",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "bureau-数据采集",
+      "path": "qa/ui-corrections/screenshots/bureau-数据采集-2560.jpg",
+      "brokenImages": 0,
+      "heading": "数据采集管理",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 11
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/collection",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "bureau-干预反馈",
+      "path": "qa/ui-corrections/screenshots/bureau-干预反馈-2560.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "bureau-intervention-detail",
+      "path": "qa/ui-corrections/screenshots/bureau-intervention-detail-2560.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.5,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "bureau-首页驾驶舱",
+      "path": "qa/ui-corrections/screenshots/bureau-首页驾驶舱-3840.jpg",
+      "brokenImages": 0,
+      "heading": "区域学生发展监测驾驶舱",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3825,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 6
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/dashboard",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "bureau-数据采集",
+      "path": "qa/ui-corrections/screenshots/bureau-数据采集-3840.jpg",
+      "brokenImages": 0,
+      "heading": "数据采集管理",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 11
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/collection",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "bureau-干预反馈",
+      "path": "qa/ui-corrections/screenshots/bureau-干预反馈-3840.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "bureau-intervention-detail",
+      "path": "qa/ui-corrections/screenshots/bureau-intervention-detail-3840.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.5,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "school-学校总览",
+      "path": "qa/ui-corrections/screenshots/school-学校总览-2560.jpg",
+      "brokenImages": 0,
+      "heading": "学校发展总览",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2545,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/overview",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "school-数据填报",
+      "path": "qa/ui-corrections/screenshots/school-数据填报-2560.jpg",
+      "brokenImages": 0,
+      "heading": "数据填报",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/collection",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "school-干预反馈",
+      "path": "qa/ui-corrections/screenshots/school-干预反馈-2560.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 54
+        }
+      ],
+      "url": "http://localhost:5174/#school/intervention",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "school-学校总览",
+      "path": "qa/ui-corrections/screenshots/school-学校总览-3840.jpg",
+      "brokenImages": 0,
+      "heading": "学校发展总览",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 5
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        }
+      ],
+      "url": "http://localhost:5174/#school/overview",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "school-数据填报",
+      "path": "qa/ui-corrections/screenshots/school-数据填报-3840.jpg",
+      "brokenImages": 0,
+      "heading": "数据填报",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 3
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 9
+        }
+      ],
+      "url": "http://localhost:5174/#school/collection",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "school-干预反馈",
+      "path": "qa/ui-corrections/screenshots/school-干预反馈-3840.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 54
+        }
+      ],
+      "url": "http://localhost:5174/#school/intervention",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "teacher-我的工作台",
+      "path": "qa/ui-corrections/screenshots/teacher-我的工作台-2560.jpg",
+      "brokenImages": 0,
+      "heading": "我的工作台",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2545,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/workbench",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "teacher-任务中心",
+      "path": "qa/ui-corrections/screenshots/teacher-任务中心-2560.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "teacher-task-detail",
+      "path": "qa/ui-corrections/screenshots/teacher-task-detail-2560.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 48
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "teacher-干预反馈",
+      "path": "qa/ui-corrections/screenshots/teacher-干预反馈-2560.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/intervention",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "teacher-我的工作台",
+      "path": "qa/ui-corrections/screenshots/teacher-我的工作台-3840.jpg",
+      "brokenImages": 0,
+      "heading": "我的工作台",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 4
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/workbench",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "teacher-任务中心",
+      "path": "qa/ui-corrections/screenshots/teacher-任务中心-3840.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "teacher-task-detail",
+      "path": "qa/ui-corrections/screenshots/teacher-task-detail-3840.jpg",
+      "brokenImages": 0,
+      "heading": "任务中心",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 14
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 48
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/tasks",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "teacher-干预反馈",
+      "path": "qa/ui-corrections/screenshots/teacher-干预反馈-3840.jpg",
+      "brokenImages": 0,
+      "heading": "干预反馈",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#teacher/intervention",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "student-我的首页",
+      "path": "qa/ui-corrections/screenshots/student-我的首页-2560.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长总览",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/overview",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "student-成长任务",
+      "path": "qa/ui-corrections/screenshots/student-成长任务-2560.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "student-task-result",
+      "path": "qa/ui-corrections/screenshots/student-task-result-2560.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 1440,
+      "invalidSvg": 0,
+      "scrollWidth": 2560,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 2560,
+      "screenshotSize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "student-我的首页",
+      "path": "qa/ui-corrections/screenshots/student-我的首页-3840.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长总览",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 40,
+          "rows": 6
+        }
+      ],
+      "url": "http://localhost:5174/#student/overview",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "student-成长任务",
+      "path": "qa/ui-corrections/screenshots/student-成长任务-3840.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "student-task-result",
+      "path": "qa/ui-corrections/screenshots/student-task-result-3840.jpg",
+      "brokenImages": 0,
+      "heading": "成长任务",
+      "height": 2160,
+      "invalidSvg": 0,
+      "scrollWidth": 3840,
+      "scrollY": 0,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41,
+          "rows": 8
+        }
+      ],
+      "url": "http://localhost:5174/#student/tasks",
+      "width": 3840,
+      "screenshotSize": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "name": "student-empty-monitoring",
+      "path": "qa/ui-corrections/screenshots/student-empty-monitoring-1366.jpg",
+      "brokenImages": 0,
+      "heading": "我的成长总览",
+      "height": 900,
+      "invalidSvg": 0,
+      "scrollWidth": 1366,
+      "scrollY": 0,
+      "tables": [],
+      "url": "http://localhost:5174/#student/overview",
+      "width": 1366,
+      "screenshotSize": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "bureau-intervention-drawer",
+      "path": "qa/ui-corrections/screenshots/bureau-intervention-drawer-1672.jpg",
+      "brokenImages": 0,
+      "heading": "区域干预反馈闭环管理",
+      "height": 941,
+      "invalidSvg": 0,
+      "scrollWidth": 1672,
+      "scrollY": 7,
+      "tables": [
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 45,
+          "rows": 15
+        },
+        {
+          "fonts": [
+            "14px"
+          ],
+          "minHeight": 41.5,
+          "rows": 2
+        }
+      ],
+      "url": "http://localhost:5174/#bureau/intervention",
+      "width": 1672,
+      "screenshotSize": [
+        1672,
+        941
+      ]
+    }
+  ]
+}

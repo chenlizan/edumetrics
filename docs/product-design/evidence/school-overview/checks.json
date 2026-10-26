@@ -1,0 +1,131 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "dims": {
+      "width": 1672,
+      "scroll": 1657,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 9,
+      "top": [
+        313,
+        313,
+        313
+      ],
+      "middle": [
+        576,
+        576,
+        576
+      ]
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "dims": {
+      "width": 1366,
+      "scroll": 1351,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 9,
+      "top": [
+        313,
+        313,
+        313
+      ],
+      "middle": [
+        576,
+        576,
+        576
+      ]
+    }
+  },
+  {
+    "mode": "prototype",
+    "passed": true,
+    "interactions": [
+      "趋势2/4次",
+      "年级图分页/键盘详情",
+      "关注班级学生分页",
+      "真实分布/热力滚动",
+      "待办分页/详情/真实采集跳转",
+      "任务分类/详情",
+      "低样本/空筛选/重置",
+      "学年/动态8主题/单主题",
+      "503重试"
+    ],
+    "console": []
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "dims": {
+      "width": 1672,
+      "scroll": 1657,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 9,
+      "top": [
+        313,
+        313,
+        313
+      ],
+      "middle": [
+        576,
+        576,
+        576
+      ]
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "dims": {
+      "width": 1366,
+      "scroll": 1351,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 9,
+      "top": [
+        313,
+        313,
+        313
+      ],
+      "middle": [
+        576,
+        576,
+        576
+      ]
+    }
+  },
+  {
+    "mode": "live",
+    "passed": true,
+    "interactions": [
+      "趋势2/4次",
+      "年级图分页/键盘详情",
+      "关注班级学生分页",
+      "真实分布/热力滚动",
+      "待办分页/详情/真实采集跳转",
+      "任务分类/详情",
+      "低样本/空筛选/重置",
+      "学年/动态8主题/单主题",
+      "503重试"
+    ],
+    "console": []
+  },
+  {
+    "longNames": true,
+    "width": 1366
+  },
+  {
+    "initialEmpty": true,
+    "noWave": true,
+    "noRoster": true
+  }
+]

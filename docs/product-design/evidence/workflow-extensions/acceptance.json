@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-26",
+  "scope": [
+    "学生任务提交附件",
+    "学校与教育局教师任务历史页面",
+    "教师干预方案调整与多角色历史查看"
+  ],
+  "status": "implemented; targeted checks passed; all 34 E2E scripts covered in segments; uninterrupted full run not green",
+  "ports": {
+    "frontend": 5173,
+    "api": 8000
+  },
+  "desktopOnly": true,
+  "viewports": [
+    [
+      1672,
+      941
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "modes": [
+    "prototype",
+    "live"
+  ],
+  "build": {
+    "passed": true,
+    "log": "build.log"
+  },
+  "frontend": {
+    "passed": 35,
+    "failed": 0,
+    "log": "frontend.log"
+  },
+  "backend": {
+    "passed": 226,
+    "failed": 0,
+    "log": "backend-full.log"
+  },
+  "backendTargeted": {
+    "passed": 43,
+    "failed": 0,
+    "log": "backend-targeted.log"
+  },
+  "browser": {
+    "checks": 13,
+    "passed": true,
+    "log": "browser.log",
+    "details": "checks.json",
+    "runner": "Playwright + Chrome; Browser plugin not available",
+    "finalRerunLog": "e2e-remainder.log"
+  },
+  "fullE2E": {
+    "scripts": 34,
+    "status": "passed in segments; uninterrupted command failed on an intermittent wait timeout",
+    "singleCommandPassed": false,
+    "lastFullCommandExitCode": 1,
+    "fullCommandLog": "e2e-full.log",
+    "segments": [
+      {
+        "scripts": "1–23",
+        "status": "passed before script 24 timed out",
+        "log": "e2e-third-attempt.log"
+      },
+      {
+        "scripts": "24",
+        "status": "passed on unchanged standalone rerun",
+        "exitCode": 0,
+        "log": "homework-recheck.log"
+      },
+      {
+        "scripts": "25–34",
+        "status": "passed in one continuation command",
+        "exitCode": 0,
+        "log": "e2e-remainder.log"
+      }
+    ],
+    "coverage": "e2e-coverage.json"
+  },
+  "migration": {
+    "head": "u16d9cba421e",
+    "verifiedOnMySQL": true
+  },
+  "permissions": [
+    "学生上传自己的可写提交附件，未提交材料对管理端不可见",
+    "教师审核与管理端历史仅可读授权正式材料，重交不覆盖旧材料",
+    "学校与教育局任务历史只读",
+    "仅负责教师调整已制定／跟踪中的学生个案，学校／教育局只读历史，学生拒绝"
+  ],
+  "limitations": [
+    "早期未保存的提交／审核附件或方案历史不回填",
+    "已正式提交材料保留为历史证据，单提交累计100MiB",
+    "不含学校代改方案、群体方案调整、撤销结案或通知",
+    "不提供文件预览或病毒查杀",
+    "未验收其他浏览器、生产负载及正式部署",
+    "完整连续E2E命令出现既有页面偶发等待超时；原样专项及后续分段通过，根因未确定，未宣称单次全绿"
+  ],
+  "cleanup": {
+    "teacherqaRemaining": 0,
+    "analysisqaRemaining": 2,
+    "note": "Two analysisqa accounts were observed; their ownership by this run was not established, so they were preserved. No claim of globally empty test data."
+  }
+}

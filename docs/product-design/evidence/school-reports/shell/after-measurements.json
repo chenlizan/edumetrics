@@ -1,0 +1,2686 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "overview",
+    "index": 0,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "collection",
+    "index": 1,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "overview",
+    "index": 2,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "waves",
+    "index": 3,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "settings",
+    "index": 4,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "classes",
+    "index": 5,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "students",
+    "index": 6,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "analysis",
+    "index": 7,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "intervention",
+    "index": 8,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "reports",
+    "index": 9,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "overview",
+    "index": 10,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "overview",
+    "index": 0,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "collection",
+    "index": 1,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "overview",
+    "index": 2,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "waves",
+    "index": 3,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "settings",
+    "index": 4,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "classes",
+    "index": 5,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "students",
+    "index": 6,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "analysis",
+    "index": 7,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "intervention",
+    "index": 8,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "reports",
+    "index": 9,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "overview",
+    "index": 10,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "overview",
+    "index": 0,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "collection",
+    "index": 1,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "overview",
+    "index": 2,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "waves",
+    "index": 3,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "settings",
+    "index": 4,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "classes",
+    "index": 5,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "students",
+    "index": 6,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "analysis",
+    "index": 7,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "intervention",
+    "index": 8,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "reports",
+    "index": 9,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "overview",
+    "index": 10,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1657,
+        "height": 56,
+        "font": "14px",
+        "gap": "18px"
+      },
+      "brand": {
+        "x": 24,
+        "y": 9,
+        "width": 313,
+        "height": 37,
+        "font": "24px",
+        "gap": "12px"
+      },
+      "logo": {
+        "x": 24,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "24px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 216,
+        "height": 885,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 197,
+        "height": 46,
+        "font": "16px",
+        "gap": "18px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "16px",
+        "gap": "normal"
+      },
+      "mainX": 216,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1672,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "overview",
+    "index": 0,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "collection",
+    "index": 1,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "overview",
+    "index": 2,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "waves",
+    "index": 3,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "settings",
+    "index": 4,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "classes",
+    "index": 5,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "students",
+    "index": 6,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "analysis",
+    "index": 7,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "intervention",
+    "index": 8,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "reports",
+    "index": 9,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "overview",
+    "index": 10,
+    "dims": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1351,
+        "height": 56,
+        "font": "14px",
+        "gap": "13px"
+      },
+      "brand": {
+        "x": 17,
+        "y": 9,
+        "width": 277,
+        "height": 37,
+        "font": "21px",
+        "gap": "9px"
+      },
+      "logo": {
+        "x": 17,
+        "y": 9,
+        "width": 37,
+        "height": 37,
+        "font": "21px",
+        "gap": "normal"
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 56,
+        "width": 185,
+        "height": 844,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "item": {
+        "x": 9,
+        "y": 66,
+        "width": 166,
+        "height": 46,
+        "font": "14px",
+        "gap": "12px"
+      },
+      "icon": {
+        "x": 25,
+        "y": 77,
+        "width": 24,
+        "height": 24,
+        "font": "14px",
+        "gap": "normal"
+      },
+      "mainX": 185,
+      "padding": "72px 18px 18px 12px",
+      "clientWidth": 1366,
+      "overflow": false,
+      "overlay": false
+    }
+  }
+]

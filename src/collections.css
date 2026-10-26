@@ -1,0 +1,402 @@
+.collection-management {
+  min-width: 0;
+}
+.collection-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  padding: 18px;
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+.collection-filters > label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #445272;
+  font-size: 13px;
+}
+.collection-filters input,
+.collection-filters select,
+.collection-form input,
+.collection-form textarea,
+.collection-management select {
+  border: 1px solid #dce5f3;
+  border-radius: 6px;
+  padding: 9px;
+  color: #142c57;
+  background: white;
+  max-width: 100%;
+}
+.collection-filters .collection-check {
+  flex-direction: row;
+  align-items: center;
+  min-height: 38px;
+}
+.collection-filters .indicator-picker {
+  position: relative;
+  min-width: 140px;
+}
+.collection-grid-real {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(320px, 1fr);
+  gap: 16px;
+}
+.collection-management .stack {
+  min-width: 0;
+  gap: 16px;
+}
+.collection-management .settings-table th {
+  white-space: nowrap;
+}
+.collection-management .settings-table td {
+  font-size: 12px;
+  vertical-align: top;
+}
+.collection-management td small {
+  display: block;
+  margin-top: 5px;
+  color: #74839c;
+  font-size: 11px;
+}
+.collection-management tr.selected {
+  background: #f0f6ff;
+}
+.collection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.collection-detail-line {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+.collection-note {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 300px;
+}
+.collection-flow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.collection-flow > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.collection-flow span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf5ff;
+  color: #0965ff;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+}
+.collection-flow b {
+  font-size: 14px;
+}
+.collection-flow p {
+  font-size: 12px;
+  color: #6a7c9c;
+  line-height: 1.7;
+}
+.collection-quality-counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.collection-quality-counts p {
+  background: #f5f9ff;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.collection-quality-counts b {
+  color: #0965ff;
+  font-size: 19px;
+}
+.collection-event {
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0f5;
+  overflow-wrap: anywhere;
+}
+.collection-event b,
+.collection-event span {
+  display: block;
+}
+.collection-event b {
+  font-size: 13px;
+}
+.collection-event span,
+.collection-event p {
+  font-size: 12px;
+  color: #667b99;
+  margin-top: 6px;
+  white-space: pre-wrap;
+}
+.collection-event .text-link {
+  margin-left: 10px;
+}
+.collection-feedback {
+  padding: 12px;
+  color: #136c53;
+  background: #ecfcf5;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+.collection-form {
+  border: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.collection-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: #415575;
+}
+.collection-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.collection-school-picker {
+  border: 1px solid #dae6f8;
+  padding: 14px;
+  border-radius: 8px;
+}
+.collection-school-picker > b {
+  font-size: 13px;
+}
+.collection-school-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px 0;
+}
+.collection-school-options label {
+  flex-direction: row;
+  align-items: center;
+}
+.collection-school-picker .settings-filters {
+  margin-top: 12px;
+}
+.collection-management .modal-body > label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.collection-management textarea {
+  width: 100%;
+  border: 1px solid #dce5f3;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 12px;
+  resize: vertical;
+}
+.collection-management .settings-pager {
+  flex-wrap: wrap;
+}
+.collection-management .settings-table {
+  min-width: 650px;
+}
+.collection-management .panel {
+  min-width: 0;
+}
+@media (max-width: 1450px) {
+  .collection-grid-real {
+    grid-template-columns: minmax(0, 1.8fr) minmax(290px, 1fr);
+  }
+  .collection-filters {
+    gap: 10px;
+  }
+  .collection-filters input {
+    max-width: 180px;
+  }
+}
+@media (max-width: 1100px) {
+  .collection-grid-real {
+    grid-template-columns: 1fr;
+  }
+}
+.settings-workspace main .collection-management .settings-table {
+  table-layout: fixed;
+  width: 100%;
+  min-width: 0;
+}
+.settings-workspace main .collection-management .settings-table th,
+.settings-workspace main .collection-management .settings-table td {
+  padding: 10px 7px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.settings-workspace main .collection-management .settings-table th:last-child {
+  width: 90px;
+}
+.settings-workspace main .collection-management .settings-table th:first-child {
+  width: 22%;
+}
+.settings-workspace main .collection-management .settings-table .text-link {
+  white-space: normal;
+  text-align: left;
+  line-height: 1.7;
+}
+.collection-management .table-scroll {
+  max-height: 440px;
+}
+.collection-management .progress {
+  min-width: 0;
+}
+.collection-management .collection-actions .button {
+  padding: 5px 7px;
+  font-size: 11px;
+}
+.collection-management .collection-actions {
+  gap: 5px;
+}
+.collection-management .collection-flow .flow-arrow {
+  display: none;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table {
+  min-width: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  th,
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  td {
+  font-size: 12px !important;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  small,
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  button,
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  .badge {
+  font-size: 11px !important;
+}
+.collection-management .collection-flow > div {
+  position: relative;
+}
+.collection-management .collection-flow > div::after {
+  content: none;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  th:nth-child(3) {
+  width: 15%;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .table-scroll
+  .settings-table
+  td:nth-child(3) {
+  font-size: 11px !important;
+}
+.collection-management .collection-form input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .collection-issues
+  .table-scroll
+  .settings-table
+  th:first-child {
+  width: 12%;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .collection-issues
+  .table-scroll
+  .settings-table
+  th:nth-child(2) {
+  width: 20%;
+}
+.app.settings-workspace
+  main
+  .collection-management
+  .collection-issues
+  .table-scroll
+  .settings-table
+  th:nth-child(3) {
+  width: 68%;
+}
+.collection-management .progress-wrap > span:last-child {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.collection-management .progress-track {
+  min-width: 0;
+}
+.collection-management .progress-wrap {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  gap: 4px;
+}
+.collection-management .progress-wrap > .progress {
+  width: auto;
+  min-width: 0;
+  flex: 1;
+}
+
+/* Keep the bureau workflow in its real four-step sequence on one row. */
+.role-bureau .collection-management .collection-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 12px 0 8px; }
+.role-bureau .collection-flow > div { min-width: 0; gap: 8px; text-align: center; }
+.role-bureau .collection-flow > div:not(:last-child)::after { content: '→'; top: 10px; right: -12px; width: 16px; height: auto; background: none; font-size: 20px; color: #9db8dd; }
+.role-bureau .collection-flow span { width: 42px; height: 42px; }
+.role-bureau .collection-flow b { font-size: 12px; line-height: 1.5; }
+.role-bureau .collection-flow p { margin: 0; font-size: 12px; line-height: 1.6; }
+.app.role-bureau main .collection-management .settings-table .collection-task-name,
+.app.role-bureau main .collection-management .settings-table .collection-task-wave { display: block; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }

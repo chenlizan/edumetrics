@@ -1,0 +1,234 @@
+[
+  {
+    "role": "bureau",
+    "mode": "prototype",
+    "width": 1366,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 128,
+        "width": 727.328125,
+        "height": 410.5
+      },
+      {
+        "x": 970.328125,
+        "y": 128,
+        "width": 363.65625,
+        "height": 410.5
+      },
+      {
+        "x": 231,
+        "y": 550.5,
+        "width": 1102.984375,
+        "height": 325.1875
+      }
+    ],
+    "schools": 2,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "bureau",
+    "mode": "prototype",
+    "width": 1672,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 530.296875,
+        "width": 692.5,
+        "height": 410.5
+      },
+      {
+        "x": 935.5,
+        "y": 530.296875,
+        "width": 304.6875,
+        "height": 410.5
+      },
+      {
+        "x": 1252.1875,
+        "y": 530.296875,
+        "width": 387.8125,
+        "height": 410.5
+      }
+    ],
+    "schools": 2,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "bureau",
+    "mode": "live",
+    "width": 1366,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 128,
+        "width": 727.328125,
+        "height": 410.5
+      },
+      {
+        "x": 970.328125,
+        "y": 128,
+        "width": 363.65625,
+        "height": 410.5
+      },
+      {
+        "x": 231,
+        "y": 550.5,
+        "width": 1102.984375,
+        "height": 325.1875
+      }
+    ],
+    "schools": 2,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "bureau",
+    "mode": "live",
+    "width": 1672,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 530.296875,
+        "width": 692.5,
+        "height": 410.5
+      },
+      {
+        "x": 935.5,
+        "y": 530.296875,
+        "width": 304.6875,
+        "height": 410.5
+      },
+      {
+        "x": 1252.1875,
+        "y": 530.296875,
+        "width": 387.8125,
+        "height": 410.5
+      }
+    ],
+    "schools": 2,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "school",
+    "mode": "prototype",
+    "width": 1366,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 128,
+        "width": 727.328125,
+        "height": 410.5
+      },
+      {
+        "x": 970.328125,
+        "y": 128,
+        "width": 363.65625,
+        "height": 410.5
+      },
+      {
+        "x": 231,
+        "y": 550.5,
+        "width": 1102.984375,
+        "height": 325.1875
+      }
+    ],
+    "schools": 1,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "school",
+    "mode": "prototype",
+    "width": 1672,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 530.484375,
+        "width": 692.5,
+        "height": 410.5
+      },
+      {
+        "x": 935.5,
+        "y": 530.484375,
+        "width": 304.6875,
+        "height": 410.5
+      },
+      {
+        "x": 1252.1875,
+        "y": 530.484375,
+        "width": 387.8125,
+        "height": 410.5
+      }
+    ],
+    "schools": 1,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "school",
+    "mode": "live",
+    "width": 1366,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 128,
+        "width": 727.328125,
+        "height": 410.5
+      },
+      {
+        "x": 970.328125,
+        "y": 128,
+        "width": 363.65625,
+        "height": 410.5
+      },
+      {
+        "x": 231,
+        "y": 550.5,
+        "width": 1102.984375,
+        "height": 325.1875
+      }
+    ],
+    "schools": 1,
+    "events": 2,
+    "errors": []
+  },
+  {
+    "role": "school",
+    "mode": "live",
+    "width": 1672,
+    "selected": "E2EC1791617049025并发波次aggregate",
+    "boxes": [
+      {
+        "x": 231,
+        "y": 530.484375,
+        "width": 692.5,
+        "height": 410.5
+      },
+      {
+        "x": 935.5,
+        "y": 530.484375,
+        "width": 304.6875,
+        "height": 410.5
+      },
+      {
+        "x": 1252.1875,
+        "y": 530.484375,
+        "width": 387.8125,
+        "height": 410.5
+      }
+    ],
+    "schools": 1,
+    "events": 2,
+    "errors": []
+  }
+]

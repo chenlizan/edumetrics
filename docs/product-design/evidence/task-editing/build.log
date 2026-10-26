@@ -1,0 +1,5 @@
+
+> edumetrics@1.0.0 build
+> tsc -b && vite build
+
+src/pages/TaskEditor.tsx(34,25): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.

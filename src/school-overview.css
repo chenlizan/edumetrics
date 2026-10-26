@@ -1,0 +1,46 @@
+/* Source: ui-designs/学校管理员/学校管理员-学校总览.png. */
+.school-overview .so-top,.school-overview .so-middle,.school-overview .so-bottom{display:grid;gap:10px;margin-bottom:10px;min-width:0}
+.school-overview .so-top{grid-template-columns:1.65fr 1.22fr 1fr;grid-template-rows:253px}
+.school-overview .so-middle{grid-template-columns:1.45fr 1.3fr 1fr;grid-template-rows:210px}
+.school-overview .so-bottom{grid-template-columns:1.55fr 1.4fr .9fr;align-items:stretch}
+.school-overview .so-top>.panel,.school-overview .so-middle>.panel,.school-overview .so-bottom>.panel{min-width:0;margin:0;background:white;border-radius:9px}
+.school-overview-shell main .school-overview .bd-title h1:before{display:inline-block;width:5px;height:29px;background:#087bff;border-radius:3px;content:'';margin-right:12px;vertical-align:-3px}
+.school-overview .bd-title>div:first-child{display:block}
+.school-overview .bd-title p{padding-left:17px}
+.school-overview-shell main .school-overview .bd-filters label:nth-child(1){flex:1.2}
+.school-overview-shell main .school-overview .bd-filters label:nth-child(2),.school-overview-shell main .school-overview .bd-filters label:nth-child(3){flex:.85}
+.school-overview-shell main .school-overview .bd-filters label:nth-child(4){flex:1.65}
+.school-overview-shell main .school-overview .bd-filters label:nth-child(5){flex:1.35}
+.school-overview-shell main .school-overview .bd-trend{height:188px}
+.school-overview-shell main .school-overview .so-grade-chart{height:181px}
+.school-overview-shell main .school-overview .bd-radar{height:191px}
+.school-overview .so-grade-chart [role=button]{cursor:pointer}
+.school-overview .so-grade-chart [role=button]:focus{outline:2px solid #087bff}
+.school-overview-shell main .school-overview .so-grade-chart text{font-size:10px}
+.school-overview .bd-trend-panel .bd-legend{grid-template-columns:repeat(3,minmax(0,1fr));font-size:10px}
+.so-note{font-size:10px;color:#7990b0;line-height:15px;margin:4px 0 0;font-weight:400}
+.school-overview .so-heat-scroll{overflow:auto;height:144px;max-width:100%}
+.school-overview-shell main .school-overview .so-heat{table-layout:auto;border-spacing:2px;border-collapse:separate}
+.school-overview-shell main .school-overview .so-heat th,.school-overview-shell main .school-overview .so-heat td{height:18px;line-height:18px;padding:0 5px;border:0;min-width:57px;text-align:center;font-size:10px!important}
+.school-overview-shell main .school-overview .so-heat th{background:white}
+.school-overview-shell main .school-overview .so-heat tbody th{position:sticky;left:0;text-align:left;max-width:84px;overflow:hidden;text-overflow:ellipsis;z-index:1}
+.school-overview-shell main .school-overview .so-risk th,.school-overview-shell main .school-overview .so-risk td{height:19px;line-height:16px;padding:1px 3px;font-size:10px!important}
+.school-overview .so-risk th:nth-child(1){width:10%}.school-overview .so-risk th:nth-child(2){width:30%}.school-overview .so-risk th:nth-child(3){width:22%}.school-overview .so-risk th:nth-child(4){width:24%}.school-overview .so-risk th:nth-child(5){width:14%}
+.school-overview-shell main .school-overview .so-risk .so-red{color:#f1586b}
+.school-overview .so-risk .bd-tabs{margin-bottom:3px;height:20px}
+.school-overview .so-risk .bd-tabs button{padding-top:1px;padding-bottom:1px}
+.school-overview .so-risk .bd-empty{min-height:95px}
+.school-overview .so-work>.bd-tabs{margin:0 0 5px;gap:1px;flex-wrap:wrap}
+.school-overview .so-work .bd-tabs button{font-size:10px;padding:2px 4px}
+.school-overview .so-work table th:nth-child(1){width:17%}.school-overview .so-work table th:nth-child(2){width:51%}.school-overview .so-work table th:nth-child(3){width:24%}.school-overview .so-work table th:nth-child(4){width:8%}
+.school-overview-shell main .school-overview .so-work th,.school-overview-shell main .school-overview .so-work td{height:24px;font-size:10px!important;padding:2px 3px}
+.school-overview .so-work .so-overdue{color:#f65c73;background:#fff0f2}
+.school-overview .so-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.school-overview .so-quick>a,.school-overview .so-quick>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:65px;border-radius:7px;background:#eff7ff;color:#224d7b;font-size:11px;font-weight:600}
+.school-overview .so-quick svg{color:#087bff;flex-shrink:0}.school-overview .so-quick small{font-size:9px;font-weight:400;color:#7184a0}
+.school-overview .so-quick>button:disabled{opacity:.6;cursor:not-allowed}.school-overview .so-quick>a:hover{background:#e0efff}
+.school-overview-shell .archive-region{max-width:240px;min-width:90px}.school-overview-shell .archive-region b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.school-overview-shell .archive-header-search{max-width:240px}
+.school-overview-shell .bd-score-dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1450px){.school-overview-shell .archive-region{max-width:170px}.school-overview-shell .archive-header-search{max-width:185px}.school-overview .bd-title>div>span{display:none}.school-overview .so-note{font-size:9px}.school-overview .so-work .bd-tabs button{font-size:9px;padding:2px}.school-overview .so-quick{gap:5px}.school-overview .so-quick>a,.school-overview .so-quick>button{font-size:10px}.school-overview-shell main .school-overview .so-risk .panel-heading h2{font-size:12px}.school-overview .so-middle{grid-template-columns:1.4fr 1.4fr 1fr}}
+@media(max-width:1100px){.school-overview .so-top,.school-overview .so-middle{grid-template-columns:1fr 1fr;grid-template-rows:auto}.school-overview .so-bottom{grid-template-columns:1fr}.school-overview .bd-filters{height:auto;flex-wrap:wrap}.school-overview .bd-filters label{min-width:200px}}

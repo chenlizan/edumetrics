@@ -1,0 +1,111 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "dims": {
+      "width": 1672,
+      "scroll": 1657,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 6,
+      "quickBottom": 936,
+      "paginationClipped": false
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "教师/班级/波次/会话隔离",
+      "五卡/六面板/快捷入口首屏",
+      "趋势2/4次/主题分页",
+      "关注主题/搜索/分页/详情",
+      "任务分类/分页/详情/通知边界",
+      "消息分页/完整预览不标已读",
+      "空班/低样本/学年联动/503重试",
+      "真实班级及填报入口"
+    ]
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "dims": {
+      "width": 1366,
+      "scroll": 1351,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 6,
+      "quickBottom": 892,
+      "paginationClipped": false
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "教师/班级/波次/会话隔离",
+      "五卡/六面板/快捷入口首屏",
+      "趋势2/4次/主题分页",
+      "关注主题/搜索/分页/详情",
+      "任务分类/分页/详情/通知边界",
+      "消息分页/完整预览不标已读",
+      "空班/低样本/学年联动/503重试",
+      "真实班级及填报入口"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "dims": {
+      "width": 1672,
+      "scroll": 1657,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 6,
+      "quickBottom": 936,
+      "paginationClipped": false
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "教师/班级/波次/会话隔离",
+      "五卡/六面板/快捷入口首屏",
+      "趋势2/4次/主题分页",
+      "关注主题/搜索/分页/详情",
+      "任务分类/分页/详情/通知边界",
+      "消息分页/完整预览不标已读",
+      "空班/低样本/学年联动/503重试",
+      "真实班级及填报入口"
+    ]
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "dims": {
+      "width": 1366,
+      "scroll": 1351,
+      "broken": 0,
+      "overlay": false,
+      "metrics": 5,
+      "panels": 6,
+      "quickBottom": 892,
+      "paginationClipped": false
+    },
+    "passed": true,
+    "console": [],
+    "interactions": [
+      "教师/班级/波次/会话隔离",
+      "五卡/六面板/快捷入口首屏",
+      "趋势2/4次/主题分页",
+      "关注主题/搜索/分页/详情",
+      "任务分类/分页/详情/通知边界",
+      "消息分页/完整预览不标已读",
+      "空班/低样本/学年联动/503重试",
+      "真实班级及填报入口"
+    ]
+  },
+  {
+    "noAssignedClass": true,
+    "noWave": true,
+    "revocationClearsWorkAndMessages": true
+  }
+]

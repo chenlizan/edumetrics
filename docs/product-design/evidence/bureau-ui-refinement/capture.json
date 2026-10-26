@@ -1,0 +1,642 @@
+[
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "waves",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "波次管理",
+      "mainText": "波次管理\n\n管理监测波次的创建、发布与关闭，跟踪真实测评进度\n\n波次列表\n指标测评结果\n刷新数据\n学年\n全部学年\n2026–2027学年\n2024–2025学年\n2023–2024学年\n波次类型\n全部类型\n常规监测\n学业监测\n专项监测\n状态\n全部状态\n草稿\n已发布\n已关闭\n适用学段\n全部学段\n小学\n初中\n高中\n查询\n重置\n波次总数\n56个\n当前筛选范围\n草稿波次\n0个\n等待配置与发布\n已发布波次\n29个\n可关联任务与测评\n已关闭波次\n27个\n历史数据只读\n测评完成率\n0.8%\n按已固定目标学生加权\n波次列表\n新建波次\n序号\t波次名称 / 编码\t类型\t时间范围\t目标学段\t学校覆盖率\t状态\t版本\t负责人\t操作\n1\t\nE2EI1792574030520波次\nE2EI1792574030520W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n2\t\nE2EI1792571499798波次\nE2EI1792571499798W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n3\t\nE2EI1792571195486波次\nE2EI1792571195486W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": {
+        "x": 228,
+        "y": 673.046875,
+        "width": 1411,
+        "height": 396.5,
+        "bottom": 1069.546875
+      },
+      "filters": null,
+      "indicatorBottom": null,
+      "visibleRows": 6,
+      "panels": [
+        {
+          "x": 228,
+          "y": 673.046875
+        },
+        {
+          "x": 863.9375,
+          "y": 673.046875
+        },
+        {
+          "x": 1207.78125,
+          "y": 673.046875
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "indicators",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "指标体系管理",
+      "mainText": "指标体系管理\n\n统一维护区域学生发展监测指标、量表工具与主题维度配置\n\n指标主题\n选择指标主题\n学段\n全部\n小学\n初中\n高中\n状态\n全部\n试运行\n启用\n停用\n责任部门\n查询\n重置\n更多筛选\n筛选指标总数\n36个\n完整筛选结果\n筛选核心指标数\n18个\n完整筛选结果\n区域工具总数\n9个\n工具目录登记数\n本月更新指标\n36项\n上海时区 · 筛选范围去重\n区域启用主题数\n9个\n本区域主题配置\n指标库\n新增指标\n批量导入\n版本发布\n导出指标\n版本历史\n全部指标\n核心指标\n诊断指标\n背景变量\n指标编码\t指标名称\t所属维度\t测量等级\t适用学段\t采集频率\t责任人\t状态\t操作\n\nE2EI1792565641443A\n\t\nE2EI1792565641443A\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t停用\t\n查看\n编辑\n\n\nE2EI1792565641443B\n\t\nE2EI1792565641443B\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI1792565641443BG\n\t\nE2EI1792565641443BG\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI17",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": {
+        "x": 228,
+        "y": 147.296875,
+        "width": 1411,
+        "height": 57,
+        "bottom": 204.296875
+      },
+      "indicatorBottom": {
+        "x": 228,
+        "y": 772.796875,
+        "width": 992.0625,
+        "height": 283.96875,
+        "bottom": 1056.765625
+      }
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "collection",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "数据采集管理",
+      "mainText": "数据采集管理\n\n管理区域采集任务，跟踪学校审核汇总与独立成绩导入\n\n刷新数据\n任务名称\n学年\n学段\n全部学段\n小学\n初中\n高中\n状态\n全部状态\n草稿\n已发布\n已完成\n已关闭\n仅逾期\n筛选波次\n选择筛选波次\n筛选学校\n选择筛选学校\n查询\n重置\n采集任务\n55项\n已汇总学校任务\n36项\n待审核班级\n0个\n审核完成率\n56.25%\n当前退回班级\n0个\n采集任务列表\n新建任务\n导出CSV\n任务名称／波次\t采集类型\t时间范围\t目标学生／班级\t审核完成率\t负责人\t状态／版本\t操作\n\nE2EC1792575971034跨页选择\nE2EC1792575971034分页波次 · 小学\n\t班级说明填报\n固定成绩\n\t2026-10-21\n至 2026-10-21\n\t— 人\n0 个班级\n\t—\t张建国\t草稿\n版本 1\n\t\n查看\n编辑\n发布\n\n\nE2EC1792575971034并发任务aggregate\nE2EC1792575971034并发波次aggregate · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-11-30\n\t12 人\n2 个班级\n\t\n100%\n\t张建国\t\n已完成\n版本 3\n\t\n查看\n\n\nE2EC1792575971034并发任务wave\nE2EC1792575971034并发波次wave · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-1",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null,
+      "flow": [
+        {
+          "x": 1163.515625,
+          "y": 436.484375
+        },
+        {
+          "x": 1281.375,
+          "y": 436.484375
+        },
+        {
+          "x": 1399.25,
+          "y": 436.484375
+        },
+        {
+          "x": 1517.125,
+          "y": 436.484375
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "route": "dashboard",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "mainText": "区域学生发展监测驾驶舱\n\n基于多维数据，动态监测学生发展状况，支持精准评价与科学决策\n\n数据读取时间：2026/10/21 19:00:18\n导出报告\n学段\n全部\n小学\n高中\n年级\n全部\n一年级\n高一\n学校\n全部学校\nE2EC1792565660051分页学校000\nE2EC1792565660051分页学校001\nE2EC1792565660051分页学校002\nE2EC1792565660051分页学校003\nE2EC1792565660051分页学校004\nE2EC1792565660051分页学校005\nE2EC1792565660051分页学校006\nE2EC1792565660051分页学校007\nE2EC1792565660051分页学校008\nE2EC1792565660051分页学校009\nE2EC1792565660051分页学校010\nE2EC1792565660051分页学校011\nE2EC1792565660051分页学校012\nE2EC1792565660051分页学校013\nE2EC1792565660051分页学校014\nE2EC1792565660051分页学校015\nE2EC1792565660051分页学校016\nE2EC1792565660051分页学校017\nE2EC1792565660051分页学校018\nE2EC179256566005",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1672,
+    "errors": []
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "waves",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "波次管理",
+      "mainText": "波次管理\n\n管理监测波次的创建、发布与关闭，跟踪真实测评进度\n\n波次列表\n指标测评结果\n刷新数据\n学年\n全部学年\n2026–2027学年\n2024–2025学年\n2023–2024学年\n波次类型\n全部类型\n常规监测\n学业监测\n专项监测\n状态\n全部状态\n草稿\n已发布\n已关闭\n适用学段\n全部学段\n小学\n初中\n高中\n查询\n重置\n波次总数\n56个\n当前筛选范围\n草稿波次\n0个\n等待配置与发布\n已发布波次\n29个\n可关联任务与测评\n已关闭波次\n27个\n历史数据只读\n测评完成率\n0.8%\n按已固定目标学生加权\n波次列表\n新建波次\n序号\t波次名称 / 编码\t类型\t时间范围\t目标学段\t学校覆盖率\t状态\t版本\t负责人\t操作\n1\t\nE2EI1792574030520波次\nE2EI1792574030520W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n2\t\nE2EI1792571499798波次\nE2EI1792571499798W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n3\t\nE2EI1792571195486波次\nE2EI1792571195486W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": {
+        "x": 197,
+        "y": 669.4375,
+        "width": 1136,
+        "height": 396.5,
+        "bottom": 1065.9375
+      },
+      "filters": null,
+      "indicatorBottom": null,
+      "visibleRows": 6,
+      "panels": [
+        {
+          "x": 197,
+          "y": 669.4375
+        },
+        {
+          "x": 709.1875,
+          "y": 669.4375
+        },
+        {
+          "x": 987.03125,
+          "y": 669.4375
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "indicators",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "指标体系管理",
+      "mainText": "指标体系管理\n\n统一维护区域学生发展监测指标、量表工具与主题维度配置\n\n指标主题\n选择指标主题\n学段\n全部\n小学\n初中\n高中\n状态\n全部\n试运行\n启用\n停用\n责任部门\n查询\n重置\n更多筛选\n筛选指标总数\n36个\n完整筛选结果\n筛选核心指标数\n18个\n完整筛选结果\n区域工具总数\n9个\n工具目录登记数\n本月更新指标\n36项\n上海时区 · 筛选范围去重\n区域启用主题数\n9个\n本区域主题配置\n指标库\n新增指标\n批量导入\n版本发布\n导出指标\n版本历史\n全部指标\n核心指标\n诊断指标\n背景变量\n指标编码\t指标名称\t所属维度\t测量等级\t适用学段\t采集频率\t责任人\t状态\t操作\n\nE2EI1792565641443A\n\t\nE2EI1792565641443A\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t停用\t\n查看\n编辑\n\n\nE2EI1792565641443B\n\t\nE2EI1792565641443B\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI1792565641443BG\n\t\nE2EI1792565641443BG\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI17",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": {
+        "x": 197,
+        "y": 144,
+        "width": 1136,
+        "height": 55,
+        "bottom": 199
+      },
+      "indicatorBottom": {
+        "x": 197,
+        "y": 757,
+        "width": 798.1875,
+        "height": 275.5625,
+        "bottom": 1032.5625
+      }
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "collection",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "数据采集管理",
+      "mainText": "数据采集管理\n\n管理区域采集任务，跟踪学校审核汇总与独立成绩导入\n\n刷新数据\n任务名称\n学年\n学段\n全部学段\n小学\n初中\n高中\n状态\n全部状态\n草稿\n已发布\n已完成\n已关闭\n仅逾期\n筛选波次\n选择筛选波次\n筛选学校\n选择筛选学校\n查询\n重置\n采集任务\n55项\n已汇总学校任务\n36项\n待审核班级\n0个\n审核完成率\n56.25%\n当前退回班级\n0个\n采集任务列表\n新建任务\n导出CSV\n任务名称／波次\t采集类型\t时间范围\t目标学生／班级\t审核完成率\t负责人\t状态／版本\t操作\n\nE2EC1792575971034跨页选择\nE2EC1792575971034分页波次 · 小学\n\t班级说明填报\n固定成绩\n\t2026-10-21\n至 2026-10-21\n\t— 人\n0 个班级\n\t—\t张建国\t草稿\n版本 1\n\t\n查看\n编辑\n发布\n\n\nE2EC1792575971034并发任务aggregate\nE2EC1792575971034并发波次aggregate · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-11-30\n\t12 人\n2 个班级\n\t\n100%\n\t张建国\t\n已完成\n版本 3\n\t\n查看\n\n\nE2EC1792575971034并发任务wave\nE2EC1792575971034并发波次wave · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-1",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null,
+      "flow": [
+        {
+          "x": 947,
+          "y": 436
+        },
+        {
+          "x": 1042.5,
+          "y": 436
+        },
+        {
+          "x": 1138,
+          "y": 436
+        },
+        {
+          "x": 1233.5,
+          "y": 436
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "route": "dashboard",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "mainText": "区域学生发展监测驾驶舱\n\n基于多维数据，动态监测学生发展状况，支持精准评价与科学决策\n\n数据读取时间：2026/10/21 19:00:21\n导出报告\n学段\n全部\n小学\n高中\n年级\n全部\n一年级\n高一\n学校\n全部学校\nE2EC1792565660051分页学校000\nE2EC1792565660051分页学校001\nE2EC1792565660051分页学校002\nE2EC1792565660051分页学校003\nE2EC1792565660051分页学校004\nE2EC1792565660051分页学校005\nE2EC1792565660051分页学校006\nE2EC1792565660051分页学校007\nE2EC1792565660051分页学校008\nE2EC1792565660051分页学校009\nE2EC1792565660051分页学校010\nE2EC1792565660051分页学校011\nE2EC1792565660051分页学校012\nE2EC1792565660051分页学校013\nE2EC1792565660051分页学校014\nE2EC1792565660051分页学校015\nE2EC1792565660051分页学校016\nE2EC1792565660051分页学校017\nE2EC1792565660051分页学校018\nE2EC179256566005",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "prototype",
+    "width": 1366,
+    "errors": []
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "waves",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "波次管理",
+      "mainText": "波次管理\n\n管理监测波次的创建、发布与关闭，跟踪真实测评进度\n\n波次列表\n指标测评结果\n刷新数据\n学年\n全部学年\n2026–2027学年\n2024–2025学年\n2023–2024学年\n波次类型\n全部类型\n常规监测\n学业监测\n专项监测\n状态\n全部状态\n草稿\n已发布\n已关闭\n适用学段\n全部学段\n小学\n初中\n高中\n查询\n重置\n波次总数\n56个\n当前筛选范围\n草稿波次\n0个\n等待配置与发布\n已发布波次\n29个\n可关联任务与测评\n已关闭波次\n27个\n历史数据只读\n测评完成率\n0.8%\n按已固定目标学生加权\n波次列表\n新建波次\n序号\t波次名称 / 编码\t类型\t时间范围\t目标学段\t学校覆盖率\t状态\t版本\t负责人\t操作\n1\t\nE2EI1792574030520波次\nE2EI1792574030520W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n2\t\nE2EI1792571499798波次\nE2EI1792571499798W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n3\t\nE2EI1792571195486波次\nE2EI1792571195486W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": {
+        "x": 228,
+        "y": 673.046875,
+        "width": 1411,
+        "height": 396.5,
+        "bottom": 1069.546875
+      },
+      "filters": null,
+      "indicatorBottom": null,
+      "visibleRows": 6,
+      "panels": [
+        {
+          "x": 228,
+          "y": 673.046875
+        },
+        {
+          "x": 863.9375,
+          "y": 673.046875
+        },
+        {
+          "x": 1207.78125,
+          "y": 673.046875
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "indicators",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "指标体系管理",
+      "mainText": "指标体系管理\n\n统一维护区域学生发展监测指标、量表工具与主题维度配置\n\n指标主题\n选择指标主题\n学段\n全部\n小学\n初中\n高中\n状态\n全部\n试运行\n启用\n停用\n责任部门\n查询\n重置\n更多筛选\n筛选指标总数\n36个\n完整筛选结果\n筛选核心指标数\n18个\n完整筛选结果\n区域工具总数\n9个\n工具目录登记数\n本月更新指标\n36项\n上海时区 · 筛选范围去重\n区域启用主题数\n9个\n本区域主题配置\n指标库\n新增指标\n批量导入\n版本发布\n导出指标\n版本历史\n全部指标\n核心指标\n诊断指标\n背景变量\n指标编码\t指标名称\t所属维度\t测量等级\t适用学段\t采集频率\t责任人\t状态\t操作\n\nE2EI1792565641443A\n\t\nE2EI1792565641443A\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t停用\t\n查看\n编辑\n\n\nE2EI1792565641443B\n\t\nE2EI1792565641443B\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI1792565641443BG\n\t\nE2EI1792565641443BG\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI17",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": {
+        "x": 228,
+        "y": 147.296875,
+        "width": 1411,
+        "height": 57,
+        "bottom": 204.296875
+      },
+      "indicatorBottom": {
+        "x": 228,
+        "y": 772.796875,
+        "width": 992.0625,
+        "height": 283.96875,
+        "bottom": 1056.765625
+      }
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "collection",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "数据采集管理",
+      "mainText": "数据采集管理\n\n管理区域采集任务，跟踪学校审核汇总与独立成绩导入\n\n刷新数据\n任务名称\n学年\n学段\n全部学段\n小学\n初中\n高中\n状态\n全部状态\n草稿\n已发布\n已完成\n已关闭\n仅逾期\n筛选波次\n选择筛选波次\n筛选学校\n选择筛选学校\n查询\n重置\n采集任务\n55项\n已汇总学校任务\n36项\n待审核班级\n0个\n审核完成率\n56.25%\n当前退回班级\n0个\n采集任务列表\n新建任务\n导出CSV\n任务名称／波次\t采集类型\t时间范围\t目标学生／班级\t审核完成率\t负责人\t状态／版本\t操作\n\nE2EC1792575971034跨页选择\nE2EC1792575971034分页波次 · 小学\n\t班级说明填报\n固定成绩\n\t2026-10-21\n至 2026-10-21\n\t— 人\n0 个班级\n\t—\t张建国\t草稿\n版本 1\n\t\n查看\n编辑\n发布\n\n\nE2EC1792575971034并发任务aggregate\nE2EC1792575971034并发波次aggregate · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-11-30\n\t12 人\n2 个班级\n\t\n100%\n\t张建国\t\n已完成\n版本 3\n\t\n查看\n\n\nE2EC1792575971034并发任务wave\nE2EC1792575971034并发波次wave · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-1",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null,
+      "flow": [
+        {
+          "x": 1163.515625,
+          "y": 436.484375
+        },
+        {
+          "x": 1281.375,
+          "y": 436.484375
+        },
+        {
+          "x": 1399.25,
+          "y": 436.484375
+        },
+        {
+          "x": 1517.125,
+          "y": 436.484375
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "route": "dashboard",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "mainText": "区域学生发展监测驾驶舱\n\n基于多维数据，动态监测学生发展状况，支持精准评价与科学决策\n\n数据读取时间：2026/10/21 19:00:25\n导出报告\n学段\n全部\n小学\n高中\n年级\n全部\n一年级\n高一\n学校\n全部学校\nE2EC1792565660051分页学校000\nE2EC1792565660051分页学校001\nE2EC1792565660051分页学校002\nE2EC1792565660051分页学校003\nE2EC1792565660051分页学校004\nE2EC1792565660051分页学校005\nE2EC1792565660051分页学校006\nE2EC1792565660051分页学校007\nE2EC1792565660051分页学校008\nE2EC1792565660051分页学校009\nE2EC1792565660051分页学校010\nE2EC1792565660051分页学校011\nE2EC1792565660051分页学校012\nE2EC1792565660051分页学校013\nE2EC1792565660051分页学校014\nE2EC1792565660051分页学校015\nE2EC1792565660051分页学校016\nE2EC1792565660051分页学校017\nE2EC1792565660051分页学校018\nE2EC179256566005",
+      "scrollWidth": 1657,
+      "viewportWidth": 1672,
+      "mainRect": {
+        "x": 216,
+        "y": 0,
+        "width": 1441
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1672,
+    "errors": []
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "waves",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "波次管理",
+      "mainText": "波次管理\n\n管理监测波次的创建、发布与关闭，跟踪真实测评进度\n\n波次列表\n指标测评结果\n刷新数据\n学年\n全部学年\n2026–2027学年\n2024–2025学年\n2023–2024学年\n波次类型\n全部类型\n常规监测\n学业监测\n专项监测\n状态\n全部状态\n草稿\n已发布\n已关闭\n适用学段\n全部学段\n小学\n初中\n高中\n查询\n重置\n波次总数\n56个\n当前筛选范围\n草稿波次\n0个\n等待配置与发布\n已发布波次\n29个\n可关联任务与测评\n已关闭波次\n27个\n历史数据只读\n测评完成率\n0.8%\n按已固定目标学生加权\n波次列表\n新建波次\n序号\t波次名称 / 编码\t类型\t时间范围\t目标学段\t学校覆盖率\t状态\t版本\t负责人\t操作\n1\t\nE2EI1792574030520波次\nE2EI1792574030520W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n2\t\nE2EI1792571499798波次\nE2EI1792571499798W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n\t已关闭\tv3\t\n张建国\n\t\n查看\n复制\n\n3\t\nE2EI1792571195486波次\nE2EI1792571195486W\n\t常规监测\t2026-10-01 ～ 2026-12-01\t\n高中\n\t\n100%\n",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": {
+        "x": 197,
+        "y": 669.4375,
+        "width": 1136,
+        "height": 396.5,
+        "bottom": 1065.9375
+      },
+      "filters": null,
+      "indicatorBottom": null,
+      "visibleRows": 6,
+      "panels": [
+        {
+          "x": 197,
+          "y": 669.4375
+        },
+        {
+          "x": 709.1875,
+          "y": 669.4375
+        },
+        {
+          "x": 987.03125,
+          "y": 669.4375
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "indicators",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "指标体系管理",
+      "mainText": "指标体系管理\n\n统一维护区域学生发展监测指标、量表工具与主题维度配置\n\n指标主题\n选择指标主题\n学段\n全部\n小学\n初中\n高中\n状态\n全部\n试运行\n启用\n停用\n责任部门\n查询\n重置\n更多筛选\n筛选指标总数\n36个\n完整筛选结果\n筛选核心指标数\n18个\n完整筛选结果\n区域工具总数\n9个\n工具目录登记数\n本月更新指标\n36项\n上海时区 · 筛选范围去重\n区域启用主题数\n9个\n本区域主题配置\n指标库\n新增指标\n批量导入\n版本发布\n导出指标\n版本历史\n全部指标\n核心指标\n诊断指标\n背景变量\n指标编码\t指标名称\t所属维度\t测量等级\t适用学段\t采集频率\t责任人\t状态\t操作\n\nE2EI1792565641443A\n\t\nE2EI1792565641443A\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t停用\t\n查看\n编辑\n\n\nE2EI1792565641443B\n\t\nE2EI1792565641443B\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI1792565641443BG\n\t\nE2EI1792565641443BG\n\t\nE2EI1792565641443维度\n\t\n—\n\t\n小学、初中、高中\n\t\n每学期\n\t\n张建国\n\t\n启用\t\n查看\n编辑\n\n\nE2EI17",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": {
+        "x": 197,
+        "y": 144,
+        "width": 1136,
+        "height": 55,
+        "bottom": 199
+      },
+      "indicatorBottom": {
+        "x": 197,
+        "y": 757,
+        "width": 798.1875,
+        "height": 275.5625,
+        "bottom": 1032.5625
+      }
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "collection",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "数据采集管理",
+      "mainText": "数据采集管理\n\n管理区域采集任务，跟踪学校审核汇总与独立成绩导入\n\n刷新数据\n任务名称\n学年\n学段\n全部学段\n小学\n初中\n高中\n状态\n全部状态\n草稿\n已发布\n已完成\n已关闭\n仅逾期\n筛选波次\n选择筛选波次\n筛选学校\n选择筛选学校\n查询\n重置\n采集任务\n55项\n已汇总学校任务\n36项\n待审核班级\n0个\n审核完成率\n56.25%\n当前退回班级\n0个\n采集任务列表\n新建任务\n导出CSV\n任务名称／波次\t采集类型\t时间范围\t目标学生／班级\t审核完成率\t负责人\t状态／版本\t操作\n\nE2EC1792575971034跨页选择\nE2EC1792575971034分页波次 · 小学\n\t班级说明填报\n固定成绩\n\t2026-10-21\n至 2026-10-21\n\t— 人\n0 个班级\n\t—\t张建国\t草稿\n版本 1\n\t\n查看\n编辑\n发布\n\n\nE2EC1792575971034并发任务aggregate\nE2EC1792575971034并发波次aggregate · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-11-30\n\t12 人\n2 个班级\n\t\n100%\n\t张建国\t\n已完成\n版本 3\n\t\n查看\n\n\nE2EC1792575971034并发任务wave\nE2EC1792575971034并发波次wave · 高中\n\t班级说明填报\n固定成绩\n\t2026-09-01\n至 2027-1",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null,
+      "flow": [
+        {
+          "x": 947,
+          "y": 436
+        },
+        {
+          "x": 1042.5,
+          "y": 436
+        },
+        {
+          "x": 1138,
+          "y": 436
+        },
+        {
+          "x": 1233.5,
+          "y": 436
+        }
+      ]
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "route": "dashboard",
+    "state": {
+      "title": "学生发展监测与评价平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "mainText": "区域学生发展监测驾驶舱\n\n基于多维数据，动态监测学生发展状况，支持精准评价与科学决策\n\n数据读取时间：2026/10/21 19:00:29\n导出报告\n学段\n全部\n小学\n高中\n年级\n全部\n一年级\n高一\n学校\n全部学校\nE2EC1792565660051分页学校000\nE2EC1792565660051分页学校001\nE2EC1792565660051分页学校002\nE2EC1792565660051分页学校003\nE2EC1792565660051分页学校004\nE2EC1792565660051分页学校005\nE2EC1792565660051分页学校006\nE2EC1792565660051分页学校007\nE2EC1792565660051分页学校008\nE2EC1792565660051分页学校009\nE2EC1792565660051分页学校010\nE2EC1792565660051分页学校011\nE2EC1792565660051分页学校012\nE2EC1792565660051分页学校013\nE2EC1792565660051分页学校014\nE2EC1792565660051分页学校015\nE2EC1792565660051分页学校016\nE2EC1792565660051分页学校017\nE2EC1792565660051分页学校018\nE2EC179256566005",
+      "scrollWidth": 1351,
+      "viewportWidth": 1366,
+      "mainRect": {
+        "x": 185,
+        "y": 0,
+        "width": 1166
+      },
+      "loading": false,
+      "overlay": false,
+      "brokenImages": []
+    },
+    "layout": {
+      "bottom": null,
+      "filters": null,
+      "indicatorBottom": null
+    },
+    "interaction": "passed"
+  },
+  {
+    "mode": "live",
+    "width": 1366,
+    "errors": []
+  }
+]

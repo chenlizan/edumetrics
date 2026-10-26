@@ -1,0 +1,4 @@
+collection close/write lock passed: blocked then 409, no submission changed
+wave close/write lock passed: blocked then 409, no submission changed
+Concurrent school summaries passed: both children and parent completed
+Collection browser passed: draft/network/422/version conflict/publish, teacher submit, school return/approve/summary, close, independent zero-score import, persistence and 1366/1672 layouts.

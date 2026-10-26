@@ -1,0 +1,480 @@
+[
+  {
+    "href": "#bureau/dashboard",
+    "broken": [],
+    "heading": "区域学生发展监测驾驶舱",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/collection",
+    "broken": [],
+    "heading": "数据采集管理",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/waves",
+    "broken": [],
+    "heading": "波次管理",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/indicators",
+    "broken": [],
+    "heading": "指标体系管理",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/students",
+    "broken": [],
+    "heading": "区域学生成长档案",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/analysis",
+    "broken": [],
+    "heading": "分析评价中心",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/intervention",
+    "broken": [],
+    "heading": "区域干预反馈闭环管理",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/governance",
+    "broken": [],
+    "heading": "数据治理中心",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/settings",
+    "broken": [],
+    "heading": "系统设置",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#bureau/dashboard",
+    "headerRight": 1348,
+    "heading": "区域学生发展监测驾驶舱",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/collection",
+    "headerRight": 1348,
+    "heading": "数据采集管理",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/waves",
+    "headerRight": 1348,
+    "heading": "波次管理",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/indicators",
+    "headerRight": 1348,
+    "heading": "指标体系管理",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/students",
+    "headerRight": 1348,
+    "heading": "区域学生成长档案",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/analysis",
+    "headerRight": 1333,
+    "heading": "分析评价中心",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/intervention",
+    "headerRight": 1348,
+    "heading": "区域干预反馈闭环管理",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/governance",
+    "headerRight": 1348,
+    "heading": "数据治理中心",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#bureau/settings",
+    "headerRight": 1348,
+    "heading": "系统设置",
+    "scroll": 1366,
+    "width": 1366
+  },
+  {
+    "href": "#school/overview",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "学校发展总览",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/collection",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "数据填报",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/waves",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "波次管理",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/classes",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "班级监测中心",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/students",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "学生成长档案",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/analysis",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "分析评价中心",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/intervention",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "干预反馈",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/reports",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "报表中心",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#school/settings",
+    "broken": [],
+    "headerRight": 1648,
+    "heading": "系统设置",
+    "scroll": 1672,
+    "width": 1672
+  },
+  {
+    "href": "#school/overview",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "学校发展总览",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/collection",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "数据填报",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/waves",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "波次管理",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/classes",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "班级监测中心",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/students",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "学生成长档案",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/analysis",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "分析评价中心",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/intervention",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "干预反馈",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/reports",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "报表中心",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#school/settings",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "系统设置",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/workbench",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "我的工作台",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/classes",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "班级管理",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/students",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "学生成长档案",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/analysis",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "分析评价",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/intervention",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "干预反馈",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/communication",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "家校沟通",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/tasks",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "任务中心",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#teacher/workbench",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "我的工作台",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/classes",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "班级管理",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/students",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "学生成长档案",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/analysis",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "分析评价",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/intervention",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "干预反馈",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/communication",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "家校沟通",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#teacher/tasks",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "任务中心",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/overview",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "我的成长总览",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/archive",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "我的成长档案",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/academic",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "学业表现",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/literacy",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "综合素养",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/tasks",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "成长任务",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/feedback",
+    "broken": [],
+    "headerRight": 1633,
+    "heading": "互动反馈",
+    "scroll": 1657,
+    "width": 1672
+  },
+  {
+    "href": "#student/overview",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "我的成长总览",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/archive",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "我的成长档案",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/academic",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "学业表现",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/literacy",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "综合素养",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/tasks",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "成长任务",
+    "scroll": 1351,
+    "width": 1366
+  },
+  {
+    "href": "#student/feedback",
+    "broken": [],
+    "headerRight": 1334,
+    "heading": "互动反馈",
+    "scroll": 1351,
+    "width": 1366
+  }
+]

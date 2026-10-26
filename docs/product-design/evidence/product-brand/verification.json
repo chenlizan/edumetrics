@@ -1,0 +1,695 @@
+{
+  "date": "2026-10-10",
+  "base": "http://localhost:5173",
+  "browser": "Google Chrome via Playwright",
+  "browserPlugin": "not available",
+  "note": "Real API login and业务页. Captcha uses DB-backed known test challenge; anonymous auth/me 401 normalized to signed-out identity only to avoid expected console noise.",
+  "checks": [
+    {
+      "label": "canonical and legacy assets return identical PNG bytes",
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/login",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/home/1366",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/home/1672",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/settings",
+      "url": "http://localhost:5173/#bureau/settings",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/waves",
+      "url": "http://localhost:5173/#bureau/waves",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/indicators",
+      "url": "http://localhost:5173/#bureau/indicators",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/collection",
+      "url": "http://localhost:5173/#bureau/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/brand-home-click",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/reload",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/logout",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/bureau/console",
+      "passed": true
+    },
+    {
+      "label": "prototype/school/login",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/home/1366",
+      "url": "http://localhost:5173/#school/overview",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/home/1672",
+      "url": "http://localhost:5173/#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/settings",
+      "url": "http://localhost:5173/#school/settings",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/waves",
+      "url": "http://localhost:5173/#school/waves",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/collection",
+      "url": "http://localhost:5173/#school/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/report",
+      "url": "http://localhost:5173/#school/reports",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/brand-home-click",
+      "url": "http://localhost:5173/#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/reload",
+      "url": "http://localhost:5173/#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/logout",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/school/console",
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/login",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/home/1366",
+      "url": "http://localhost:5173/#teacher/workbench",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/home/1672",
+      "url": "http://localhost:5173/#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/collection",
+      "url": "http://localhost:5173/#teacher/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/brand-home-click",
+      "url": "http://localhost:5173/#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/reload",
+      "url": "http://localhost:5173/#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/logout",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/teacher/console",
+      "passed": true
+    },
+    {
+      "label": "prototype/student/login",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/home/1366",
+      "url": "http://localhost:5173/#student/overview",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/home/1672",
+      "url": "http://localhost:5173/#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/brand-home-click",
+      "url": "http://localhost:5173/#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/reload",
+      "url": "http://localhost:5173/#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/logout",
+      "url": "http://localhost:5173/#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "prototype/student/console",
+      "passed": true
+    },
+    {
+      "label": "live/bureau/login",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/home/1366",
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/home/1672",
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/settings",
+      "url": "http://localhost:5173/?mode=live#bureau/settings",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/waves",
+      "url": "http://localhost:5173/?mode=live#bureau/waves",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/indicators",
+      "url": "http://localhost:5173/?mode=live#bureau/indicators",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/collection",
+      "url": "http://localhost:5173/?mode=live#bureau/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/brand-home-click",
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/reload",
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/logout",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/bureau/console",
+      "passed": true
+    },
+    {
+      "label": "live/school/login",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/school/home/1366",
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/home/1672",
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/settings",
+      "url": "http://localhost:5173/?mode=live#school/settings",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/waves",
+      "url": "http://localhost:5173/?mode=live#school/waves",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/collection",
+      "url": "http://localhost:5173/?mode=live#school/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/brand-home-click",
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/reload",
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/school/logout",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/school/console",
+      "passed": true
+    },
+    {
+      "label": "live/teacher/login",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/home/1366",
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/home/1672",
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/collection",
+      "url": "http://localhost:5173/?mode=live#teacher/collection",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/brand-home-click",
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/reload",
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/logout",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/teacher/console",
+      "passed": true
+    },
+    {
+      "label": "live/student/login",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/student/home/1366",
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "viewport": {
+        "width": 1366,
+        "height": 900
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/student/home/1672",
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/student/brand-home-click",
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/student/reload",
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 1,
+      "passed": true
+    },
+    {
+      "label": "live/student/logout",
+      "url": "http://localhost:5173/?mode=live#login",
+      "viewport": {
+        "width": 1672,
+        "height": 941
+      },
+      "images": 2,
+      "passed": true
+    },
+    {
+      "label": "live/student/console",
+      "passed": true
+    }
+  ]
+}

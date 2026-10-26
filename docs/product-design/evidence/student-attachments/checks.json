@@ -1,0 +1,252 @@
+{
+  "passed": true,
+  "browser": "Browser plugin not available; Playwright/Chrome",
+  "checks": [
+    "Upload/download bytes match; lost-response retry idempotent; busy navigation blocked; unsaved text/file guards; cross-page counts; teacher download denied",
+    "409 retains selected file, reload updates body/version without dropping file; download failure visible; delete cancel/confirm persists",
+    "Invalid file format rejected on server, HTML rejected in picker, refreshed attachment persistence",
+    "MySQL concurrent identical request deduplicates, different uploads conflict, cross-record account quota serializes, upload/delete race leaves no live orphan bytes",
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "route": "archive",
+      "layout": {
+        "width": 1672,
+        "scroll": 1657,
+        "dialog": {
+          "x": 458.5,
+          "y": 47.046875,
+          "width": 740,
+          "height": 846.890625,
+          "top": 47.046875,
+          "right": 1198.5,
+          "bottom": 893.9375,
+          "left": 458.5
+        },
+        "attachment": {
+          "x": 482.5,
+          "y": 517.28125,
+          "width": 692,
+          "height": 376.296875,
+          "top": 517.28125,
+          "right": 1174.5,
+          "bottom": 893.578125,
+          "left": 482.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "route": "literacy",
+      "layout": {
+        "width": 1672,
+        "scroll": 1657,
+        "dialog": {
+          "x": 458.5,
+          "y": 47.046875,
+          "width": 740,
+          "height": 846.890625,
+          "top": 47.046875,
+          "right": 1198.5,
+          "bottom": 893.9375,
+          "left": 458.5
+        },
+        "attachment": {
+          "x": 482.5,
+          "y": 517.28125,
+          "width": 692,
+          "height": 376.296875,
+          "top": 517.28125,
+          "right": 1174.5,
+          "bottom": 893.578125,
+          "left": 482.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "route": "archive",
+      "layout": {
+        "width": 1366,
+        "scroll": 1351,
+        "dialog": {
+          "x": 305.5,
+          "y": 45,
+          "width": 740,
+          "height": 810,
+          "top": 45,
+          "right": 1045.5,
+          "bottom": 855,
+          "left": 305.5
+        },
+        "attachment": {
+          "x": 329.5,
+          "y": 478.234375,
+          "width": 692,
+          "height": 376.296875,
+          "top": 478.234375,
+          "right": 1021.5,
+          "bottom": 854.53125,
+          "left": 329.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "route": "literacy",
+      "layout": {
+        "width": 1366,
+        "scroll": 1351,
+        "dialog": {
+          "x": 305.5,
+          "y": 45,
+          "width": 740,
+          "height": 810,
+          "top": 45,
+          "right": 1045.5,
+          "bottom": 855,
+          "left": 305.5
+        },
+        "attachment": {
+          "x": 329.5,
+          "y": 478.234375,
+          "width": 692,
+          "height": 376.296875,
+          "top": 478.234375,
+          "right": 1021.5,
+          "bottom": 854.53125,
+          "left": 329.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "route": "archive",
+      "layout": {
+        "width": 1672,
+        "scroll": 1657,
+        "dialog": {
+          "x": 458.5,
+          "y": 47.046875,
+          "width": 740,
+          "height": 846.890625,
+          "top": 47.046875,
+          "right": 1198.5,
+          "bottom": 893.9375,
+          "left": 458.5
+        },
+        "attachment": {
+          "x": 482.5,
+          "y": 517.28125,
+          "width": 692,
+          "height": 376.296875,
+          "top": 517.28125,
+          "right": 1174.5,
+          "bottom": 893.578125,
+          "left": 482.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "route": "literacy",
+      "layout": {
+        "width": 1672,
+        "scroll": 1657,
+        "dialog": {
+          "x": 458.5,
+          "y": 47.046875,
+          "width": 740,
+          "height": 846.890625,
+          "top": 47.046875,
+          "right": 1198.5,
+          "bottom": 893.9375,
+          "left": 458.5
+        },
+        "attachment": {
+          "x": 482.5,
+          "y": 517.28125,
+          "width": 692,
+          "height": 376.296875,
+          "top": 517.28125,
+          "right": 1174.5,
+          "bottom": 893.578125,
+          "left": 482.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "route": "archive",
+      "layout": {
+        "width": 1366,
+        "scroll": 1351,
+        "dialog": {
+          "x": 305.5,
+          "y": 45,
+          "width": 740,
+          "height": 810,
+          "top": 45,
+          "right": 1045.5,
+          "bottom": 855,
+          "left": 305.5
+        },
+        "attachment": {
+          "x": 329.5,
+          "y": 478.234375,
+          "width": 692,
+          "height": 376.296875,
+          "top": 478.234375,
+          "right": 1021.5,
+          "bottom": 854.53125,
+          "left": 329.5
+        },
+        "overlay": false
+      }
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "route": "literacy",
+      "layout": {
+        "width": 1366,
+        "scroll": 1351,
+        "dialog": {
+          "x": 305.5,
+          "y": 45,
+          "width": 740,
+          "height": 810,
+          "top": 45,
+          "right": 1045.5,
+          "bottom": 855,
+          "left": 305.5
+        },
+        "attachment": {
+          "x": 329.5,
+          "y": 478.234375,
+          "width": 692,
+          "height": 376.296875,
+          "top": 478.234375,
+          "right": 1021.5,
+          "bottom": 854.53125,
+          "left": 329.5
+        },
+        "overlay": false
+      }
+    },
+    "Deleting parent record removes all bytes and blocks previous download URL"
+  ],
+  "errors": []
+}

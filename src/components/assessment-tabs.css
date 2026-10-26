@@ -1,0 +1,21 @@
+.assessment-tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dce5ef;
+}
+.assessment-tabs a {
+  padding: 12px 4px;
+  color: #607087;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.assessment-tabs a.active {
+  color: #2878d5;
+  border-bottom-color: #2878d5;
+  font-weight: 600;
+}
+.assessment-tabs a:focus-visible {
+  outline: 2px solid #2878d5;
+  outline-offset: 2px;
+}

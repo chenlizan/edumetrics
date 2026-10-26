@@ -1,0 +1,11 @@
+{
+  "at": "2026-10-26T04:12:06.289Z",
+  "checks": [
+    "MySQL daily save, summary and same-request idempotency",
+    "Daily optimistic version conflict",
+    "prototype/1672: daily dialog, save feedback and desktop layout",
+    "prototype/1366: daily dialog, save feedback and desktop layout",
+    "live/1672: daily dialog, save feedback and desktop layout",
+    "live/1366: daily dialog, save feedback and desktop layout"
+  ]
+}

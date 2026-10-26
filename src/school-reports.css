@@ -1,0 +1,104 @@
+.school-reports{color:#243f64}
+.sr-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.sr-heading h1{font-size:23px;margin:0 0 5px}
+.sr-heading p{font-size:12px;color:#7f91ab;margin:0}
+.sr-filters{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e1e9f4;border-radius:8px;padding:13px 16px;margin-bottom:16px}
+.sr-filters label{display:flex;gap:10px;align-items:center;font-size:12px}
+.sr-filters select,.sr-generate select{border:1px solid #dce5f1;border-radius:5px;padding:8px;background:#fff;color:#345173;min-width:0;font:inherit}
+.sr-search{margin-left:auto;border:1px solid #dce5f1;border-radius:5px;padding:7px 10px}
+.sr-search input{border:0;outline:none;font:inherit;width:190px}
+.school-reports>.metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px}
+.sr-layout{display:grid;grid-template-columns:minmax(320px,0.85fr) minmax(0,1.3fr);gap:16px;align-items:start}
+.sr-library,.sr-preview{min-width:0}
+.sr-library .panel-actions{font-size:10px;color:#8a9bb2}
+.sr-report-list{padding:0 10px;overflow:auto}
+.school-reports .sr-report-list table{width:100%;table-layout:fixed;border-collapse:collapse}
+.school-reports .sr-report-list th,.school-reports .sr-report-list td{font-size:11px;text-align:left;padding:11px 8px;line-height:1.65;border-bottom:1px solid #edf1f7}
+.school-reports .sr-report-list th{background:#edf4fe;color:#557399;font-weight:500}
+.sr-report-list th:first-child{width:40%}
+.sr-report-list th:nth-child(2){width:18%}
+.sr-report-list th:nth-child(3){width:28%}
+.sr-report-list th:last-child{width:14%}
+.sr-report-list button{display:block;text-align:left;color:#315a89;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.sr-report-list button:hover{color:#087bff}
+.sr-report-list tr.selected{background:#eaf4ff}
+.sr-report-list tr.selected button{color:#087bff}
+.sr-report-list time{color:#7c8fa9;font-size:10px}
+.sr-report-list tr:focus-within{outline:2px solid #2586ff;outline-offset:-2px}
+.sr-status{font-size:10px;background:#e7f7f1;color:#29a179;padding:3px 6px;border-radius:4px;white-space:nowrap}
+.sr-library .settings-pager{padding:16px 12px}
+.sr-preview .panel-heading{gap:8px;flex-wrap:wrap}
+.sr-preview .panel-actions{gap:6px}
+.sr-preview .button.small{font-size:11px;padding:5px 8px}
+.sr-paper{background:#fff;margin:15px;padding:24px 24px 20px;border:1px solid #dfe7f2;box-shadow:0 2px 8px #223b5e08;font-size:12px;line-height:1.8;overflow-wrap:anywhere}
+.sr-brand{display:flex;align-items:center;gap:7px;font-size:10px;color:#6b81a0;border-bottom:1px solid #dbe6f4;padding-bottom:12px}
+.sr-brand img{width:23px;height:23px;object-fit:contain}
+.sr-brand span{margin-left:auto}
+.sr-paper>h2{text-align:center;font-size:21px;margin:22px 0 6px;letter-spacing:1px}
+.sr-subtitle{text-align:center;color:#7386a1;font-size:11px}
+.sr-meta{font-size:10px;color:#7a8da7;background:#f7faff;padding:9px 12px;margin:16px 0}
+.sr-meta p{margin:2px 0}
+.sr-paper h3{font-size:13px;color:#2c68ae;margin:20px 0 9px;border-left:3px solid #4c94f2;padding-left:8px}
+.sr-paper ol{padding-left:20px;color:#536c8b}
+.sr-paper footer{font-size:10px;border-top:1px solid #e4eaf4;margin-top:20px;padding-top:12px;color:#8393aa}
+.sr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sr-stats>div{text-align:center;background:#f2f7ff;border-radius:5px;padding:10px 3px}
+.sr-stats span{display:block;color:#7d90aa;font-size:10px}
+.sr-stats strong{display:block;font-size:21px;color:#3586e9}
+.sr-table-scroll{overflow-x:auto}
+.sr-paper table{width:100%;border-collapse:collapse;font-size:10px;min-width:470px}
+.sr-paper th,.sr-paper td{border:1px solid #e2e9f3;padding:7px 5px;text-align:center}
+.sr-paper th{background:#edf4fe;color:#557399;font-weight:500;white-space:nowrap}
+.sr-paper td:first-child{min-width:85px}
+.sr-placeholder{text-align:center;padding:120px 10px;color:#8b9db6}
+.sr-placeholder svg{color:#b9ccea}
+.sr-placeholder small{font-size:11px}
+.sr-generate{padding:8px 24px 24px}
+.sr-generate fieldset{padding:0;margin:0;border:0}
+.sr-generate label{display:flex;flex-direction:column;gap:8px;font-size:13px;margin:14px 0}
+.sr-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sr-form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+.sr-help{font-size:12px;line-height:1.8;color:#7b8da7}
+.sr-paper td{overflow-wrap:anywhere}
+
+@media(max-width:1450px){.sr-layout{grid-template-columns:minmax(300px,.85fr) minmax(0,1.3fr);gap:12px}
+.sr-paper{margin:10px;padding:18px}
+.sr-report-list{padding:0 7px}
+.sr-filters{gap:9px}
+.sr-search input{width:160px}
+.sr-heading h1{font-size:21px}
+}
+
+@media(max-width:1000px){.sr-layout{grid-template-columns:1fr}
+.sr-filters{flex-wrap:wrap}
+.sr-search{margin-left:0}
+}
+
+.app main .school-reports .sr-report-list th,.app main .school-reports .sr-report-list td{font-size:12px!important;padding:9px 7px}
+.app main .school-reports .sr-report-list button{font-size:12px!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sr-report-list td:nth-child(2){white-space:nowrap}
+.app main .school-reports .sr-paper th,.app main .school-reports .sr-paper td{font-size:11px!important;height:auto}
+.sr-heading h1{border-left:4px solid #2884f2;padding-left:10px}
+
+@media print{body:has(.school-reports){background:white!important}
+body:has(.school-reports) .app-header,body:has(.school-reports) .sidebar,body:has(.school-reports) .sr-heading,body:has(.school-reports) .sr-filters,body:has(.school-reports) .metrics,body:has(.school-reports) .sr-library,body:has(.school-reports) .panel-heading,body:has(.school-reports) .modal-backdrop{display:none!important}
+body:has(.school-reports) .app,body:has(.school-reports) main{display:block!important;margin:0!important;padding:0!important;width:100%!important;height:auto!important;min-width:0!important;overflow:visible!important}
+.sr-layout{display:block!important}
+.sr-preview{border:0!important;box-shadow:none!important;background:white!important}
+.sr-paper{border:0;margin:0;padding:0;box-shadow:none}
+.sr-paper table{min-width:0;font-size:9px;table-layout:fixed}
+.sr-paper th{white-space:normal}
+.sr-table-scroll{overflow:visible}
+.sr-paper tr,.sr-stats{break-inside:avoid}
+.sr-paper h3{break-after:avoid}
+}
+
+
+@media print{body:has(.school-reports) .app.role-app.role-school,body:has(.school-reports) .app.role-app.role-school>main{padding:0!important;margin:0!important;background:white!important}
+.school-reports .sr-preview{padding:0!important}
+.school-reports .sr-paper{padding:0!important;margin:0!important}
+.app main .school-reports .sr-paper th,.app main .school-reports .sr-paper td{font-size:9px!important;padding:6px 4px!important;white-space:normal!important}
+.school-reports .sr-paper{font-size:11px}
+.school-reports .sr-paper h2{margin-top:14px}
+}
+

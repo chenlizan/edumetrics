@@ -1,0 +1,81 @@
+{
+  "at": "2026-10-26T02:03:43.310918+00:00",
+  "feature": "教师成长任务批量审核记录查询",
+  "status": "passed",
+  "environment": {
+    "frontend": "http://localhost:5173",
+    "apiPort": 8000,
+    "database": "MySQL",
+    "browser": "Chrome via project Playwright; Browser plugin not available",
+    "modes": [
+      "prototype",
+      "live"
+    ],
+    "viewports": [
+      [
+        1672,
+        941
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "desktopOnly": true
+  },
+  "checks": {
+    "productionBuild": "passed",
+    "frontendTests": 35,
+    "backendTargeted": 20,
+    "backendFull": 195,
+    "browserChecks": 5,
+    "fullE2EScripts": 31,
+    "fullE2EExitCode": 0,
+    "remainingTeacherQaAccounts": 0
+  },
+  "visualChecks": [
+    "page identity",
+    "nonblank",
+    "no framework overlay",
+    "no unexpected console errors",
+    "interaction and retry",
+    "screenshots inspected",
+    "no horizontal overflow"
+  ],
+  "permissions": [
+    "teacher full-roster scope",
+    "school historical task scope",
+    "bureau region scope",
+    "student forbidden",
+    "transfer/revocation hides entire batch"
+  ],
+  "compatibility": [
+    "immutable new snapshots",
+    "legacy missing text explicitly labelled",
+    "legacy actor/name source labelled current",
+    "closed task/wave read-only access",
+    "idempotent replay unchanged"
+  ],
+  "migration": "No new migration; s14b7eac209f",
+  "evidence": [
+    "frontend.log",
+    "backend-targeted.log",
+    "backend-full.log",
+    "checks.json",
+    "browser.log",
+    "e2e-full.log",
+    "prototype-1672-snapshot.png",
+    "live-1366-snapshot.png",
+    "live-1366-legacy.png"
+  ],
+  "knownLimitations": [
+    "Only batch review history, not complete individual review history",
+    "Legacy body snapshots cannot be reconstructed",
+    "No reversal/export/notification feature or separate management UI",
+    "Safari and production-scale load not validated"
+  ],
+  "warnings": [
+    "Existing Starlette/httpx deprecation warning",
+    "Existing large frontend chunk warning"
+  ]
+}

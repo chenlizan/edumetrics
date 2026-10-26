@@ -1,0 +1,18 @@
+/* Shared arrow for native single-line selects, including lazy-loaded pages.
+   Protect only arrow geometry from page-level background/padding shorthands. */
+select:not([multiple]):is(:not([size]), [size="1"]) {
+  appearance: none;
+  background-image: url('/assets/ui/select-chevron.svg') !important;
+  background-position: right 12px center !important;
+  background-size: 14px 14px !important;
+  background-repeat: no-repeat !important;
+  padding-right: 36px !important;
+}
+
+/* Let the OS provide a visible arrow in high-contrast mode. */
+@media (forced-colors: active) {
+  select:not([multiple]):is(:not([size]), [size="1"]) {
+    appearance: auto;
+    background-image: none !important;
+  }
+}

@@ -1,0 +1,25 @@
+
+> edumetrics@1.0.0 build
+> tsc -b && vite build
+
+vite v6.4.4 building for production...
+transforming...
+✓ 1881 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                               0.55 kB │ gzip:   0.37 kB
+dist/assets/AssessmentTabs-C_zWzfsC.css       0.36 kB │ gzip:   0.22 kB
+dist/assets/LiveApp-YIIxxFNn.css              3.68 kB │ gzip:   1.13 kB
+dist/assets/index-Dl3_TffD.css              121.39 kB │ gzip:  24.08 kB
+dist/assets/SettingsWorkspace-DDfsI59V.css  142.49 kB │ gzip:  23.79 kB
+dist/assets/AssessmentTabs-emZqbG-5.js        0.59 kB │ gzip:   0.46 kB
+dist/assets/live-nsqX7ZEV.js                  1.65 kB │ gzip:   0.56 kB
+dist/assets/LiveApp-ZOcw0gX9.js              23.51 kB │ gzip:   7.29 kB
+dist/assets/Drawer-B4ZpFwal.js               31.26 kB │ gzip:  11.00 kB
+dist/assets/BureauApp-CPsbl2wb.js            60.84 kB │ gzip:  20.00 kB
+dist/assets/Charts-Cj_y4yHy.js               65.69 kB │ gzip:  25.64 kB
+dist/assets/Workspace-DpejbBIo.js            82.10 kB │ gzip:  22.62 kB
+dist/assets/index-B54xmMb2.js               281.71 kB │ gzip:  86.66 kB
+dist/assets/SettingsWorkspace-t8En1Ohd.js   310.36 kB │ gzip:  82.61 kB
+dist/assets/xlsx-CbTSpprj.js                429.52 kB │ gzip: 143.08 kB
+✓ built in 2.42s

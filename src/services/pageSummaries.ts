@@ -1,0 +1,14 @@
+import type { RecordRow,Metric } from '../data/mock.ts';
+import { meanAssessment } from './assessment.ts';
+const make=(label:string,value:unknown,icon:string,color='blue',unit=''):Metric=>({label,value:String(value??'—'),icon,color,unit,foot:'当前筛选范围 · 演示样本'});
+export function managementSummary(resource:'teachers'|'classes'|'schoolInfo',rows:RecordRow[]):Metric[] {
+  if(resource==='teachers')return [make('教师账号',rows.length,'Users','blue','个'),make('启用账号',rows.filter(r=>r.status==='启用').length,'CircleCheck','green','个'),make('停用账号',rows.filter(r=>r.status==='停用').length,'Lock','orange','个'),make('任教学科',new Set(rows.map(r=>r.subject).filter(Boolean)).size,'BookOpen','purple','门')];
+  if(resource==='classes')return [make('班级数量',rows.length,'Building2','blue','个'),make('正常班级',rows.filter(r=>r.status==='正常'||r.status==='启用').length,'CircleCheck','green','个'),make('覆盖年级',new Set(rows.map(r=>r.grade).filter(Boolean)).size,'Layers','purple','个'),make('已配班主任',rows.filter(r=>r.teacherId||r.teacher).length,'User','orange','个')];
+  return [];
+}
+export function waveSummary(assignments:RecordRow[],submissions:RecordRow[]):Metric[] {const report=assignments.filter(a=>a.kind==='report'),ids=new Set(report.map(a=>a.id)),records=submissions.filter(s=>ids.has(String(s.assignmentId)));return [make('参与波次',new Set(report.map(r=>r.wave).filter(Boolean)).size,'Layers','blue','个'),make('填报记录',records.length,'FileText','purple','条'),make('待审核记录',records.filter(s=>s.status==='待审核').length,'Hourglass','orange','条'),make('审核通过率',records.length?`${+(records.filter(s=>s.status==='已通过').length/records.length*100).toFixed(1)}%`:'—','CircleCheck','green')];}
+export function reportSummary(rows:RecordRow[]):Metric[] {return [make('报告总数',rows.length,'FileText','blue','份'),make('已生成报告',rows.filter(r=>r.status==='已生成').length,'CircleCheck','green','份'),make('报告类型',new Set(rows.map(r=>r.type).filter(Boolean)).size,'Layers','purple','种'),make('最近生成日期',rows.map(r=>String(r.date||'')).filter(Boolean).sort().at(-1)||'—','CalendarDays','orange')];}
+export function bureauResourceSummary(resource:string,rows:RecordRow[]):Metric[]|undefined {
+  if(resource==='waves')return [make('监测波次',rows.length,'Layers','blue','个'),make('进行中波次',rows.filter(r=>r.status==='进行中').length,'CirclePlay','orange','个'),make('已完成波次',rows.filter(r=>r.status==='已完成').length,'CircleCheck','green','个'),make('平均学校覆盖率',(()=>{const mean=meanAssessment(rows.map(r=>r.progress));return mean===null?'—':`${mean}%`;})(),'School','purple')];
+  if(resource==='indicators')return [make('筛选指标总数',rows.length,'FileText','blue','项'),make('启用指标',rows.filter(r=>r.status==='启用').length,'CircleCheck','green','项'),make('停用指标',rows.filter(r=>r.status==='停用').length,'Lock','orange','项'),make('指标主题',new Set(rows.map(r=>r.dimension).filter(Boolean)).size,'Layers','purple','个')];
+}

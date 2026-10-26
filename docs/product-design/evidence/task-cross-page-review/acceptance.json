@@ -1,0 +1,61 @@
+{
+  "at": "2026-10-26T01:45:14.057420+00:00",
+  "frontendPort": 5173,
+  "apiPort": 8000,
+  "migration": "unchanged: s14b7eac209f",
+  "backend": {
+    "targetedTests": 11,
+    "exitCode": 0,
+    "log": "backend-targeted.log",
+    "fullSuiteRerun": false,
+    "reason": "No backend source changes"
+  },
+  "frontend": {
+    "tests": 35,
+    "build": "passed",
+    "exitCode": 0,
+    "log": "frontend.log"
+  },
+  "browser": {
+    "checks": 5,
+    "modes": [
+      "prototype",
+      "live"
+    ],
+    "viewports": [
+      [
+        1672,
+        941
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "realCapacity": {
+      "students": 56,
+      "reviewed": 50,
+      "unchanged": 6
+    },
+    "log": "checks.json",
+    "visualReview": "Selected roster, page counts, capacity message, confirmation and desktop overflow checked"
+  },
+  "e2e": {
+    "scripts": 30,
+    "singleFullCommand": true,
+    "exitCode": 0,
+    "log": "e2e-full.log"
+  },
+  "cleanup": {
+    "remainingTeacherQaUsers": 0
+  },
+  "remaining": [
+    "Cross-task selection",
+    "Automatic selection of unseen pages",
+    "Automatic batching",
+    "Partial success",
+    "Review undo",
+    "Notifications",
+    "Dedicated batch history UI"
+  ]
+}

@@ -1,0 +1,17 @@
+.school-intervention .if-filters label:nth-child(4){flex:1.6}
+.si-roster-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;height:39px;min-height:39px;color:#7286a5;font-size:12px}
+.si-roster-tools label{display:flex;align-items:center;gap:6px;border:1px solid #dce6f5;border-radius:5px;padding:4px 7px;width:220px}
+.si-roster-tools input{border:0;background:transparent;min-width:0;width:100%;font:inherit;outline:none}
+.si-roster-tools label button{color:#087bff;white-space:nowrap}
+.intervention-shell main .school-intervention .if-roster th:nth-child(2){width:17%}
+.intervention-shell main .school-intervention .if-roster th:nth-child(3){width:25%}
+.intervention-shell main .school-intervention .if-roster th:nth-child(4){width:13%}
+.intervention-shell main .school-intervention .if-roster th:nth-child(5){width:15%}
+.intervention-shell main .school-intervention .if-roster th:nth-child(6){width:15%}
+.intervention-shell main .school-intervention .if-roster th:last-child{width:9%}
+.school-intervention .si-legend{justify-content:flex-end;height:15px}
+.intervention-shell main .school-intervention .if-trend{height:110px;margin-top:0}
+.school-intervention .if-workflow small{font-size:11px;line-height:1.6;color:#7487a4}
+.si-guide ol{font-size:12px;line-height:2;color:#526d91;padding-left:19px;margin:8px 0}
+.si-guide p{font-size:10px;line-height:1.7;color:#8092ad;margin:4px 0}
+@media(max-width:1450px){.si-roster-tools{font-size:11px}.si-roster-tools label{width:180px}.si-guide ol{font-size:11px}.school-intervention .if-workflow small{font-size:10px}}

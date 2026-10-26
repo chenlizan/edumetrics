@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-26T04:11:44.695Z",
+  "base": "http://localhost:5173",
+  "browser": "Chrome / Playwright (Browser plugin not available)",
+  "checks": [
+    "MySQL concurrent creation idempotency and 200/409 version race; role and withdrawal redaction",
+    "Teacher UI create, validation, lost-response idempotent retry, conflict draft retention, complete, history, withdraw, literal HTML",
+    "teacher/prototype/1672: card, pagination, scope controls, no overflow/overlay",
+    "teacher/prototype/1366: card, pagination, scope controls, no overflow/overlay",
+    "teacher/live/1672: card, pagination, scope controls, no overflow/overlay",
+    "teacher/live/1366: card, pagination, scope controls, no overflow/overlay",
+    "school/prototype/1672: card, pagination, scope controls, no overflow/overlay",
+    "school/prototype/1366: card, pagination, scope controls, no overflow/overlay",
+    "school/live/1672: card, pagination, scope controls, no overflow/overlay",
+    "school/live/1366: card, pagination, scope controls, no overflow/overlay",
+    "bureau/prototype/1672: card, pagination, scope controls, no overflow/overlay",
+    "bureau/prototype/1366: card, pagination, scope controls, no overflow/overlay",
+    "bureau/live/1672: card, pagination, scope controls, no overflow/overlay",
+    "bureau/live/1366: card, pagination, scope controls, no overflow/overlay",
+    "MySQL same-school and cross-school transfer scopes; scores/risk unchanged",
+    "No relevant console or page errors"
+  ]
+}

@@ -1,0 +1,50 @@
+ Image edumetrics-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 536B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 250B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 14.68kB done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704
+#6 resolve docker.io/library/python:3.12-slim@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt .
+#8 CACHED
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [5/5] COPY . .
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:2dec3d488e339a117cbc9cd5e5fb48ad50f3282c59e4e3d62badf28109d4fe12 done
+#11 exporting config sha256:744e5b69f9f70901b1d5e7c3abff4050706b6f499aa5a6d0e9b53acf8e9dd6ca done
+#11 exporting attestation manifest sha256:fb8e64567ca6fb4de6f042ecdd4e509c1748b368d0d8a3874f511d529dc5db1b
+#11 exporting attestation manifest sha256:fb8e64567ca6fb4de6f042ecdd4e509c1748b368d0d8a3874f511d529dc5db1b done
+#11 exporting manifest list sha256:4fabb383832e6e3ba741c498d6132600e31112945d62cd4c0ae947546a61c891 done
+#11 naming to docker.io/library/edumetrics-api:latest done
+#11 unpacking to docker.io/library/edumetrics-api:latest 0.0s done
+#11 DONE 0.1s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image edumetrics-api Built 

@@ -1,0 +1,238 @@
+Running qa/teacher-workbench.mjs
+Teacher workbench QA passed [{"mode":"prototype","width":1672,"dims":{"width":1672,"scroll":1657,"broken":0,"overlay":false,"metrics":5,"panels":6,"quickBottom":936,"paginationClipped":false},"passed":true,"console":[],"interactions":["教师/班级/波次/会话隔离","五卡/六面板/快捷入口首屏","趋势2/4次/主题分页","关注主题/搜索/分页/详情","任务分类/分页/详情/通知边界","消息分页/完整预览不标已读","空班/低样本/学年联动/503重试","真实班级及填报入口"]},{"mode":"prototype","width":1366,"dims":{"width":1366,"scroll":1351,"broken":0,"overlay":false,"metrics":5,"panels":6,"quickBottom":892,"paginationClipped":false},"passed":true,"console":[],"interactions":["教师/班级/波次/会话隔离","五卡/六面板/快捷入口首屏","趋势2/4次/主题分页","关注主题/搜索/分页/详情","任务分类/分页/详情/通知边界","消息分页/完整预览不标已读","空班/低样本/学年联动/503重试","真实班级及填报入口"]},{"mode":"live","width":1672,"dims":{"width":1672,"scroll":1657,"broken":0,"overlay":false,"metrics":5,"panels":6,"quickBottom":936,"paginationClipped":false},"passed":true,"console":[],"interactions":["教师/班级/波次/会话隔离","五卡/六面板/快捷入口首屏","趋势2/4次/主题分页","关注主题/搜索/分页/详情","任务分类/分页/详情/通知边界","消息分页/完整预览不标已读","空班/低样本/学年联动/503重试","真实班级及填报入口"]},{"mode":"live","width":1366,"dims":{"width":1366,"scroll":1351,"broken":0,"overlay":false,"metrics":5,"panels":6,"quickBottom":892,"paginationClipped":false},"passed":true,"console":[],"interactions":["教师/班级/波次/会话隔离","五卡/六面板/快捷入口首屏","趋势2/4次/主题分页","关注主题/搜索/分页/详情","任务分类/分页/详情/通知边界","消息分页/完整预览不标已读","空班/低样本/学年联动/503重试","真实班级及填报入口"]},{"noAssignedClass":true,"noWave":true,"revocationClearsWorkAndMessages":true}]
+Running qa/teacher-classes.mjs
+Teacher classes QA passed [{"mode":"prototype","width":1672,"dims":{"width":1672,"scroll":1657,"broken":0,"overlay":false,"pagerBottom":714,"panelBottom":726,"bottom":956},"passed":true,"interactions":["分页及页大小","零分详情","搜索与完整筛选导出","全班统计不随搜索变化","低样本与空班","503重试","同校未授权及跨校隔离"]},{"mode":"prototype","width":1366,"dims":{"width":1366,"scroll":1351,"broken":0,"overlay":false,"pagerBottom":681,"panelBottom":691,"bottom":938},"passed":true,"interactions":["分页及页大小","零分详情","搜索与完整筛选导出","全班统计不随搜索变化","低样本与空班","503重试","同校未授权及跨校隔离"]},{"mode":"live","width":1672,"dims":{"width":1672,"scroll":1657,"broken":0,"overlay":false,"pagerBottom":714,"panelBottom":726,"bottom":956},"passed":true,"interactions":["分页及页大小","零分详情","搜索与完整筛选导出","全班统计不随搜索变化","低样本与空班","503重试","同校未授权及跨校隔离"]},{"mode":"live","width":1366,"dims":{"width":1366,"scroll":1351,"broken":0,"overlay":false,"pagerBottom":681,"panelBottom":691,"bottom":938},"passed":true,"interactions":["分页及页大小","零分详情","搜索与完整筛选导出","全班统计不随搜索变化","低样本与空班","503重试","同校未授权及跨校隔离"]}]
+Running qa/teacher-modules.mjs
+Checking prototype 1672 students
+Checking prototype 1672 analysis
+Checking prototype 1672 intervention
+Checking prototype 1672 communication
+Checking prototype 1672 tasks
+Checking prototype 1366 students
+Checking prototype 1366 analysis
+Checking prototype 1366 intervention
+Checking prototype 1366 communication
+Checking prototype 1366 tasks
+Checking live 1672 students
+Checking live 1672 analysis
+Checking live 1672 intervention
+Checking live 1672 communication
+Checking live 1672 tasks
+Checking live 1366 students
+Checking live 1366 analysis
+Checking live 1366 intervention
+Checking live 1366 communication
+Checking live 1366 tasks
+FAIL UI 学生发展监测与评价平台
+当前角色：
+班主任/教师
+王老师
+教师工作台验收学校
+我的工作台
+班级管理
+学生成长档案
+分析评价
+干预反馈
+家校沟通
+任务中心
+数据填报
+任务中心
+
+安排班级事务，跟进学生成长记录与审核进度
+
+数据读取：2026/10/23 20:38:43
+导出任务
+发布任务
+负责班级
+全部负责班级
+高一 · 一班
+高一 · 二班
+高一 · 低样本班
+高一 · 空班
+任务类型
+全部类型
+成长任务
+班级事务
+数据填报
+任务状态
+全部状态
+待开始
+进行中
+待提交
+已退回
+待审核
+已完成
+已关闭
+截止日期起
+截止日期止
+任务名称
+仅看逾期
+查询
+重置
+今日待办
+0项
+今日截止 · 教师可处理
+本周任务
+0项
+周一至周日 · 截止日期
+已完成任务
+0项
+事务完成／成长或填报通过
+逾期任务
+0项
+超过截止日期且未完成
+待审核记录
+0份
+当前授权范围 · 可审核提交
+我的班级任务
+任务列表
+状态看板
+任务名称	类型	班级	截止日期	提交进度	状态	操作
+真实成长记录验收
+王老师
+	成长任务	一班	2030-12-31	
+0 / 12 通过
+	
+进行中	查看详情
+共 1 条 · 第 1 / 1 页
+上一页
+下一页
+本周日程
+一
+10-19
+暂无截止任务
+二
+10-20
+暂无截止任务
+三
+10-21
+暂无截止任务
+四
+10-22
+暂无截止任务
+五
+10-23
+暂无截止任务
+六
+10-24
+暂无截止任务
+日
+10-25
+暂无截止任务
+处理提醒
+0 份成长记录待审核
+
+查看学生提交内容，填写审核依据后通过或退回。
+
+0 项任务已逾期
+
+逾期为时间提醒，不会自动改变任务状态。
+
+快捷入口
+数据填报
+采集任务、提交与学校审核
+干预跟进
+支持方案与行动记录
+
+统计随当前筛选变化，涵盖全部结果。成长记录审核不修改测评成绩；填报按当前授权班级记录计数。
+
+真实成长记录验收
+已发布
+成长任务 · 截止 2030-12-31
+刷新详情
+任务要求
+
+提交一段真实学习感想。
+
+学生成长记录
+学生0-01
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-07
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-04
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-10
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-02
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-08
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-05
+待开始
+版本 1
+
+尚未提交记录
+
+学生0-06
+待开始
+版本 1
+
+尚未提交记录
+
+共 12 条 · 第 1 / 2 页
+上一页
+下一页
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: '退回修改', exact: true })[22m
+
+    at /Users/chenlizan/Documents/EduMetrics/qa/teacher-modules.mjs:83:116 {
+  log: [
+    "  - waiting for getByRole('button', { name: '退回修改', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.19.0
+node:internal/errors:985
+  const err = new Error(message);
+              ^
+
+Error: Command failed: /Users/chenlizan/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node qa/teacher-modules.mjs
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:942:11)
+    at execFileSync (node:child_process:978:15)
+    at file:///Users/chenlizan/Documents/EduMetrics/[eval1]:2:134
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async node:internal/modules/esm/loader:224:26
+    at async ModuleLoader.executeModuleJob (node:internal/modules/esm/loader:221:20)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 14279,
+  stdout: null,
+  stderr: null
+}
+
+Node.js v24.19.0
