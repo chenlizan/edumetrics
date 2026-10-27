@@ -1,0 +1,173 @@
+{
+  "date": "2026-10-27",
+  "base": "http://localhost:5173",
+  "browser": "Playwright / Chrome",
+  "reason": "Browser plugin not available",
+  "results": [
+    {
+      "case": "bureau/prototype/1672",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/bureau-prototype-1672-import-preview.png",
+        "docs/product-design/evidence/school-types/bureau-prototype-1672-types.png"
+      ],
+      "checks": [
+        "template-download",
+        "guide",
+        "invalid-type",
+        "csv-preview-commit",
+        "list-detail",
+        "full-counts",
+        "private-pagination",
+        "filter-reset",
+        "unclassified-drilldown",
+        "reload",
+        "identity",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "bureau/prototype/1366",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/bureau-prototype-1366-import-preview.png",
+        "docs/product-design/evidence/school-types/bureau-prototype-1366-types.png"
+      ],
+      "checks": [
+        "template-download",
+        "guide",
+        "invalid-type",
+        "csv-preview-commit",
+        "list-detail",
+        "full-counts",
+        "private-pagination",
+        "filter-reset",
+        "unclassified-drilldown",
+        "reload",
+        "identity",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "bureau/live/1672",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/bureau-live-1672-import-preview.png",
+        "docs/product-design/evidence/school-types/bureau-live-1672-types.png"
+      ],
+      "checks": [
+        "template-download",
+        "guide",
+        "invalid-type",
+        "csv-preview-commit",
+        "list-detail",
+        "full-counts",
+        "private-pagination",
+        "filter-reset",
+        "unclassified-drilldown",
+        "reload",
+        "identity",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "bureau/live/1366",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/bureau-live-1366-import-preview.png",
+        "docs/product-design/evidence/school-types/bureau-live-1366-types.png",
+        "docs/product-design/evidence/school-types/bureau-live-1366-generic-import.png"
+      ],
+      "checks": [
+        "template-download",
+        "guide",
+        "invalid-type",
+        "csv-preview-commit",
+        "list-detail",
+        "full-counts",
+        "private-pagination",
+        "filter-reset",
+        "unclassified-drilldown",
+        "reload",
+        "identity",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "xlsx-legacy-blank-explicit-clear",
+      "status": "passed"
+    },
+    {
+      "case": "school/prototype/1672",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/school-prototype-1672-types.png"
+      ],
+      "checks": [
+        "school-scope",
+        "read-only",
+        "type-drilldown",
+        "empty-filter",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "school/prototype/1366",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/school-prototype-1366-types.png"
+      ],
+      "checks": [
+        "school-scope",
+        "read-only",
+        "type-drilldown",
+        "empty-filter",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "school/live/1672",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/school-live-1672-types.png"
+      ],
+      "checks": [
+        "school-scope",
+        "read-only",
+        "type-drilldown",
+        "empty-filter",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    },
+    {
+      "case": "school/live/1366",
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/school-types/school-live-1366-types.png"
+      ],
+      "checks": [
+        "school-scope",
+        "read-only",
+        "type-drilldown",
+        "empty-filter",
+        "console",
+        "no-overlay",
+        "no-overflow"
+      ]
+    }
+  ]
+}

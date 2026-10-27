@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-26",
+  "artifact": "output/pdf/教育局管理员使用说明书.pdf",
+  "page_count": 18,
+  "bytes": 3659966,
+  "page_title_checks": "18/18 passed",
+  "text_extraction": "18/18 nonempty",
+  "visual_review": "All 18 rendered pages inspected in contact-1.jpg through contact-3.jpg; no text overlap or clipping observed",
+  "screenshots": "Existing project acceptance screenshots, fictional test data; not a new browser acceptance",
+  "product_changes": false,
+  "business_tests_run": false
+}

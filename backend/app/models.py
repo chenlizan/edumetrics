@@ -1,5 +1,5 @@
 from datetime import date, datetime, timezone
-from sqlalchemy import Boolean, Date, DateTime, ForeignKey, Integer, JSON, String, Text, UniqueConstraint, Index, LargeBinary
+from sqlalchemy import Boolean, CheckConstraint, Date, DateTime, ForeignKey, Integer, JSON, String, Text, UniqueConstraint, Index, LargeBinary
 from sqlalchemy.dialects.mysql import MEDIUMBLOB
 from sqlalchemy.orm import Mapped, mapped_column
 from .db import Base
@@ -112,6 +112,9 @@ class Region(Base):
     indicator_revision: Mapped[int] = mapped_column(Integer, default=1, server_default="1")
 
 
+SCHOOL_TYPES = ("公办", "民办", "其他")
+
+
 class School(Base):
     __tablename__ = "schools"
     id: Mapped[str] = mapped_column(String(36), primary_key=True)
@@ -119,6 +122,11 @@ class School(Base):
     code: Mapped[str] = mapped_column(String(40), unique=True)
     name: Mapped[str] = mapped_column(String(160))
     stage: Mapped[str] = mapped_column(String(30), default="")
+    school_type: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    __table_args__ = (
+        CheckConstraint("school_type IS NULL OR school_type IN ('公办', '民办', '其他')", name="ck_schools_type"),
+        Index("ix_schools_region_type", "region_id", "school_type"),
+    )
 
 
 class ClassRoom(Base):

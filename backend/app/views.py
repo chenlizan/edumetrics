@@ -6,7 +6,7 @@ from .models import DynamicAssessment, IndicatorVersion, Assessment, CaseEvent, 
 
 
 def school_row(row: School) -> dict:
-    return {"id": row.id, "schoolId": row.id, "regionId": row.region_id, "code": row.code, "name": row.name, "school": row.name, "stage": row.stage, "status": "正常"}
+    return {"id": row.id, "schoolId": row.id, "regionId": row.region_id, "code": row.code, "name": row.name, "school": row.name, "stage": row.stage, "type": row.school_type, "status": "正常"}
 
 
 def class_row(db: Session, row: ClassRoom) -> dict:

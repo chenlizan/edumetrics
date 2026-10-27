@@ -6,7 +6,7 @@ from sqlalchemy import delete, func, or_, select, update
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 from .db import get_db
-from .models import AuditLog, ClassRoom, Region, School, SessionToken, Student, TeacherClass, User
+from .models import AuditLog, ClassRoom, Region, SCHOOL_TYPES, School, SessionToken, Student, TeacherClass, User
 from .scopes import get_class, get_student, schools_query
 from .security import current_user, hasher, identity, new_id, require_role
 
@@ -222,6 +222,34 @@ def settings_summary(actor: User = Depends(current_user), db: Session = Depends(
     return {"total": sum(r["total"] for r in roles.values()), "active": sum(r["active"] for r in roles.values()),
             "inactive": sum(r["inactive"] for r in roles.values()), "roles": roles,
             "schools": db.scalar(select(func.count()).select_from(schools_query(actor).subquery())) or 0}
+
+
+@router.get("/settings/school-catalog")
+def school_catalog(actor: User = Depends(current_user), db: Session = Depends(get_db)):
+    require_role(actor, "bureau", "school")
+    scoped = schools_query(actor).subquery()
+    student_counts = (select(Student.school_id, func.count().label("students"))
+                      .where(Student.school_id.in_(select(scoped.c.id)))
+                      .group_by(Student.school_id).subquery())
+    stage = func.trim(scoped.c.stage)
+    rows = db.execute(select(stage, scoped.c.school_type, func.count(), func.coalesce(func.sum(student_counts.c.students), 0))
+                      .select_from(scoped.outerjoin(student_counts, scoped.c.id == student_counts.c.school_id))
+                      .group_by(stage, scoped.c.school_type).order_by(stage)).all()
+    by_stage, by_type = {}, {}
+    for name, school_type, count, students in rows:
+        for groups, key in ((by_stage, name or ""), (by_type, school_type or "")):
+            group = groups.setdefault(key, {"name": key, "schools": 0, "students": 0})
+            group["schools"] += count
+            group["students"] += int(students)
+    stages = list(by_stage.values())
+    types = [by_type[key] for key in (*SCHOOL_TYPES, "") if key in by_type]
+    total = sum(row["schools"] for row in stages)
+    students = sum(row["students"] for row in stages)
+    region = db.get(Region, actor.region_id)
+    return {"totalSchools": total,
+            "regions": [{"id": region.id, "name": region.name, "schools": total, "students": students}] if region else [],
+            "stages": stages, "schoolTypes": {"available": True, "options": SCHOOL_TYPES,
+                "unclassified": by_type.get("", {}).get("schools", 0), "items": types}}
 
 
 @router.get("/audit-logs")

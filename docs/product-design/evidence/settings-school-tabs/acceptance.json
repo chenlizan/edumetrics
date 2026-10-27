@@ -1,0 +1,233 @@
+{
+  "date": "2026-10-27",
+  "base": "http://localhost:5173",
+  "browser": "Playwright / Chrome",
+  "reason": "Browser plugin not available",
+  "results": [
+    {
+      "role": "bureau",
+      "mode": "prototype",
+      "width": 1672,
+      "height": 941,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1672-regions.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1672-types.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1672-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "bureau",
+      "mode": "prototype",
+      "width": 1366,
+      "height": 900,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1366-regions.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1366-types.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-prototype-1366-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "bureau",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1672-regions.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1672-types.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1672-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "bureau",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1366-regions.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1366-types.png",
+        "docs/product-design/evidence/settings-school-tabs/bureau-live-1366-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "school",
+      "mode": "prototype",
+      "width": 1672,
+      "height": 941,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/school-prototype-1672-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "school",
+      "mode": "prototype",
+      "width": 1366,
+      "height": 900,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/school-prototype-1366-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "school",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/school-live-1672-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "role": "school",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "status": "passed",
+      "screenshots": [
+        "docs/product-design/evidence/settings-school-tabs/school-live-1366-stages.png"
+      ],
+      "checks": [
+        "identity",
+        "not-blank",
+        "no-overlay",
+        "console",
+        "overflow",
+        "four-tabs",
+        "reload",
+        "history",
+        "keyboard",
+        "scope",
+        "search-preservation",
+        "drilldown",
+        "parent-tabs"
+      ]
+    },
+    {
+      "case": "503-retry",
+      "status": "passed",
+      "expectedConsoleErrors": 2
+    },
+    {
+      "case": "empty-catalog-fixture",
+      "status": "passed"
+    },
+    {
+      "case": "missing-stage-fixture",
+      "status": "passed"
+    },
+    {
+      "case": "invalid-section-fallback",
+      "status": "passed"
+    }
+  ]
+}

@@ -7,10 +7,11 @@ from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile
 from openpyxl import load_workbook
 from pydantic import BaseModel
 from sqlalchemy import select
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .db import get_db
-from .models import AuditLog, Assessment, ClassRoom, ImportBatch, School, Student, User, Wave
+from .models import AuditLog, Assessment, ClassRoom, ImportBatch, SCHOOL_TYPES, School, Student, User, Wave
 from .security import current_user, require_role, new_id
 from .waves import guard_write
 from .indicator_imports import CONFIG_HEADERS
@@ -20,7 +21,7 @@ router = APIRouter(prefix="/api/v1/imports", tags=["imports"])
 HEADERS = {
     "indicators": CONFIG_HEADERS,
     "dynamic-assessments": [],
-    "schools": ["school_code", "name", "stage"],
+    "schools": ["school_code", "name", "stage", "school_type"],
     "classes": ["school_code", "class_code", "name", "grade", "stage"],
     "students": ["school_code", "class_code", "student_no", "name", "gender", "phone", "risk"],
     "assessments": ["school_code", "student_no", "wave_code", "score"] + [f"dimension_{i}" for i in range(1, 7)] + [f"subject_{i}" for i in range(1, 7)],
@@ -68,6 +69,12 @@ def validate(db: Session, user: User, kind: str, rows: list[dict]) -> list[dict]
     missing = set(REQUIRED[kind]) - set(rows[0])
     if missing:
         return [{"row": 1, "column": key, "message": "缺少必填列"} for key in sorted(missing)]
+    if kind == "schools":
+        unknown = set().union(*(row.keys() for row in rows)) - set(HEADERS[kind])
+        if unknown:
+            return [{"row": 1, "column": str(key) if key is not None else "file",
+                     "message": "不支持的列，请使用最新学校模板" if key is not None else "数据行超出表头列数"}
+                    for key in sorted(unknown, key=str)]
     seen = set()
     for number, row in enumerate(rows, 2):
         for field in REQUIRED[kind]:
@@ -75,6 +82,12 @@ def validate(db: Session, user: User, kind: str, rows: list[dict]) -> list[dict]
                 errors.append({"row": number, "column": field, "message": "不能为空"})
         code = str(row.get("school_code") or "").strip()
         school = db.scalar(select(School).where(School.code == code, School.region_id == user.region_id))
+        if kind == "schools":
+            school_type = str(row.get("school_type") or "").strip()
+            if school_type and school_type not in (*SCHOOL_TYPES, "未录入"):
+                errors.append({"row": number, "column": "school_type", "message": "须为公办、民办、其他或未录入；留空保留原类型"})
+            if not school and db.scalar(select(School.id).where(School.code == code)):
+                errors.append({"row": number, "column": "school_code", "message": "学校编码不可用，请核对"})
         if kind != "schools" and not school:
             errors.append({"row": number, "column": "school_code", "message": "学校不存在，请先导入学校"})
         if kind == "classes":
@@ -222,6 +235,9 @@ def commit(body: CommitInput, user: User = Depends(current_user), db: Session = 
                 school = school or School(id=str(uuid4()), region_id=user.region_id, code=school_code, name="")
                 school.name = str(row["name"]).strip()
                 school.stage = str(row.get("stage") or "").strip()
+                school_type = str(row.get("school_type") or "").strip()
+                if school_type:
+                    school.school_type = None if school_type == "未录入" else school_type
                 db.add(school)
             elif batch.kind == "classes":
                 code = str(row["class_code"]).strip()
@@ -249,6 +265,11 @@ def commit(body: CommitInput, user: User = Depends(current_user), db: Session = 
         batch.status = "已提交"
         db.add(AuditLog(id=str(uuid4()), actor_id=user.id, action="import." + batch.kind, target_id=batch.id))
         db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+        if batch.kind == "schools":
+            raise HTTPException(409, "学校数据已变化或编码不可用，请重新预览后导入") from exc
+        raise
     except Exception:
         db.rollback()
         raise

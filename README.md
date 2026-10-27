@@ -43,6 +43,14 @@ docker compose exec -e DEMO_SEED=true api python -m app.seed_demo
 
 该命令只允许空用户库，不能覆盖已有数据。四个演示账号为 `bureau_demo`、`school_demo`、`teacher_demo`、`student_demo`，密码均为 `DemoPass123!`。开发模式的登录页默认填入 `bureau_demo` 和演示密码；正式构建不预填。正式环境不执行种子命令；先通过 `python -m app.bootstrap --region-id <区域编码> --region-name <区域名称> --account <管理员账号> --name <姓名>` 创建第一个管理员，密码在终端交互输入。
 
+## 系统设置 · 学校分类
+
+教育局／学校管理员在“系统设置 → 学校管理”可切换学校列表、行政区划、学校类型和学段管理。分类选中状态保存在地址的 `section=regions|types|stages` 参数，刷新及前进／后退可恢复；旧 `?tab=schools` 仍默认学校列表。行政区划、学校类型及学段展示完整授权范围的真实学校／学生数，可点“查看学校”进入对应筛选；学校列表和详情同步显示类型。类型采用公办／民办／其他，历史未填写学校单列“未录入”。类型由教育局通过学校导入维护，学校管理员只读本校。
+
+学校模板表头为 `school_code,name,stage,school_type`，CSV／XLSX 均支持。旧三列模板、类型缺列或留空保留已有类型，新学校留空为未录入；填写“未录入”明确清空原类型。非法类型、错误列名或多余数据列在预览报错，不能提交；重复提交同一批次不会重复写入。
+
+`GET /api/v1/settings/school-catalog` 仅教育局／学校管理员可用，返回行政区、类型和学段统计；`GET /schools` 支持组合 `schoolType=公办|民办|其他|未录入`，以及 `stageMatch=exact` 的学段分类联动，原有学段包含筛选保持兼容。本轮新增迁移 `v17eacb6532f`（可空学校类型、合法值约束及区域＋类型索引），更新时运行 `docker compose up -d --build api`，容器启动会自动迁移，保留既有学校及历史关联；前端继续复用 5173、API8000。专项命令 `E2E_URL=http://localhost:5173 node qa/school-types.mjs` 及 `node qa/settings-school-tabs.mjs` 已纳入 `npm run test:e2e`。规则与实际结果见[系统设置设计](docs/product-design/system-settings.md)。
+
 ## 核心流程
 
 - 教育局或学校管理员发布面向学校的填报任务；教师提交所负责班级记录，学校审核或退回，全部通过后汇总提交。

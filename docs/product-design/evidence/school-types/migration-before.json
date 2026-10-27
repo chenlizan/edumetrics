@@ -1,0 +1,11 @@
+{
+  "schools": 9024,
+  "originalFieldsSha256": "ea4a0e45013d9726dbeb406253ee5f3825021686830c32bcef64e6ed394c9070",
+  "columns": [
+    "id",
+    "region_id",
+    "code",
+    "name",
+    "stage"
+  ]
+}

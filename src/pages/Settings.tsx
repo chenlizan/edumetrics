@@ -6,7 +6,7 @@ import type { RoleId, UserIdentity } from "../services/auth";
 import { live } from "../services/live";
 import type { ImportPreview, LiveRow, StudentRow } from "../services/live";
 import type { Page } from "../services/http";
-import { settings } from "../services/settings";
+import { settings, SCHOOL_TYPES, SCHOOL_IMPORT_HELP, SCHOOL_IMPORT_LABELS } from "../services/settings";
 import type { AccountInput, AccountRow, AuditRow } from "../services/settings";
 import "../settings.css";
 
@@ -848,6 +848,79 @@ function Accounts({
     </Panel>
   );
 }
+const schoolSections = [
+  { key: "schools", label: "学校列表" },
+  { key: "regions", label: "行政区划" },
+  { key: "types", label: "学校类型" },
+  { key: "stages", label: "学段管理" },
+] as const;
+type SchoolSection = (typeof schoolSections)[number]["key"];
+function currentSchoolSection(): SchoolSection {
+  const key = new URLSearchParams(location.hash.split("?")[1] || "").get("section");
+  return schoolSections.find((item) => item.key === key)?.key || "schools";
+}
+
+function SchoolCatalogView({
+  section,
+  revision,
+  onSchools,
+}: {
+  section: Exclude<SchoolSection, "schools">;
+  revision: number;
+  onSchools: (filters: { regionId?: string; stage?: string; schoolType?: string }) => void;
+}) {
+  const remote = useRemote(settings.schoolCatalog, String(revision));
+  return (
+    <RemoteState remote={remote}>
+      {remote.data && (section === "types" ? (
+        <>
+          <p className="settings-note">
+            按当前授权范围统计学校办学性质，共 {remote.data.totalSchools} 所学校，其中 {remote.data.schoolTypes.unclassified} 所未录入类型。教育局可通过导入学校补充或更新类型。
+          </p>
+          {remote.data.schoolTypes.items.length ? (
+            <GridTable headers={["学校类型", "学校数", "在校学生数", "操作"]}>
+              {remote.data.schoolTypes.items.map((row) => (
+                <tr key={row.name}>
+                  <td>{row.name || "未录入"}</td><td>{row.schools} 所</td><td>{row.students} 人</td>
+                  <td><Button small onClick={() => onSchools({ schoolType: row.name || "未录入" })}>查看学校</Button></td>
+                </tr>
+              ))}
+            </GridTable>
+          ) : <p className="settings-empty">暂无学校类型记录</p>}
+          <div className="settings-pager"><Button small onClick={() => onSchools({})}>查看全部学校</Button></div>
+        </>
+      ) : section === "regions" ? (
+        <>
+          <p className="settings-note">展示当前授权范围所属行政区及学校、学生数量。</p>
+          <GridTable headers={["行政区名称", "学校数", "在校学生数", "操作"]}>
+            {remote.data.regions.map((row) => (
+              <tr key={row.id}>
+                <td>{row.name}</td><td>{row.schools} 所</td><td>{row.students} 人</td>
+                <td><Button small onClick={() => onSchools({ regionId: row.id })}>查看学校</Button></td>
+              </tr>
+            ))}
+          </GridTable>
+          {!remote.data.regions.length && <p className="settings-empty">暂无行政区划记录</p>}
+        </>
+      ) : (
+        <>
+          <p className="settings-note">按学校已录入的学段统计；多学段学校按完整学段组合单列，学生数为这些学校的当前在校人数。</p>
+          {remote.data.stages.length ? (
+            <GridTable headers={["学校学段", "学校数", "在校学生数", "操作"]}>
+              {remote.data.stages.map((row) => (
+                <tr key={row.name}>
+                  <td>{row.name || "未录入学段"}</td><td>{row.schools} 所</td><td>{row.students} 人</td>
+                  <td>{row.name ? <Button small onClick={() => onSchools({ stage: row.name })}>查看学校</Button> : "—"}</td>
+                </tr>
+              ))}
+            </GridTable>
+          ) : <p className="settings-empty">暂无学段记录</p>}
+        </>
+      ))}
+    </RemoteState>
+  );
+}
+
 function Schools({
   revision,
   onView,
@@ -859,16 +932,36 @@ function Schools({
   onImport: () => void;
   user: UserIdentity;
 }) {
+  const [section, setSection] = useState(currentSchoolSection);
+  const changeSection = (value: SchoolSection) => {
+    setSection(value);
+    setMenuId(null);
+    const params = new URLSearchParams(location.hash.split("?")[1] || "");
+    params.set("tab", "schools");
+    if (value === "schools") params.delete("section");
+    else params.set("section", value);
+    location.hash = `${user.role}/settings?${params}`;
+  };
+  useEffect(() => {
+    const update = () => {
+      setSection(currentSchoolSection());
+      setMenuId(null);
+    };
+    addEventListener("hashchange", update);
+    return () => removeEventListener("hashchange", update);
+  }, []);
   const [draft, setDraft] = useState(""),
     [q, setQ] = useState(""),
     [page, setPage] = useState(1),
     [regionId, setRegionId] = useState(""),
     [stage, setStage] = useState(""),
+    [schoolType, setSchoolType] = useState(""),
+    [stageExact, setStageExact] = useState(false),
     [menuId, setMenuId] = useState<string | null>(null),
     [districtName, setDistrictName] = useState(
       user.role === "bureau" ? user.organization : "所属行政区",
     );
-  const query = { page, size: 20, q, regionId, stage };
+  const query = { page, size: 20, q, regionId, stage, schoolType, stageMatch: stageExact ? "exact" : "contains" };
   const remote = useRemote(
     () => live.list<LiveRow>("schools", query),
     JSON.stringify({ ...query, revision }),
@@ -907,22 +1000,35 @@ function Schools({
             role="tablist"
             aria-label="学校管理分类"
           >
-            <button role="tab" aria-selected="true" className="active">
-              学校列表
-            </button>
-            {["行政区划", "学校类型", "学段管理"].map((label) => (
+            {schoolSections.map((item, index) => (
               <button
-                key={label}
+                key={item.key}
+                id={`school-section-${item.key}`}
+                type="button"
                 role="tab"
-                aria-selected="false"
-                disabled
-                title="暂未开放配置"
+                aria-selected={section === item.key}
+                aria-controls="school-section-panel"
+                tabIndex={section === item.key ? 0 : -1}
+                className={section === item.key ? "active" : ""}
+                onClick={() => changeSection(item.key)}
+                onKeyDown={(event) => {
+                  const next = event.key === "ArrowRight" ? (index + 1) % schoolSections.length
+                    : event.key === "ArrowLeft" ? (index + schoolSections.length - 1) % schoolSections.length
+                    : event.key === "Home" ? 0 : event.key === "End" ? schoolSections.length - 1 : -1;
+                  if (next < 0) return;
+                  event.preventDefault();
+                  changeSection(schoolSections[next].key);
+                  document.getElementById(`school-section-${schoolSections[next].key}`)?.focus();
+                }}
               >
-                {label}
+                {item.label}
               </button>
             ))}
           </div>
-          <form
+          {section === "types" && user.role === "bureau" && (
+            <Button primary small icon="Plus" onClick={onImport}>导入学校</Button>
+          )}
+          {section === "schools" && <form
             className="school-management-filters"
             onSubmit={(event) => {
               event.preventDefault();
@@ -964,14 +1070,24 @@ function Schools({
               <option value="">全部行政区</option>
               <option value={user.regionId}>{districtName}</option>
             </select>
-            <select aria-label="筛选学校类型" disabled title="学校类型尚未录入">
-              <option>全部学校类型</option>
+            <select
+              aria-label="筛选学校类型"
+              value={schoolType}
+              onChange={(event) => {
+                setSchoolType(event.target.value);
+                setPage(1);
+                setMenuId(null);
+              }}
+            >
+              <option value="">全部学校类型</option>
+              {[...SCHOOL_TYPES, "未录入"].map((value) => <option key={value} value={value}>{value}</option>)}
             </select>
             <select
               aria-label="筛选学段"
               value={stage}
               onChange={(event) => {
                 setStage(event.target.value);
+                setStageExact(false);
                 setPage(1);
               }}
             >
@@ -981,6 +1097,7 @@ function Schools({
                   {value}
                 </option>
               ))}
+              {stage && !["小学", "初中", "高中"].includes(stage) && <option value={stage}>{stage}</option>}
             </select>
             <Button small type="submit">
               查询
@@ -990,10 +1107,11 @@ function Schools({
                 导入学校
               </Button>
             )}
-          </form>
+          </form>}
         </div>
       </div>
-      <RemoteState remote={remote}>
+      <div id="school-section-panel" role="tabpanel" aria-labelledby={`school-section-${section}`} tabIndex={0}>
+      {section === "schools" ? <RemoteState remote={remote}>
         {remote.data?.items.length ? (
           <div className="table-scroll school-table-scroll">
             <table className="settings-table school-management-table">
@@ -1029,7 +1147,7 @@ function Schools({
                     <td>{(page - 1) * 20 + index + 1}</td>
                     <td>{row.name}</td>
                     <td>{String(row.district || "—")}</td>
-                    <td>{String(row.type || "—")}</td>
+                    <td>{String(row.type || "未录入")}</td>
                     <td>{String(row.stage || "—")}</td>
                     <td>{String(row.students ?? "—")}</td>
                     <td>
@@ -1087,7 +1205,21 @@ function Schools({
             }}
           />
         )}
-      </RemoteState>
+      </RemoteState> : <SchoolCatalogView
+        section={section}
+        revision={revision}
+        onSchools={(filters) => {
+          setDraft("");
+          setQ("");
+          setPage(1);
+          setRegionId(filters.regionId || "");
+          setStage(filters.stage || "");
+          setSchoolType(filters.schoolType || "");
+          setStageExact(!!filters.stage);
+          changeSection("schools");
+        }}
+      />}
+      </div>
     </section>
   );
 }
@@ -1106,7 +1238,7 @@ function SchoolDetail({ id, onClose }: { id: string; onClose: () => void }) {
               <dt>所属行政区</dt>
               <dd>{String(remote.data.district || "—")}</dd>
               <dt>学校类型</dt>
-              <dd>{String(remote.data.type || "—")}</dd>
+              <dd>{String(remote.data.type || "未录入")}</dd>
               <dt>在校学生数</dt>
               <dd>{String(remote.data.students ?? "—")}</dd>
               <dt>学段</dt>
@@ -1220,6 +1352,7 @@ function SchoolImport({
   return (
     <Dialog title="导入学校" busy={busy} onClose={onClose}>
       <div className="modal-body">
+        <p className="settings-note">{SCHOOL_IMPORT_HELP}</p>
         <label className="settings-password">
           CSV / XLSX 文件
           <input
@@ -1261,13 +1394,13 @@ function SchoolImport({
                 {preview.errors.map((r, i) => (
                   <tr key={i}>
                     <td>{r.row}</td>
-                    <td>{r.column}</td>
+                    <td>{SCHOOL_IMPORT_LABELS[r.column] || r.column}</td>
                     <td>{r.message}</td>
                   </tr>
                 ))}
               </GridTable>
             ) : (
-              <GridTable headers={Object.keys(preview.preview[0] || {})}>
+              <GridTable headers={Object.keys(preview.preview[0] || {}).map((key) => SCHOOL_IMPORT_LABELS[key] || key)}>
                 {preview.preview.map((row, i) => (
                   <tr key={i}>
                     {Object.values(row).map((v, j) => (

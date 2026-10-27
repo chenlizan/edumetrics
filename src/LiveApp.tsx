@@ -12,6 +12,7 @@ import type { Metric } from "./data/mock";
 import type { UserIdentity } from "./services/auth";
 import { ROLE_LABELS } from "./services/auth";
 import { live } from "./services/live";
+import { SCHOOL_IMPORT_HELP, SCHOOL_IMPORT_LABELS } from "./services/settings";
 import type {
   AssessmentPoint,
   CaseRow,
@@ -1285,6 +1286,7 @@ function Imports({ onToast }: { onToast: (text: string) => void }) {
     <>
       <Notice text={error} />
       <Panel title="数据导入">
+        {kind === "schools" && <p className="live-import-count">{SCHOOL_IMPORT_HELP}</p>}
         <div className="live-form">
           <label>
             数据类型
@@ -1352,7 +1354,7 @@ function Imports({ onToast }: { onToast: (text: string) => void }) {
               </DataTable>
             ) : (
               <>
-                <DataTable headers={Object.keys(preview.preview[0] || {})}>
+                <DataTable headers={Object.keys(preview.preview[0] || {}).map(key => kind === "schools" ? SCHOOL_IMPORT_LABELS[key] || key : key)}>
                   {preview.preview.map((row, index) => (
                     <tr key={index}>
                       {Object.values(row).map((cell, i) => (

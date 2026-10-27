@@ -229,13 +229,14 @@ def school_management_rows(db: Session, user: User, rows: list[dict]):
     ids = [row["id"] for row in rows]
     counts = dict(db.execute(students_query(db, user).with_only_columns(Student.school_id, func.count())
                             .where(Student.school_id.in_(ids)).group_by(Student.school_id)).all()) if ids else {}
-    return [{**row, "district": region.name if region else None, "type": None,
+    return [{**row, "district": region.name if region else None,
              "students": counts.get(row["id"], 0)} for row in rows]
 
 
 @app.get(f"{PREFIX}/schools")
 def schools(page_no: int = Query(1, alias="page", ge=1), size: int = Query(50, ge=1, le=200),
-            q: str = "", regionId: str = "", stage: str = "",
+            q: str = "", regionId: str = "", stage: str = "", stageMatch: Literal["contains", "exact"] = "contains",
+            schoolType: Literal["", "公办", "民办", "其他", "未录入"] = "",
             user: User = Depends(current_user), db: Session = Depends(get_db)):
     statement = schools_query(user)
     if q.strip():
@@ -243,7 +244,10 @@ def schools(page_no: int = Query(1, alias="page", ge=1), size: int = Query(50, g
     if regionId:
         statement = statement.where(School.region_id == regionId)
     if stage:
-        statement = statement.where(School.stage.contains(stage, autoescape=True))
+        statement = statement.where(func.trim(School.stage) == stage if stageMatch == "exact"
+                                    else School.stage.contains(stage, autoescape=True))
+    if schoolType:
+        statement = statement.where(School.school_type.is_(None) if schoolType == "未录入" else School.school_type == schoolType)
     result = page(db, statement.order_by(School.name, School.id), page_no, size, school_row)
     result["items"] = school_management_rows(db, user, result["items"])
     return result

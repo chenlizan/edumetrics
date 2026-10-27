@@ -326,7 +326,7 @@
 .school-management-tools {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: flex-start;
   gap: 14px;
   flex: 1;
   min-width: 0;
@@ -346,6 +346,15 @@
   border-bottom: 2px solid transparent;
   font-size: 12px;
   color: #6d80a3;
+  cursor: pointer;
+}
+.school-section-tabs button:hover {
+  color: #0067ff;
+}
+.school-section-tabs button:focus-visible {
+  outline: 2px solid #0067ff;
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 .school-section-tabs button.active {
   color: #0067ff;
@@ -509,6 +518,34 @@
 .school-management-panel .settings-pager {
   padding: 12px 0;
   font-size: 12px;
+}
+.school-management-panel [role="tabpanel"] {
+  min-width: 0;
+}
+.school-management-panel [role="tabpanel"] > .settings-note {
+  margin-top: 12px;
+}
+.school-catalog-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 38px 18px;
+  text-align: center;
+  color: #7185a3;
+}
+.school-catalog-empty svg {
+  color: #819bc5;
+}
+.school-catalog-empty h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #344e7f;
+}
+.school-catalog-empty p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
 }
 @media (max-width: 1450px) {
   .school-management-tools {

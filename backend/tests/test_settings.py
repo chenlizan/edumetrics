@@ -50,6 +50,69 @@ def test_counts_filters_pagination_and_scope(harness):
     assert bureau.get('/api/v1/users?q=%25').json()['total']==0
 
 
+def test_school_catalog_full_scope_and_role_isolation(harness):
+    engine, login = harness
+    with Session(engine) as db:
+        db.get(School, 's1').stage = '小学/初中'
+        db.get(School, 's2').stage = '初中'
+        db.add(Region(id='catalog-outside', name='外部区'))
+        db.flush()
+        db.add(School(id='catalog-outside-school', region_id='catalog-outside', code='CAT-OUT', name='外部学校', stage='大学'))
+        db.add_all([School(id=f'catalog-{i}', region_id='region', code=f'CAT-{i}', name=f'高中{i}', stage='高中') for i in range(205)])
+        db.commit()
+    bureau, school = login('bureau'), login('school')
+    result = bureau.get('/api/v1/settings/school-catalog')
+    assert result.status_code == 200, result.text
+    data = result.json()
+    assert data['totalSchools'] == 207
+    assert data['regions'] == [{'id': 'region', 'name': '测试区', 'schools': 207, 'students': 3}]
+    assert {row['name']: (row['schools'], row['students']) for row in data['stages']} == {
+        '小学/初中': (1, 2), '初中': (1, 1), '高中': (205, 0)}
+    assert data['schoolTypes'] == {'available': True, 'options': ['公办', '民办', '其他'], 'unclassified': 207,
+                                   'items': [{'name': '', 'schools': 207, 'students': 3}]}
+    assert bureau.get('/api/v1/schools?size=1').json()['total'] == data['totalSchools']
+    own = school.get('/api/v1/settings/school-catalog').json()
+    assert own['totalSchools'] == 1
+    assert own['regions'][0]['students'] == 2
+    assert own['stages'] == [{'name': '小学/初中', 'schools': 1, 'students': 2}]
+    for role in ('teacher', 'student'):
+        assert login(role).get('/api/v1/settings/school-catalog').status_code == 403
+    assert TestClient(app).get('/api/v1/settings/school-catalog').status_code == 401
+
+
+def test_school_catalog_stage_drilldown_matches_group_and_preserves_legacy_filter(harness):
+    engine, login = harness
+    with Session(engine) as db:
+        db.get(School, 's1').stage = '初中'
+        db.get(School, 's2').stage = '初中/高中'
+        db.add(School(id='catalog-spaced', region_id='region', code='CAT-SPACED', name='空格学校', stage=' 初中 '))
+        db.commit()
+    bureau = login('bureau')
+    data = bureau.get('/api/v1/settings/school-catalog').json()
+    stage = next(row for row in data['stages'] if row['name'] == '初中')
+    exact = bureau.get('/api/v1/schools', params={'stage': '初中', 'stageMatch': 'exact'}).json()
+    assert exact['total'] == stage['schools'] == 2
+    assert {row['id'] for row in exact['items']} == {'s1', 'catalog-spaced'}
+    assert sum(row['students'] for row in exact['items']) == stage['students'] == 2
+    assert bureau.get('/api/v1/schools', params={'stage': '初中'}).json()['total'] == 3
+    assert login('school').get('/api/v1/schools', params={'stage': '初中/高中', 'stageMatch': 'exact'}).json()['total'] == 0
+
+
+def test_school_catalog_missing_stage_and_empty_region(harness):
+    engine, login = harness
+    with Session(engine) as db:
+        db.add(School(id='catalog-blank', region_id='region', code='CAT-BLANK', name='未录学段学校', stage='  '))
+        db.add(Region(id='catalog-empty', name='空区域'))
+        db.flush()
+        db.add(User(id='catalog-empty-admin', account='empty-region', name='空区域管理员', role='bureau', region_id='catalog-empty', password_hash=hasher.hash('SecretPass123!')))
+        db.commit()
+    data = login('bureau').get('/api/v1/settings/school-catalog').json()
+    assert data['stages'] == [{'name': '', 'schools': 3, 'students': 3}]
+    empty = login('empty-region').get('/api/v1/settings/school-catalog').json()
+    assert empty == {'totalSchools': 0, 'regions': [{'id': 'catalog-empty', 'name': '空区域', 'schools': 0, 'students': 0}],
+                     'stages': [], 'schoolTypes': {'available': True, 'options': ['公办', '民办', '其他'], 'unclassified': 0, 'items': []}}
+
+
 def test_create_four_roles_unique_and_bindings(harness):
     engine,login=harness
     bureau,school=login('bureau'),login('school')
