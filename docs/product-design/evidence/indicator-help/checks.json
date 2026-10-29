@@ -1,0 +1,38 @@
+{
+  "flow": "指标体系模块 → 悬停／聚焦提示 → 原操作及取消",
+  "browser": "Chrome / Playwright; Browser plugin not available",
+  "results": [
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "height": 941,
+      "passed": true,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "height": 900,
+      "passed": true,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "passed": true,
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "passed": true,
+      "errors": [],
+      "writes": []
+    }
+  ]
+}

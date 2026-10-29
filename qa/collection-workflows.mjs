@@ -1,3 +1,4 @@
+import './helpers/protect-demo.mjs';
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { mkdirSync } from "node:fs";

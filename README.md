@@ -179,6 +179,25 @@ API前缀 `/api/v1/governance`，仅教育局本区域可用：
 
 ## 指标体系与动态测评
 
+本地目录内容维护（2026-10-28）：当前试用目录包含6主题、12维度、18指标、6个线下采集记录工具。内容定义在 `backend/app/indicator_catalogue.py`；指标和工具初始为“试运行”，不会自动发布或生成学生成绩。采集方式、频率、原值范围、缺失处理、用途与参考依据均写入数据库；责任部门为建议归口，目录维护负责人使用已有教育局账号。完整内容与验证见[指标体系设计](docs/product-design/indicator-system.md)。
+
+维护命令只在明确指定的区域执行，不随服务启动自动运行；先预览：
+
+```sh
+docker compose exec -T api python -m app.curate_indicators --region westlake --actor bureau_demo
+```
+
+确认预览后，执行时传入本次返回的 `revision`，指定一个尚不存在的备份文件（将下方 `REVISION` 替换为实际数值）：
+
+```sh
+docker compose exec -T api python -m app.curate_indicators --region westlake --actor bureau_demo --apply --expected-revision REVISION --backup /tmp/indicator-catalogue-before.json
+docker compose cp api:/tmp/indicator-catalogue-before.json docs/product-design/evidence/indicator-catalogue/before-configs.json
+```
+
+首次执行的原始备份已经保存在上述项目路径，后续执行务必更换两处文件名，不覆盖原始备份。脚本在同一事务内软归档明确命名的E2EI配置、添加缺少的试用条目并记录审计；重复执行保留用户对现有试用条目的修改。软归档配置保留原ID、编码与字段，只从当前管理／引用／发布中排除；发布快照和学生结果不重算。恢复时由维护人员依据备份恢复选定归档项的payload和原状态，递增配置与区域修订并记审计，不回退全库修订号，不删除新目录或修改历史快照。
+
+`qa/indicator-system.mjs` 现在在结束时仅归档本次E2EI批次的目录配置，保留其历史测试波次和结果，避免反复验收污染当前目录。目录展示专项：`E2E_URL=http://localhost:5173 node qa/indicator-catalogue.mjs`，只读核对配置，覆盖默认／live及两种桌面尺寸。
+
 教育局入口为 [指标体系](http://localhost:5173/#bureau/indicators)，指标测评结果整合进现有栏目标签，不单独增加侧栏菜单：教育局／学校在“波次管理”，教师在“学生成长档案”，学生在“学业表现”。波次详情及真实测评历史可直接进入对应结果标签，保留波次／学生条件；旧 `#角色/indicator-results` 地址兼容跳转。默认与真实模式共用真实组件；学校、教师、学生只读取各自有权查看的测评，不能管理指标库。
 
 先创建并启用主题、维度、工具及指标，再预览／确认发布版本；新配置默认试运行。指标编码以字母开头，仅包含字母、数字、下划线和短横线，区域内唯一，创建后固定。负责人从本区域账号中搜索分页选择。主题维度和工具均支持管理；工具题数只是目录登记，不包含答题功能。版本发布的 `expectedVersion` 使用 `/indicators/summary` 返回的区域库 `revision`；预览 `token` 确认时重新检查。各配置编辑／启停使用自身 `version`。
@@ -443,3 +462,33 @@ HTML／CSV来自保存快照；打印只含当前报告，浏览器可保存PDF�
 迁移`u16d9cba421e`新增submission_attachments与case_plan_edit_events；执行`docker compose up -d --build api`自动升级。二进制使用MySQL MEDIUMBLOB，沿用数据库备份，无额外挂载。前端固定5173、API8000。专项：`docker compose exec -T api pytest -q tests/test_workflow_extensions.py`；`E2E_URL=http://localhost:5173 node qa/workflow-extensions.mjs`。完整E2E现为34组。实际构建、前端35项、后端226项及新增浏览器专项13条通过；34组E2E分段覆盖通过，完整连续命令曾因既有页面等待超时退出，不记作单次全绿。详见[本轮验收清单](docs/product-design/evidence/workflow-extensions/acceptance.json)与[分段覆盖清单](docs/product-design/evidence/workflow-extensions/e2e-coverage.json)。
 
 调测稳定性：Vite监听排除`docs/product-design/evidence/**`，防止验收时保存HTML报告触发业务页面自动刷新；仍使用5173和strictPort，不更换端口。
+
+
+## 2026年秋季演示数据与验收隔离
+
+当前本地数据库已整理为虚构的两所高中、4个班、96名学生、3个波次、2项采集、3项学生任务、2项教师事务、3个支持案例。原四个演示账号仍可用；第二校管理／教师账号为 `school_zhixing_demo`、`teacher_zhixing_demo`，密码与原演示账号相同。样本仅供功能体验，不代表实际机构、真实成绩或心理诊断；试用EDU指标没有自动发布。
+
+此整理不是启动迁移：`seed_demo`仍为隔离测试所用的旧空库种子；常规启动不会覆盖已整理库或后续人工修改。新建演示副本时先在空库运行原种子，再按 `app.curate_demo --help` 检查清理计划，显式应用；不要在正式库或未知业务库运行。
+
+```bash
+docker compose exec -T api python -m app.curate_demo --manifest /tmp/demo-plan.json
+docker compose cp api:/tmp/demo-plan.json backups/demo-plan.json
+# 完整备份并检查清单后，将 FINGERPRINT 替换为该清单中的 fingerprint；各备份文件名必须唯一。
+docker compose exec -e DEMO_SEED=true -T api python -m app.curate_demo --apply --expected-plan FINGERPRINT --archive /tmp/demo-archived-records.json --manifest /tmp/demo-result.json
+docker compose cp api:/tmp/demo-archived-records.json backups/demo-archived-records.json
+docker compose cp api:/tmp/demo-result.json backups/demo-result.json
+```
+
+本次完整原库备份位于 `backups/before-demo-curation-20261029.sql`，已实际恢复到独立MySQL归档库 `edumetrics_archive_20261029` 并核对原记录数量；逐行归档和执行清单也在 `backups/`。备份目录已忽略提交，包含账号等敏感数据的文件权限为600。恢复时先恢复到独立库核对，再选择需要的记录恢复；不得直接覆盖当前演示库。已安装标记会阻止重复应用覆盖后续编辑。
+
+演示库页面验收（前端仅5173、后端8000；独立桌面浏览器上下文）：
+
+```bash
+E2E_URL=http://localhost:5173 npm run test:demo
+E2E_URL=http://localhost:5173 node qa/demo-details.mjs
+docker compose exec -T api python < qa/audit_demo_data.py
+```
+
+这些检查不创建测试学校／学生／业务任务；登录会生成短期验证记录，打开会话可能更新已读状态。旧 `npm run test:e2e` 以及4个会直接改动公共演示身份的旧脚本增加前置保护，检测到整理标记即退出，不提供强制绕过。完整写入式验收应在独立可丢弃数据库执行：停止演示服务、为测试Compose环境配置独立数据库和存储，再按迁移、旧空库种子、`E2E_URL=http://localhost:5173 npm run test:e2e` 顺序运行；完成后恢复演示环境。仍不得另开5174等前端端口。本轮没有把旧套件报告为全量通过。
+
+设计及本次真实执行证据见[产品设计数据基线](docs/product-design/README.md#演示数据一致性整治2026-10-29)。

@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {mkdirSync, writeFileSync} from 'node:fs';
+import {chromium} from 'playwright';
+// Browser plugin not available; use the project's desktop Chrome workflow.
+const base=process.env.E2E_URL || 'http://localhost:5173';
+if(new URL(base).port!=='5173') throw Error('前端调测只能使用5173端口');
+const evidence='docs/product-design/evidence/indicator-catalogue';
+mkdirSync(evidence,{recursive:true});
+const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_BIN||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
+const results=[];
+try {
+ for(const mode of ['prototype','live']) for(const [width,height] of [[1672,941],[1366,900]]) {
+  const context=await browser.newContext({viewport:{width,height}});
+  const id=execFileSync('docker',['compose','exec','-T','api','python','-c','from datetime import timedelta;from app.db import SessionLocal;from app.models import Captcha,utcnow;from app.security import new_id,token_hash;db=SessionLocal();ident=new_id();db.add(Captcha(id=ident,code_hash=token_hash("ABCDE"),expires_at=utcnow()+timedelta(minutes=5)));db.commit();print(ident)'],{encoding:'utf8'}).trim();
+  const login=await context.request.post(base+'/api/v1/auth/login',{data:{account:'bureau_demo',password:'DemoPass123!',challengeId:id,code:'ABCDE'}});
+  assert.equal(login.status(),200,await login.text());
+  const read=async path=>{const r=await context.request.get(base+'/api/v1/'+path);assert.equal(r.status(),200);return r.json();};
+  const [summary,catalogue,themes,tools,dimensions]=await Promise.all([
+   read('indicators/summary'),read('indicators?size=200'),read('indicator-themes'),read('indicator-tools'),read('indicator-dimensions')]);
+  assert.deepEqual([summary.total,summary.core,summary.tools,summary.themes],[18,3,6,6]);
+  assert.equal(dimensions.total,12);
+  assert(themes.items.every(t=>t.dimensionCount===2&&t.indicatorCount===3));
+  assert(tools.items.every(t=>t.status==='试运行'&&t.note.includes('非问卷工具')));
+  assert(catalogue.items.every(i=>i.code.startsWith('EDU_')&&i.status==='试运行'&&i.source.includes('原始资料：')&&i.source.includes('参考依据：')));
+  const page=await context.newPage(),errors=[],writes=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('console',m=>{if(['error','warning'].includes(m.type()))errors.push(m.text());});
+  page.on('request',r=>{if(r.method()!=='GET'&&/\/api\/v1\/(indicator|imports)/.test(r.url()))writes.push(r.url());});
+  await page.goto(base+'/'+(mode==='live'?'?mode=live':'')+'#bureau/indicators');
+  await page.getByRole('heading',{name:'指标体系管理'}).waitFor();
+  await page.getByRole('heading',{name:'语文学业表现',exact:true}).waitFor();
+  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert(!await page.locator('vite-error-overlay').count());
+  assert(!/E2EI/.test(await page.locator('body').innerText()));
+  assert.equal(await page.getByRole('columnheader',{name:'采集方式',exact:true}).count(),1);
+  await page.screenshot({path:`${evidence}/${mode}-${width}-overview.png`,fullPage:true});
+  await page.getByRole('tab',{name:'背景变量',exact:true}).click();
+  const sleep=page.getByRole('row').filter({hasText:'EDU_H02'});
+  await sleep.waitFor();
+  await sleep.getByRole('button',{name:'查看',exact:true}).click();
+  await page.getByRole('heading',{name:'日均睡眠时长',exact:true}).waitFor();
+  assert((await page.locator('body').innerText()).includes('时长越长不等于越健康'));
+  assert((await page.locator('body').innerText()).includes('不参与计分'));
+  await page.screenshot({path:`${evidence}/${mode}-${width}-background.png`,fullPage:true});
+  await page.getByRole('tab',{name:'全部指标',exact:true}).click();
+  await page.getByRole('heading',{name:'语文学业表现',exact:true}).waitFor();
+  const academic=page.getByRole('row').filter({hasText:'EDU_A01'});
+  await academic.getByRole('button',{name:'编辑',exact:true}).click();
+  const dialog=page.getByRole('dialog');
+  await dialog.waitFor();
+  assert.equal(await dialog.getByLabel('配置名称',{exact:true}).inputValue(),'语文学业表现');
+  assert.equal(await dialog.getByLabel('采集方式',{exact:true}).inputValue(),'教务成绩核验后登记');
+  await dialog.getByRole('button',{name:'取消',exact:true}).click();
+  await page.getByRole('button',{name:'管理工具',exact:true}).click();
+  await page.getByRole('dialog').waitFor();
+  await page.getByRole('dialog').getByText('学习条件登记表',{exact:true}).waitFor();
+  assert((await page.getByRole('dialog').innerText()).includes('学习条件登记表'));
+  await page.getByRole('dialog').getByRole('button',{name:'关闭',exact:true}).click();
+  await page.reload();
+  await page.getByRole('heading',{name:'语文学业表现',exact:true}).waitFor();
+  const layout=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth}));
+  assert(layout.scroll<=layout.width+1,JSON.stringify(layout));
+  assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
+  results.push({mode,width,height,passed:true,counts:{themes:6,dimensions:12,tools:6,indicators:18},errors,writes});
+  await context.close();
+ }
+ writeFileSync(evidence+'/checks.json',JSON.stringify({flow:'指标目录 → 背景筛选与计分说明 → 编辑只读核对及取消 → 工具目录 → 刷新持久化',browser:'Chrome / Playwright; Browser plugin not available',results},null,2));
+ console.log(JSON.stringify(results,null,2));
+} finally { await browser.close(); }

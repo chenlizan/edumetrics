@@ -67,3 +67,10 @@
 本页证据：[专项结果](evidence/teacher-communication/checks.json)、[1672截图](evidence/teacher-communication/live-1672.png)、[1366截图](evidence/teacher-communication/live-1366.png)。
 
 参考图与实现差异：保留筛选、五卡、联系人／对话／提示三列；以真实学生身份替代原图家长身份，预约及满意度无数据不展示。 [最新上下对照图](evidence/teacher-communication/comparison.png)（上为参考，下为实现）。
+
+
+## 2026-10-29 演示数据整理（已实施）
+
+会话改为阅读证据选择、教师任务反馈与数学检验过程等具体交流，保留原通用问候；删除随机验收后缀消息。示例对话时间晚于对应任务审核；仅本地样例，未对外发送。
+
+本页沿用既有布局、角色权限和接口；跨页面样本、备份与非目标遵循[全局数据基线](README.md#演示数据一致性整治2026-10-29)。已执行默认／live、1672×941及1366×900桌面页面检查；身份、非空内容、错误覆盖层、接口／控制台和横向溢出检查通过，详见[页面证据清单](evidence/demo-data/page-checks.json)。实际库数量／外键／时间／分数校验见[数据检查](evidence/demo-data/data-quality.json)。剩余边界：样本为虚构，未开展真实教育测量验证；本轮不重跑会污染演示库的旧写入式全套验收。

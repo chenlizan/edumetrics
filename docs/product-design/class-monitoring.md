@@ -104,3 +104,10 @@
 视觉证据：[1672概览](evidence/school-class-management/prototype-1672-overview.png)、[1366概览](evidence/school-class-management/live-1366-overview.png)、[1366座位](evidence/school-class-management/live-1366-seats.png)、[1366出勤](evidence/school-class-management/live-1366-daily.png)。
 
 剩余边界：学校编辑／补录／校正流程尚未实现，需另定责任与历史规则；维护记录仅包含既有资料／分组／座位配置历史，不包含日常记录逐次修改历史。日期回看按当前名册，不提供历史在籍快照；成长任务提交率不代表全部学科作业。尚未执行Safari／Firefox、生产规模负载或正式部署验收，不能由本地Chrome结果替代。
+
+
+## 2026-10-29 演示数据整理（已实施）
+
+学校范围2个高一班，每班24人、当前有效23人；分组、座位及日常记录来自同一名册。另一学校保持隔离。
+
+本页沿用既有布局、角色权限和接口；跨页面样本、备份与非目标遵循[全局数据基线](README.md#演示数据一致性整治2026-10-29)。已执行默认／live、1672×941及1366×900桌面页面检查；身份、非空内容、错误覆盖层、接口／控制台和横向溢出检查通过，详见[页面证据清单](evidence/demo-data/page-checks.json)。实际库数量／外键／时间／分数校验见[数据检查](evidence/demo-data/data-quality.json)。剩余边界：样本为虚构，未开展真实教育测量验证；本轮不重跑会污染演示库的旧写入式全套验收。

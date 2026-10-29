@@ -18,6 +18,7 @@ import {
   Picker,
   StageField,
 } from "./IndicatorWidgets";
+import { IndicatorHelp, IndicatorHelpLabel } from "./IndicatorHelp";
 import "../indicators.css";
 const entities: Record<Entity, string> = {
   indicators: "指标",
@@ -139,7 +140,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
         <div className="title-main">
           <Icon name="Box" size={36} />
           <div>
-            <h1>指标体系管理</h1>
+            <h1><IndicatorHelpLabel label="指标体系管理" topic="workflow" /></h1>
             <p>统一维护区域学生发展监测指标、量表工具与主题维度配置</p>
           </div>
         </div>
@@ -198,6 +199,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
           />
         </Field>
         <div className="indicator-filter-actions">
+        <IndicatorHelp topic="filters" />
         <Button primary type="submit">
           查询
         </Button>
@@ -247,6 +249,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
           />
         </div>
       </form>
+      <div className="indicator-help-summary"><IndicatorHelpLabel label="配置概览" topic="summary" /></div>
       <RemoteState remote={summary}>
         {summary.data && (
           <Metrics
@@ -306,11 +309,11 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
       <div className="indicator-real-layout">
         <div className="stack">
           <Panel
-            title="指标库"
+            title={<IndicatorHelpLabel label="指标库" topic="library" />}
             className="indicator-real-library"
             actions={
               <div className="indicator-toolbar">
-                <Button
+                <IndicatorHelp topic="create"><Button
                   primary
                   small
                   icon="Plus"
@@ -319,22 +322,22 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
                   }
                 >
                   新增指标
-                </Button>
-                <Button
+                </Button></IndicatorHelp>
+                <IndicatorHelp topic="import"><Button
                   small
                   icon="Upload"
                   onClick={() => setModal({ kind: "import" })}
                 >
                   批量导入
-                </Button>
-                <Button
+                </Button></IndicatorHelp>
+                <IndicatorHelp topic="publish"><Button
                   small
                   icon="Send"
                   onClick={() => setModal({ kind: "publish" })}
                 >
                   版本发布
-                </Button>
-                <Button
+                </Button></IndicatorHelp>
+                <IndicatorHelp topic="export"><Button
                   small
                   icon="Download"
                   onClick={async () => {
@@ -347,18 +350,18 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
                   }}
                 >
                   导出指标
-                </Button>
-                <Button
+                </Button></IndicatorHelp>
+                <IndicatorHelp topic="history"><Button
                   small
                   icon="FileClock"
                   onClick={() => setModal({ kind: "versions" })}
                 >
                   版本历史
-                </Button>
+                </Button></IndicatorHelp>
               </div>
             }
           >
-            <Tabs
+            <div className="indicator-category-row"><Tabs
               items={["全部指标", "核心指标", "诊断指标", "背景变量"]}
               value={query.category || "全部指标"}
               onChange={(v) => {
@@ -373,14 +376,14 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
                 setPage(1);
                 setSelected("");
               }}
-            />
+            /><IndicatorHelp topic="categories" /></div>
             <RemoteState remote={remote}>
               <GridTable
                 headers={[
                   "指标编码",
                   "指标名称",
                   "所属维度",
-                  "测量等级",
+                  "采集方式",
                   "适用学段",
                   "采集频率",
                   "责任人",
@@ -435,7 +438,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
           </Panel>
           <div className="indicator-real-bottom">
             <Panel
-              title="量表 / 工具管理"
+              title={<IndicatorHelpLabel label="量表 / 工具管理" topic="tools" />}
               className="indicator-tools-preview"
               actions={
                 <button className="indicator-more" aria-label="管理工具" title="更多工具"
@@ -468,7 +471,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
               </RemoteState>
             </Panel>
             <Panel
-              title="主题维度配置"
+              title={<IndicatorHelpLabel label="主题维度配置" topic="themes" />}
               className="indicator-themes-preview"
               actions={
                 <button className="indicator-more" aria-label="管理主题／维度" title="更多主题与维度"
@@ -503,7 +506,7 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
           </div>
         </div>
         <Panel
-          title="指标详情"
+          title={<IndicatorHelpLabel label="指标详情" topic="detail" />}
           className="indicator-real-detail"
           actions={
             current && (
@@ -627,6 +630,7 @@ function ConfigDetails({ entity, row, onClose, onEdit }: {
   return (
     <Dialog title={`${entities[entity]}详情`} onClose={onClose}>
       <div className="modal-body indicator-catalogue-detail">
+        <div className="indicator-help-guide"><IndicatorHelpLabel label="使用说明" topic={entity === "indicator-tools" ? "tools" : "themes"} /></div>
         <div className="indicator-detail-name"><h2>{row.name}</h2><Badge>{row.status}</Badge></div>
         <dl>
           {[["编码", row.code], ...fields, ["配置版本", String(row.version)], ["说明", row.note || "—"]].map(([label, value]) => (
@@ -692,6 +696,7 @@ function ConfigForm({
         }}
       >
         <div className="modal-body">
+        <div className="indicator-help-guide"><IndicatorHelpLabel label="填写说明" topic={entity === "indicators" ? "indicatorForm" : entity === "indicator-themes" ? "themeForm" : entity === "indicator-dimensions" ? "dimensions" : "tools"} /></div>
           <fieldset className="indicator-fields" disabled={busy}>
             <div className="indicator-form-grid">
               <Field label="编码">
@@ -793,9 +798,9 @@ function ConfigForm({
                       onChange={(e) => change("department", e.target.value)}
                     />
                   </Field>
-                  <Field label="测量等级">
+                  <Field label="采集方式">
                     <input
-                      aria-label="测量等级"
+                      aria-label="采集方式"
                       value={cfg.measurement}
                       onChange={(e) => change("measurement", e.target.value)}
                     />
@@ -995,6 +1000,7 @@ function ConfigForm({
               )}
             </div>
           </fieldset>
+          {entity === "indicators" && <div className="indicator-help-guide"><IndicatorHelpLabel label="权重与缺失值" topic="scores" /></div>}
           <p className="settings-note">
             {row
               ? "修改当前配置，不影响已发布版本。编码固定。"
@@ -1056,6 +1062,7 @@ function CatalogueDialog({
       onClose={onClose}
     >
       <div className="modal-body">
+        <div className="indicator-help-guide"><IndicatorHelpLabel label="目录使用说明" topic={tab === "indicator-tools" ? "tools" : tab === "indicator-dimensions" ? "dimensions" : "themes"} /></div>
         {entity !== "indicator-tools" && (
           <Tabs
             items={["主题", "维度"]}
@@ -1190,6 +1197,7 @@ function PublicationDialog({
         }}
       >
         <div className="modal-body">
+        <div className="indicator-help-guide"><IndicatorHelpLabel label="发布范围与下一步" topic="publish" /></div>
           <fieldset disabled={busy} className="indicator-fields">
             <div className="indicator-form-grid">
               {(["code", "name", "note"] as const).map((key, i) => (
@@ -1288,6 +1296,7 @@ function VersionDialog({ onClose }: { onClose: () => void }) {
   return (
     <Dialog title="指标版本历史" onClose={onClose}>
       <div className="modal-body">
+        <div className="indicator-help-guide"><IndicatorHelpLabel label="如何查看历史口径" topic="history" /></div>
         <div className="settings-filters">
           <input
             aria-label="版本搜索"

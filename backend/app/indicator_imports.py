@@ -17,7 +17,7 @@ def prepare_configs(db, user, rows):
     def reference(entity, code, optional=False):
         if not code and optional: return None
         row = db.scalar(select(IndicatorConfig).where(IndicatorConfig.region_id == user.region_id, IndicatorConfig.entity == entity, IndicatorConfig.code == code))
-        if not row: raise HTTPException(422, f'{entity} 编码不存在，请先创建')
+        if not row or row.payload.get('_archived'): raise HTTPException(422, f'{entity} 编码不存在或已归档，请先创建')
         return row.id
     for number, row in enumerate(rows, 2):
         try:
@@ -31,6 +31,8 @@ def prepare_configs(db, user, rows):
             data['stages'] = [v.strip() for v in str(row.get('stages') or '').split('|') if v.strip()]
             data['options'] = [v.strip() for v in str(row.get('options') or '').split('|') if v.strip()]
             old = db.scalar(select(IndicatorConfig).where(IndicatorConfig.region_id == user.region_id, IndicatorConfig.entity == 'indicator', IndicatorConfig.code == code))
+            if old and old.payload.get('_archived'):
+                raise HTTPException(422, '指标编码已归档，请使用新编码')
             data['expectedVersion'] = old.version if old else None
             cfg = ConfigInput.model_validate(data)
             validate_config(db, user, 'indicator', cfg)

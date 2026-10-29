@@ -16,7 +16,7 @@ export function StudentGrowthArchive() {
   const passed=useRemote(()=>studentPortal.tasks('','已通过',false,1),'growth-passed');
   return <>
     <RemoteState remote={remote}>{remote.data&&<>
-      <div className="sp-welcome"><div className="sp-avatar">{remote.data.student.name.slice(-2)}</div><div><small>我的成长档案</small><h2>{remote.data.student.name}</h2><p>{remote.data.student.school} · {remote.data.student.grade}{remote.data.student.className}</p><p className="sd-profile-no">学号 {remote.data.student.studentNo}</p></div><a className="sd-profile-link" href="#student/literacy">查看综合素养 →</a></div>
+      <div className="sp-welcome"><div className="sp-avatar">{remote.data.student.name.slice(-2)}</div><div><small>我的成长档案</small><h2>{remote.data.student.name}</h2><p>{remote.data.student.school} · {remote.data.student.className.startsWith(remote.data.student.grade) ? remote.data.student.className : remote.data.student.grade + " · " + remote.data.student.className}</p><p className="sd-profile-no">学号 {remote.data.student.studentNo}</p></div><a className="sd-profile-link" href="#student/literacy">查看综合素养 →</a></div>
       <Metrics items={[
         {label:'个人测评记录',value:String(remote.data.history.length),unit:'次',icon:'ChartLine',color:'blue',foot:'来自已记录的本人测评'},
         {label:'最近测评总分',value:scoreText(remote.data.history.at(-1)?.score),icon:'GraduationCap',color:'purple',foot:remote.data.history.at(-1)?.label||'尚无测评'},

@@ -1,3 +1,4 @@
+import './helpers/protect-demo.mjs';
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { mkdirSync } from "node:fs";
@@ -502,4 +503,8 @@ try {
   throw e;
 } finally {
   await browser.close();
+  // Keep published test history, but do not leave fixture catalogues in the product.
+  execFileSync('docker', ['compose', 'exec', '-T', 'api', 'python', '-c',
+    'import sys;from app.db import SessionLocal;from app.curate_indicators import archive_test_run;\nwith SessionLocal.begin() as db: print(archive_test_run(db,"bureau_demo",sys.argv[1]))', tag],
+    {encoding:'utf8'});
 }

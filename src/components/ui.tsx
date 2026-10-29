@@ -150,6 +150,7 @@ export function Button({
   small = false,
   disabled = false,
   type = "button",
+  "aria-describedby": describedBy,
 }: {
   children: ReactNode;
   icon?: string;
@@ -158,10 +159,12 @@ export function Button({
   small?: boolean;
   disabled?: boolean;
   type?: "button" | "submit";
+  "aria-describedby"?: string;
 }) {
   return (
     <button
       type={type}
+      aria-describedby={describedBy}
       disabled={disabled}
       onClick={onClick}
       className={`button ${primary ? "primary" : ""} ${small ? "small" : ""}`}

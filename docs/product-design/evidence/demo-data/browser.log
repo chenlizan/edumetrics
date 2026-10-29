@@ -1,0 +1,17 @@
+bureau prototype 1672: 9 pages passed
+bureau prototype 1366: 9 pages passed
+bureau live 1672: 9 pages passed
+bureau live 1366: 9 pages passed
+school prototype 1672: 9 pages passed
+school prototype 1366: 9 pages passed
+school live 1672: 9 pages passed
+school live 1366: 9 pages passed
+teacher prototype 1672: 8 pages passed
+teacher prototype 1366: 8 pages passed
+teacher live 1672: 8 pages passed
+teacher live 1366: 8 pages passed
+student prototype 1672: 6 pages passed
+student prototype 1366: 6 pages passed
+student live 1672: 6 pages passed
+student live 1366: 6 pages passed
+{"passed":130,"dataChecks":[{"role":"bureau","students":96,"completed":92,"schools":2},{"role":"school","students":48},{"role":"teacher","students":48},{"role":"student","students":1}]}

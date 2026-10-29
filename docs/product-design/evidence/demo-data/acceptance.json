@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-29",
+  "fictional": true,
+  "pages": 130,
+  "details": 7,
+  "qualityPassed": true,
+  "frontendTests": 35,
+  "backendFocusedTests": 7,
+  "build": "passed",
+  "legacyWritingSuite": "not run; protection verified",
+  "archiveRestoreCounts": {
+    "schools": 9024,
+    "students": 9138,
+    "waves": 273,
+    "indicatorConfigs": 381
+  }
+}

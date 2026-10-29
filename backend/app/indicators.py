@@ -108,8 +108,13 @@ def commit(db):
 def get_config(db, user, entity, ident):
     require_role(user, 'bureau')
     row = db.scalar(select(IndicatorConfig).where(IndicatorConfig.id == ident, IndicatorConfig.region_id == user.region_id, IndicatorConfig.entity == entity))
-    if not row: raise HTTPException(404, '配置不存在或无权访问')
+    if not row or row.payload.get('_archived'): raise HTTPException(404, '配置不存在、已归档或无权访问')
     return row
+
+
+def current_config():
+    # Missing keys on historical JSON mean current, for both MySQL and SQLite.
+    return func.coalesce(IndicatorConfig.payload['_archived'].as_boolean(), False).is_(False)
 
 
 def config_row(row, db=None):
@@ -121,8 +126,8 @@ def config_row(row, db=None):
         owner = db.get(User, row.payload.get('ownerId')) if row.payload.get('ownerId') else None
         result['ownerName'] = owner.name if owner else ''
         if row.entity == 'theme':
-            result['dimensionCount'] = db.scalar(select(func.count()).select_from(IndicatorConfig).where(IndicatorConfig.region_id == row.region_id, IndicatorConfig.entity == 'dimension', IndicatorConfig.payload['themeId'].as_string() == row.id)) or 0
-            result['indicatorCount'] = db.scalar(select(func.count()).select_from(IndicatorConfig).where(IndicatorConfig.region_id == row.region_id, IndicatorConfig.entity == 'indicator', IndicatorConfig.payload['themeId'].as_string() == row.id)) or 0
+            result['dimensionCount'] = db.scalar(select(func.count()).select_from(IndicatorConfig).where(current_config(), IndicatorConfig.region_id == row.region_id, IndicatorConfig.entity == 'dimension', IndicatorConfig.payload['themeId'].as_string() == row.id)) or 0
+            result['indicatorCount'] = db.scalar(select(func.count()).select_from(IndicatorConfig).where(current_config(), IndicatorConfig.region_id == row.region_id, IndicatorConfig.entity == 'indicator', IndicatorConfig.payload['themeId'].as_string() == row.id)) or 0
     return result
 
 
@@ -149,6 +154,8 @@ def validate_config(db, user, entity, cfg):
 
 
 def save_config(db, user, region, entity, cfg, row=None, action=None):
+    if row and row.payload.get('_archived'):
+        raise HTTPException(409, '该配置已归档，请使用新编码创建配置')
     validate_config(db, user, entity, cfg)
     if row:
         revision_check(row.version, cfg.expectedVersion)
@@ -166,7 +173,7 @@ def save_config(db, user, region, entity, cfg, row=None, action=None):
 
 def filtered(db, user, entity, q='', category='', themeId='', dimensionId='', stage='', status='', department=''):
     require_role(user, 'bureau')
-    s = select(IndicatorConfig).where(IndicatorConfig.region_id == user.region_id, IndicatorConfig.entity == entity)
+    s = select(IndicatorConfig).where(current_config(), IndicatorConfig.region_id == user.region_id, IndicatorConfig.entity == entity)
     if q.strip(): s = s.where(or_(IndicatorConfig.name.contains(q.strip(), autoescape=True), IndicatorConfig.code.contains(q.strip(), autoescape=True)))
     if status: s = s.where(IndicatorConfig.status == status)
     for key, val in [('category', category), ('themeId', themeId), ('dimensionId', dimensionId), ('department', department)]:
@@ -238,7 +245,7 @@ for path, entity in ENTITIES.items(): mount_resource(path, entity)
 
 
 def make_snapshot(db, user):
-    rows = db.scalars(select(IndicatorConfig).where(IndicatorConfig.region_id == user.region_id).order_by(IndicatorConfig.code, IndicatorConfig.id)).all()
+    rows = db.scalars(select(IndicatorConfig).where(current_config(), IndicatorConfig.region_id == user.region_id).order_by(IndicatorConfig.code, IndicatorConfig.id)).all()
     configs = {r.id: r for r in rows}
     indicators, refs = [], set()
     for row in rows:

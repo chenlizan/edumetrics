@@ -1,0 +1,7 @@
+{
+  "tag": "E2EI1793201069375",
+  "waveId": "5db781c9-d875-48ad-a6fc-ef57034084b2",
+  "versionId": "7beee8f4-9754-41c1-80e1-d0ba2eae38ad",
+  "artifact": "/tmp/edumetrics-indicators",
+  "passed": "Catalogue CRUD, publication, snapshot isolation, wave binding, decimal import, persistence, four-role results, closed history, both modes and desktop layout"
+}

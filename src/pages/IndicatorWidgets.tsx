@@ -1,3 +1,4 @@
+import { IndicatorHelpLabel } from "./IndicatorHelp";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import type { KeyboardEvent, ReactNode } from "react";
 import { Button, Icon } from "../components/ui";
@@ -371,6 +372,7 @@ export function ImportDialog({
       onClose={onClose}
     >
       <div className="modal-body">
+        {kind === "indicators" && <div className="indicator-help-guide"><IndicatorHelpLabel label="指标配置导入说明" topic="import" /></div>}
         <p className="settings-note">
           CSV / XLSX，最多10
           MB、10000行；先下载当前模板。空单元格会清空该项，确认前请核对。

@@ -1,0 +1,62 @@
+{
+  "flow": "指标目录 → 背景筛选与计分说明 → 编辑只读核对及取消 → 工具目录 → 刷新持久化",
+  "browser": "Chrome / Playwright; Browser plugin not available",
+  "results": [
+    {
+      "mode": "prototype",
+      "width": 1672,
+      "height": 941,
+      "passed": true,
+      "counts": {
+        "themes": 6,
+        "dimensions": 12,
+        "tools": 6,
+        "indicators": 18
+      },
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "prototype",
+      "width": 1366,
+      "height": 900,
+      "passed": true,
+      "counts": {
+        "themes": 6,
+        "dimensions": 12,
+        "tools": 6,
+        "indicators": 18
+      },
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "passed": true,
+      "counts": {
+        "themes": 6,
+        "dimensions": 12,
+        "tools": 6,
+        "indicators": 18
+      },
+      "errors": [],
+      "writes": []
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "passed": true,
+      "counts": {
+        "themes": 6,
+        "dimensions": 12,
+        "tools": 6,
+        "indicators": 18
+      },
+      "errors": [],
+      "writes": []
+    }
+  ]
+}

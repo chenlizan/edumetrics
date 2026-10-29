@@ -32,7 +32,7 @@ function Home() {
   const remote=useRemote(api.overview,'student-home');
   const data=remote.data, current=data?.history.at(-1);
   return <RemoteState remote={remote}>{data && <>
-    <div className="sp-welcome"><div className="sp-avatar">{data.student.name.slice(-2)}</div><div><small>欢迎回来</small><h2>{data.student.name}，让成长看得见</h2><p>{data.student.school} · {data.student.grade}{data.student.className} · 学号 {data.student.studentNo}</p></div><Button icon="RefreshCw" onClick={remote.retry}>刷新</Button></div>
+    <div className="sp-welcome"><div className="sp-avatar">{data.student.name.slice(-2)}</div><div><small>欢迎回来</small><h2>{data.student.name}，让成长看得见</h2><p>{data.student.school} · {data.student.className.startsWith(data.student.grade) ? data.student.className : data.student.grade + " · " + data.student.className} · 学号 {data.student.studentNo}</p></div><Button icon="RefreshCw" onClick={remote.retry}>刷新</Button></div>
     <Metrics items={[
       {label:'最近测评总分',value:number(current?.score),icon:'ChartNoAxesColumn',color:'blue',foot:current?.label||'尚无测评记录'},
       {label:'待处理成长任务',value:String(actionableStates.reduce((n,s)=>n+(data.tasks.counts[s]||0),0)),unit:'项',icon:'ClipboardList',color:'orange',foot:`其中 ${data.tasks.overdue} 项已逾期`},

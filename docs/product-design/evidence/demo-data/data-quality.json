@@ -1,0 +1,567 @@
+{
+  "at": "2026-10-29T05:47:12.864151+00:00",
+  "label": "虚构演示样本；只读检查实际运行数据库",
+  "counts": {
+    "captchas": 1314,
+    "login_attempts": 0,
+    "regions": 1,
+    "governance_issues": 0,
+    "indicator_configs": 42,
+    "intervention_groups": 0,
+    "schools": 2,
+    "classes": 4,
+    "class_management": 4,
+    "students": 96,
+    "intervention_cases": 3,
+    "users": 6,
+    "analysis_reports": 3,
+    "audit_logs": 1388,
+    "case_events": 3,
+    "case_plan_edit_events": 0,
+    "class_daily_batches": 32,
+    "class_daily_records": 768,
+    "class_management_events": 4,
+    "governance_events": 0,
+    "governance_repairs": 0,
+    "governance_rules": 0,
+    "governance_runs": 0,
+    "import_batches": 0,
+    "indicator_versions": 0,
+    "intervention_evaluations": 0,
+    "intervention_group_events": 0,
+    "personal_growth_entries": 3,
+    "sessions": 1191,
+    "student_records": 2,
+    "teacher_classes": 4,
+    "threads": 1,
+    "messages": 5,
+    "personal_growth_attachments": 0,
+    "student_record_events": 0,
+    "waves": 3,
+    "assessments": 188,
+    "collection_tasks": 2,
+    "dynamic_assessments": 0,
+    "wave_events": 3,
+    "wave_schools": 6,
+    "wave_students": 192,
+    "collection_events": 2,
+    "collection_students": 192,
+    "tasks": 9,
+    "submissions": 80,
+    "task_attachments": 0,
+    "task_edit_events": 0,
+    "task_review_batches": 0,
+    "submission_attachments": 0,
+    "task_review_events": 0
+  },
+  "checks": [
+    {
+      "name": "count:schools",
+      "passed": true,
+      "details": 2
+    },
+    {
+      "name": "count:classes",
+      "passed": true,
+      "details": 4
+    },
+    {
+      "name": "count:students",
+      "passed": true,
+      "details": 96
+    },
+    {
+      "name": "count:users",
+      "passed": true,
+      "details": 6
+    },
+    {
+      "name": "count:waves",
+      "passed": true,
+      "details": 3
+    },
+    {
+      "name": "count:assessments",
+      "passed": true,
+      "details": 188
+    },
+    {
+      "name": "count:analysis_reports",
+      "passed": true,
+      "details": 3
+    },
+    {
+      "name": "count:indicator_configs",
+      "passed": true,
+      "details": 42
+    },
+    {
+      "name": "all_foreign_keys",
+      "passed": true,
+      "details": {
+        "checked": 107,
+        "broken": []
+      }
+    },
+    {
+      "name": "student_class_school_scope",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "teacher_class_school_scope",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "score_range_and_mean",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "score_variation",
+      "passed": true,
+      "details": {
+        "distinct": 148,
+        "minimum": 55.7,
+        "maximum": 93.7
+      }
+    },
+    {
+      "name": "four_missing_observations",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:04f0bd51-a00a-57c1-8088-2fea8f9a0602",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:06ae6877-5589-55e0-b654-ec8fc6e7853f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:0737790c-d794-5b90-8d5a-543ec76a68b0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:09c179bb-8d40-5028-acb4-47398d9fe83f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:0d265b21-8f20-5072-9561-fcce3ce1bf92",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:0d97767b-0095-5e08-b87c-6999ad0b9796",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:0ed69fb0-cdc9-50b1-8093-a80452b4c543",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:11c40d76-139e-516c-b585-b67e3f3d1e18",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:137adfca-c2b9-5005-b373-9a37175e6428",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:14838261-0fc7-59dd-b5d0-4d07facd2a7e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:15b03815-8fde-56e0-8c51-d7009bc875dd",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:2a0a7d2c-0b70-550d-98bd-764307972894",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:2eb0e783-db10-5d53-b1aa-b6851165de6e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:32b2a268-d8bc-59bc-9369-241a717bc08a",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:32ba8cef-e17c-54f6-b665-9c99fd706b7c",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3502ca3f-1184-5200-a685-38b2e5859c42",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:36e7181a-7dbd-59aa-b6bb-e2167bb547be",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:37db0380-07a2-5a41-bac3-3314d5cff854",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3b4eb337-58d2-5d31-a48e-40e0ff6f5270",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3c19187b-b276-5dde-b23d-8372df4341b3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3c33cbf9-b177-56e5-8fa1-5846620b9795",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3d5177b8-ae71-578b-bbbe-4c1bcbc29791",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:3f5fafb3-ad9c-5e30-8bf8-f6b8f183b61b",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:40cb82ee-6d17-513a-8302-912274cbe70e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:43991d0b-46fe-5484-83ef-a8ea950ed493",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:45deffc2-8306-50f3-afce-fc2154aed580",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:4724ccfa-4441-5a3b-a1d7-4c41c1169b88",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:4778b0c4-fa04-54c5-9f46-bcb9b64044a9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:55a54e89-3892-5369-8b3b-944fe35065af",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:58b32095-ca2b-5457-a54b-6af5b70a74fb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:59f619c8-0832-569e-988c-2d2f81669a78",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:59f634a5-b684-5788-bce1-1d1854fadae9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:5a226122-f076-5f3e-af40-46c04c43469a",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:5e0b3d9b-0f35-56d8-9ea2-9bb5dc01960b",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:5e3e556a-2236-5888-b5d9-9cbd5ac8a4a9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:6385d265-0448-558d-b68f-6430191bf038",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:68f5a104-0c02-5663-a791-71855c88e46c",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:6a828a9b-4625-55d3-9d2b-a51fc5356841",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:7001ba8a-3ccf-510b-8cf2-4fadec91750a",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:717458ec-6916-5895-a433-286ff9013d20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:721e54e5-9246-53a0-88fd-0cdbe3945921",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:72fc30fe-cde2-5eeb-9d38-22af9407d50a",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:79237815-3a3e-597a-ad50-e2fac9a97048",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:7ce0c991-55a8-5e9d-942b-5ecf7d00cc0e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:809f14e4-d9f2-59c6-a3a4-1e1e9f53a05d",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:81eae83f-8b78-5804-9d50-ef4902eacbb4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:844f322d-a020-502a-9059-6b5d5a5e27ba",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:9517902b-b7d1-55eb-9415-147de1234f96",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:97120dee-1038-5033-b990-c9aa6577e8de",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:97cd3447-5e88-57ff-a897-98473e55d822",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:9944c272-08c1-55fe-abe3-cb36287ab7a1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:9d4953ad-69f8-50ec-880e-35fe699ff988",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:9d5f0511-3d71-5303-9310-d015dbdf468e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:a27900d6-4344-56ec-9a0b-ab04830097db",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:a7228800-eefb-5143-b86e-4e5bf7e09b58",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:ab946364-2732-559c-ac69-bb9cb51bee9e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:af650744-6159-5160-a5eb-d91296b7213f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:b7db3aed-2741-5f38-83da-18751731b597",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:bb335a17-ab7e-5938-9d6d-e07378e4dfbb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:bcba26e7-80ae-5cde-af33-4a70cefe5962",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:c2dcec50-6163-5fcd-935a-35755879488a",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:c3a52ff7-b9e1-5722-a7f9-4a9c00312a11",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:c64893aa-9e5a-5ede-8b51-26ff54cb0952",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:c7030264-96a2-5216-a164-d12aa7c90346",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:cb1b7411-7f6c-56f8-8dac-dc1d89546541",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:d63e3a2d-e5e5-5181-a8b0-f04af41b136f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:d7e4c022-e581-5b41-a5ea-af2ae03eb7b9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:dba4d762-a9c3-51f8-9c26-6fc741483127",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:dd06ddb1-e4c0-5449-8147-718ffa28b28c",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:df5aedb8-75c8-5114-8148-7e1814230e1f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:e136a96f-c42d-5618-8708-dd25dc6a03a4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:e8ef9f6b-2b4d-55fc-bb99-f1e13e894c92",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:ea1e3523-d1ef-5b93-b3f9-57e85676528e",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:eac65838-01aa-574e-8e70-a8a119533aa8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f0edfa5c-a829-5804-86ea-f9f5eeb730f6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f2b7c331-65c4-5778-8a20-2483a910859f",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f509771c-01d9-50ba-9355-0f90dad27156",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f8a36e9d-30c2-5603-94c5-7c24df75cf88",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f8cc3a3a-0cfd-57f4-9e6d-94f0e25cd89b",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "submission:f8cc6b06-403f-5954-ac88-d766807d98ba",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "daily_absence_has_no_rating",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "message_read_after_sent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "reports_match_current_scope",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "bureau_aggregate_matches_raw",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "school_class_totals_match_raw",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "known_fixture_roots_removed",
+      "passed": true,
+      "details": {}
+    }
+  ],
+  "passed": true
+}

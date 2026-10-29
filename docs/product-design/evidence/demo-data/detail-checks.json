@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "name": "bureau-student-history",
+      "passed": true,
+      "screenshot": "detail-bureau-student-history.png"
+    },
+    {
+      "name": "school-collection",
+      "passed": true,
+      "screenshot": "detail-school-collection.png"
+    },
+    {
+      "name": "teacher-student-seat-group",
+      "passed": true,
+      "screenshot": "detail-teacher-student-seat-group.png"
+    },
+    {
+      "name": "teacher-daily-history",
+      "passed": true,
+      "screenshot": "detail-teacher-daily-history.png"
+    },
+    {
+      "name": "teacher-task-feedback",
+      "passed": true,
+      "screenshot": "detail-teacher-task-feedback.png"
+    },
+    {
+      "name": "student-matching-feedback",
+      "passed": true,
+      "screenshot": "detail-student-matching-feedback.png"
+    },
+    {
+      "name": "student-personal-reflections",
+      "passed": true,
+      "screenshot": "detail-student-personal-reflections.png"
+    }
+  ],
+  "passed": 7
+}

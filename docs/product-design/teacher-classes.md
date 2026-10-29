@@ -118,3 +118,10 @@
 实际验证：后端全量160项、前端35项、生产构建通过；`qa/class-daily.mjs` 6项、`qa/class-homework.mjs` 5项及`qa/class-daily-trend.mjs` 2项检查通过（默认／live × 1672／1366）；既有班级管理专项7项复跑通过；接入后当前完整27组E2E单次命令通过（退出码0）。证据：[出勤专项](evidence/class-daily/checks.json)、[作业专项](evidence/class-homework/checks.json)、[趋势专项](evidence/class-daily-trend/checks.json)、[完整回归日志](evidence/task-attachments/e2e-full-final.log)。
 
 剩余边界：通知群发、轮换座位／智能分配、学校独立管理入口仍未开发；移动端按项目长期桌面范围排除，Safari／Firefox与生产规模性能未验收。
+
+
+## 2026-10-29 演示数据整理（已实施）
+
+每班24人，4个6人学习小组、4×6座位；8个已记录教学日共768条全区域日常记录。请假不填课堂评分，部分正常出勤保留未评分。名册搜索、学生分组座位详情和日常趋势已作交互检查。
+
+本页沿用既有布局、角色权限和接口；跨页面样本、备份与非目标遵循[全局数据基线](README.md#演示数据一致性整治2026-10-29)。已执行默认／live、1672×941及1366×900桌面页面检查；身份、非空内容、错误覆盖层、接口／控制台和横向溢出检查通过，详见[页面证据清单](evidence/demo-data/page-checks.json)。实际库数量／外键／时间／分数校验见[数据检查](evidence/demo-data/data-quality.json)。剩余边界：样本为虚构，未开展真实教育测量验证；本轮不重跑会污染演示库的旧写入式全套验收。

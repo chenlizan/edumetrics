@@ -118,3 +118,10 @@
 
 [图稿对照](evidence/bureau-final-acceptance/comparison-analysis-1672.jpg)、[1366全页](evidence/bureau-final-acceptance/live-analysis-1366.png)、[排名弹窗](evidence/bureau-final-acceptance/live-analysis-dialog-1366.png)、[学校对比](evidence/bureau-final-acceptance/live-analysis-comparison-1366.png)。
 
+
+
+## 2026-10-29 演示数据整理（已实施）
+
+区域分析沿用同源188条测评（入学96、阶段92），报告保存自现有聚合结果；演示初始化3份报告对应区域、学校及教师范围。测试学校报告已归档。
+
+本页沿用既有布局、角色权限和接口；跨页面样本、备份与非目标遵循[全局数据基线](README.md#演示数据一致性整治2026-10-29)。已执行默认／live、1672×941及1366×900桌面页面检查；身份、非空内容、错误覆盖层、接口／控制台和横向溢出检查通过，详见[页面证据清单](evidence/demo-data/page-checks.json)。实际库数量／外键／时间／分数校验见[数据检查](evidence/demo-data/data-quality.json)。剩余边界：样本为虚构，未开展真实教育测量验证；本轮不重跑会污染演示库的旧写入式全套验收。
