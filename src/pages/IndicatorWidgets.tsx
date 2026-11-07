@@ -371,7 +371,7 @@ export function ImportDialog({
       busy={busy}
       onClose={onClose}
     >
-      <div className="modal-body">
+      <div className={`modal-body${kind === "indicators" ? " indicator-import-body" : ""}`}>
         {kind === "indicators" && <div className="indicator-help-guide"><IndicatorHelpLabel label="指标配置导入说明" topic="import" /></div>}
         <p className="settings-note">
           CSV / XLSX，最多10

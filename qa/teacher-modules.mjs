@@ -70,7 +70,7 @@ try{
     const bounds=await p.evaluate(()=>['.archive-radar svg','.archive-trends .chart svg','.archive-subjects table'].map(selector=>{const element=document.querySelector(selector),panel=element.closest('.panel'),r=element.getBoundingClientRect(),b=panel.getBoundingClientRect();return {selector,inside:r.left>=b.left-1&&r.right<=b.right+1&&r.top>=b.top-1&&r.bottom<=b.bottom+1,bottom:r.bottom,panelBottom:b.bottom};}));
     assert(bounds.every(b=>b.inside),JSON.stringify(bounds));
    }
-   assert.equal(await p.title(),'学生发展监测与评价平台');const dims=await p.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).length,overlay:!!document.querySelector('vite-error-overlay')}));assert(dims.scroll<=width,JSON.stringify({key,dims}));assert.equal(dims.broken,0);assert(!dims.overlay);await capture(p,key,`${mode}-${width}`);checks.push({key,mode,width,dims,passed:true});
+   assert.equal(await p.title(),'学生核心素养发展监测平台');const dims=await p.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).length,overlay:!!document.querySelector('vite-error-overlay')}));assert(dims.scroll<=width,JSON.stringify({key,dims}));assert.equal(dims.broken,0);assert(!dims.overlay);await capture(p,key,`${mode}-${width}`);checks.push({key,mode,width,dims,passed:true});
   }
   assert.deepEqual(errors,[]);await context.close();
  }

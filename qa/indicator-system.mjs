@@ -172,7 +172,7 @@ try {
   const { page } = session;
   await page.getByRole("link", { name: "指标体系", exact: true }).click();
   await page.getByRole("heading", { name: "指标体系管理" }).waitFor();
-  assert.equal(await page.title(), "学生发展监测与评价平台");
+  assert.equal(await page.title(), "学生核心素养发展监测平台");
   await createCatalogue(session, "主题");
   await createCatalogue(session, "维度");
   await createCatalogue(session, "工具");

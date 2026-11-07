@@ -20,7 +20,7 @@ try {
   page.on('console',m=>{if(['error','warning'].includes(m.type()))errors.push(m.text());});
   page.on('request',r=>{if(r.method()!=='GET' && /\/api\/v1\/(indicator|imports)/.test(r.url()))writes.push(r.url());});
   await page.goto(base+'/'+(mode==='live'?'?mode=live':'')+'#bureau/indicators');
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   assert.match(page.url(),/#bureau\/indicators/);
   await page.getByRole('heading',{name:'指标体系管理'}).waitFor();
   await page.locator('.indicator-real-library tbody tr').first().waitFor();

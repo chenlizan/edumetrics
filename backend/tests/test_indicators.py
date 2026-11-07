@@ -99,6 +99,35 @@ def test_publication_validation_and_decimal_math(harness):
     assert b.post('/api/v1/indicators',json={'code':'INVALID','name':'x','dimensionId':dim['id'],'ownerId':'bureau','lower':10,'upper':0}).status_code==422
 
 
+def test_publication_identifies_all_inactive_references(harness):
+    _, login = harness
+    b = login('bureau')
+    theme, dim, tool, rows = configuration(b)
+    references = [
+        ('indicator-themes', theme, '主题', '试运行'),
+        ('indicator-dimensions', dim, '维度', '停用'),
+        ('indicator-tools', tool, '工具', '试运行'),
+    ]
+    for path, ref, _, status in references:
+        post(b, f"{path}/{ref['id']}/status", {'status': status, 'expectedVersion': ref['version']})
+    # Excluded indicators must not add misleading publication blockers.
+    post(b, f"indicators/{rows[0]['id']}/status", {'status': '停用', 'expectedVersion': rows[0]['version']})
+    revision = b.get('/api/v1/indicators/summary').json()['revision']
+    response = b.post('/api/v1/indicator-versions/preview', json={'code': 'CHECK', 'name': 'CHECK', 'expectedVersion': revision})
+    assert response.status_code == 422
+    detail = response.json()['detail']
+    assert detail.startswith('关联配置尚未启用：\n')
+    assert '（COREA）' not in detail
+    assert len(detail.splitlines()) == 1 + 5 * 3
+    for row in rows[1:]:
+        for _, ref, label, status in references:
+            assert f'指标「{row["name"]}」（{row["code"]}）→ {label}「{ref["name"]}」（{ref["code"]}）：当前为“{status}”' in detail
+    assert b.get('/api/v1/indicator-versions').json()['total'] == 0
+    for path, ref, _, _ in references:
+        post(b, f"{path}/{ref['id']}/status", {'status': '启用', 'expectedVersion': ref['version'] + 1})
+    assert len(publish_version(b)['snapshot']['indicators']) == 5
+
+
 def test_dynamic_import_scoring_scope_and_history(harness):
     engine,login=harness;b=login('bureau');configuration(b);v=publish_version(b);wave=publish_wave(b,v)
     with Session(engine) as db:

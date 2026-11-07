@@ -48,7 +48,7 @@ try{
    await page.waitForLoadState('networkidle');
    await page.waitForFunction(()=>!document.querySelector('main')?.innerText.includes('正在加载'),null,{timeout:15000});
    assert.equal(new URL(page.url()).hash,`#${role}/${route}`);
-   assert.equal(await page.title(),'学生发展监测与评价平台');
+   assert.equal(await page.title(),'学生核心素养发展监测平台');
    const body=await page.locator('main').innerText();
    if(body.length<=100){await page.screenshot({path:`${evidence}/failure-${role}-${route}.png`,fullPage:true});console.log({body,errors,responses});}
    assert(body.length>100,`${role}/${route}: empty`);

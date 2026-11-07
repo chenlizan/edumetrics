@@ -17,7 +17,7 @@ try {
  python(`from app.db import SessionLocal;from app.models import Assessment,Message;from app.security import new_id;from sqlalchemy import select;from datetime import datetime,timedelta;db=SessionLocal();row=db.scalar(select(Assessment).where(Assessment.student_id=='${f.own[0]}',Assessment.wave_id=='${f.waves[3]}'));row.subjects=[0,None,20,30,40,50];db.add_all([Message(id=new_id(),thread_id='${f.threads[0]}',sender_id='${f.user}',recipient_id='${f.studentUser}',body='老师历史反馈'+str(i),created_at=datetime(2026,10,20)+timedelta(seconds=i)) for i in range(105)]);db.commit()`);
  const p=await student.newPage();attach(p);
  await p.goto(base+'/#student/overview');await p.locator('.sp-welcome').waitFor();
- assert.equal(await p.title(),'学生发展监测与评价平台');
+ assert.equal(await p.title(),'学生核心素养发展监测平台');
  assert.equal((await api(student,'/student-portal/overview')).unread,105);
  assert.equal(await p.locator('.sp-welcome').getByText(/学生0-00/).count(),1);
  await p.locator('.sidebar').getByRole('link',{name:'学业表现',exact:true}).click();await p.getByLabel('测评波次').waitFor();

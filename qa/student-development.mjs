@@ -15,7 +15,7 @@ const confirm=async(p,locator,accept)=>Promise.all([p.waitForEvent('dialog').the
 try {
  const c=await teacherContext(browser,f,1672,f.account+'_student'),p=await c.newPage();attach(p);
  await p.goto(base+'/#student/overview');await p.locator('.sp-welcome').waitFor({timeout:30000});await p.locator('.sidebar').getByRole('link',{name:'我的成长档案',exact:true}).click();await p.getByText('从记录一次小小的成长开始',{exact:true}).waitFor();
- assert.equal(await p.title(),'学生发展监测与评价平台');
+ assert.equal(await p.title(),'学生核心素养发展监测平台');
  await capture(p,'archive-empty');
  await p.getByRole('button',{name:'记录成长',exact:true}).click();const d=p.getByRole('dialog');
  assert.equal(await d.getByRole('button',{name:'保存记录',exact:true}).isDisabled(),true);

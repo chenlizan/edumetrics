@@ -47,7 +47,7 @@ with SessionLocal() as db:
  checks.push('MySQL concurrent creation idempotency and 200/409 version race; role and withdrawal redaction');
  const p=await tc.newPage();activePage=p;attachErrors(p);p.setDefaultTimeout(15000);
  await p.goto(base+'/#teacher/students');await p.locator('.student-records-card').waitFor();
- assert.match(await p.title(),/学生发展监测与评价平台/);assert.match(p.url(),/#teacher\/students/);assert.match(await p.locator('h1').innerText(),/学生成长档案/);
+ assert.match(await p.title(),/学生核心素养发展监测平台/);assert.match(p.url(),/#teacher\/students/);assert.match(await p.locator('h1').innerText(),/学生成长档案/);
  await p.getByRole('button',{name:'查看 / 记录',exact:true}).click();await p.getByRole('button',{name:'新增记录',exact:true}).click();
  await p.getByLabel('记录类型',{exact:true}).selectOption('followup');
  await p.getByLabel('记录正文',{exact:true}).fill('   ');await p.getByRole('button',{name:'保存记录',exact:true}).click();await p.getByRole('alert').filter({hasText:'请填写正文'}).waitFor();
@@ -76,7 +76,7 @@ with SessionLocal() as db:
  for(const role of ['teacher','school','bureau'])for(const mode of ['prototype','live'])for(const width of [1672,1366]){
   const c=await teacherContext(browser,f,width,role==='teacher'?f.account:f.account+'_'+role),page=await c.newPage();activePage=page;attachErrors(page);page.setDefaultTimeout(15000);
   await page.goto(`${base}/${mode==='live'?'?mode=live':''}#${role}/students`);await page.locator('.student-records-counts').waitFor();
-  assert.match(await page.title(),/学生发展监测与评价平台/);assert.match(await page.locator('h1').innerText(),/学生成长档案/);assert.equal(await page.locator('vite-error-overlay').count(),0);
+  assert.match(await page.title(),/学生核心素养发展监测平台/);assert.match(await page.locator('h1').innerText(),/学生成长档案/);assert.equal(await page.locator('vite-error-overlay').count(),0);
   const card=page.locator('.student-records-card');await card.scrollIntoViewIfNeeded();
   const box=await card.boundingBox();const footer=await card.locator('.student-records-card-footer').boundingBox();assert.ok(footer.y+footer.height<=box.y+box.height+1,'card footer fits');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);

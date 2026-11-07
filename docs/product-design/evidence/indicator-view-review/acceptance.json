@@ -1,0 +1,110 @@
+{
+  "browser": "Chrome/Playwright; Browser plugin not available",
+  "businessWrites": false,
+  "results": [
+    {
+      "mode": "default",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/#bureau/indicators",
+      "passed": true,
+      "checks": [
+        "page identity",
+        "meaningful content",
+        "no framework overlay",
+        "no console or API errors",
+        "no library view button",
+        "edit-only actions",
+        "name click",
+        "keyboard Enter",
+        "keyboard Space",
+        "visible focus",
+        "Tab to edit",
+        "row click",
+        "edit prefill and cancel",
+        "tools and themes retain view",
+        "no page horizontal overflow"
+      ],
+      "screenshot": "after-default-1672.png",
+      "errors": []
+    },
+    {
+      "mode": "default",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/#bureau/indicators",
+      "passed": true,
+      "checks": [
+        "page identity",
+        "meaningful content",
+        "no framework overlay",
+        "no console or API errors",
+        "no library view button",
+        "edit-only actions",
+        "name click",
+        "keyboard Enter",
+        "keyboard Space",
+        "visible focus",
+        "Tab to edit",
+        "row click",
+        "edit prefill and cancel",
+        "tools and themes retain view",
+        "no page horizontal overflow"
+      ],
+      "screenshot": "after-default-1366.png",
+      "errors": []
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/?mode=live#bureau/indicators",
+      "passed": true,
+      "checks": [
+        "page identity",
+        "meaningful content",
+        "no framework overlay",
+        "no console or API errors",
+        "no library view button",
+        "edit-only actions",
+        "name click",
+        "keyboard Enter",
+        "keyboard Space",
+        "visible focus",
+        "Tab to edit",
+        "row click",
+        "edit prefill and cancel",
+        "tools and themes retain view",
+        "no page horizontal overflow"
+      ],
+      "screenshot": "after-live-1672.png",
+      "errors": []
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/?mode=live#bureau/indicators",
+      "passed": true,
+      "checks": [
+        "page identity",
+        "meaningful content",
+        "no framework overlay",
+        "no console or API errors",
+        "no library view button",
+        "edit-only actions",
+        "name click",
+        "keyboard Enter",
+        "keyboard Space",
+        "visible focus",
+        "Tab to edit",
+        "row click",
+        "edit prefill and cancel",
+        "tools and themes retain view",
+        "no page horizontal overflow"
+      ],
+      "screenshot": "after-live-1366.png",
+      "errors": []
+    }
+  ]
+}

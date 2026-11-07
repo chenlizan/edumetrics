@@ -1,0 +1,82 @@
+{
+  "capture_date": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "source": "current authenticated Chrome session",
+  "base_url": "http://localhost:5173",
+  "viewport": {
+    "width": 1672,
+    "height": 941
+  },
+  "images": [
+    {
+      "file": "bureau-collection-1672.jpg",
+      "url": "http://localhost:5173/#bureau/collection",
+      "image_size": [
+        1657,
+        1847
+      ],
+      "sha256": "732c0dba2e1c1e197e3f3f36639700024dbead2a259764a42485a0def81315e8"
+    },
+    {
+      "file": "bureau-dashboard-1672.jpg",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "image_size": [
+        1657,
+        1038
+      ],
+      "sha256": "3f466e07a3426eeccb91818d6ed8e9c56405f052abbc7b26bdd987f97ab1d279"
+    },
+    {
+      "file": "bureau-governance-1672.jpg",
+      "url": "http://localhost:5173/#bureau/governance",
+      "image_size": [
+        1657,
+        1019
+      ],
+      "sha256": "e515f34982bf4dda96ea37fff4c63e0e868abd612d3c1f265d549c2a569ee340"
+    },
+    {
+      "file": "bureau-indicators-1672.jpg",
+      "url": "http://localhost:5173/#bureau/indicators",
+      "image_size": [
+        1657,
+        1411
+      ],
+      "sha256": "12e1f50566b4ee1d681f48415e6f5e8259345e11abdc4796cba81b39a141a8f2"
+    },
+    {
+      "file": "bureau-intervention-1672.jpg",
+      "url": "http://localhost:5173/#bureau/intervention",
+      "image_size": [
+        1657,
+        1061
+      ],
+      "sha256": "b2e4964fd3b69491959d2531cccb1aec3867367589d8ad91398328aae6a04b25"
+    },
+    {
+      "file": "bureau-students-1672.jpg",
+      "url": "http://localhost:5173/#bureau/students",
+      "image_size": [
+        1657,
+        1185
+      ],
+      "sha256": "0bac160c9f2919e508204c0a12e591d949187ff9f8473091607592451fdfa80a"
+    },
+    {
+      "file": "bureau-waves-1672.jpg",
+      "url": "http://localhost:5173/#bureau/waves",
+      "image_size": [
+        1657,
+        1016
+      ],
+      "sha256": "2683d82ac7136aa2ca1e43a8df8b5a37fb7690ebf1c3d3641ad9ed7d8479d9c7"
+    }
+  ],
+  "scope": "read-only screenshots; no business submissions",
+  "indicator_version_observed": {
+    "code": "EDU_2026_V1",
+    "name": "2026学年第一版测试指标",
+    "count": 2,
+    "published_at": "2026-11-02 21:08:05"
+  }
+}

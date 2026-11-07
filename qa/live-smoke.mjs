@@ -22,7 +22,7 @@ async function signIn(browser, account) {
   const id = challenge();
   await page.route('**/api/v1/auth/captcha', route => route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({challengeId:id,image})}));
   await page.goto(loginURL.href);
-  assert.equal(await page.title(), '学生发展监测与评价平台');
+  assert.equal(await page.title(), '学生核心素养发展监测平台');
   assert.equal(await page.getByLabel('账号/手机号').inputValue(), 'bureau_demo');
   assert.equal(await page.getByLabel('密码', {exact:true}).inputValue(), 'DemoPass123!');
   if (account === 'bureau_demo') await page.screenshot({path:'/tmp/edumetrics-login-prefill.png'});

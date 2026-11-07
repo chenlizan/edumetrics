@@ -25,7 +25,7 @@ async function session(role, mode, width, height) {
   });
   const url = base+'/'+(mode === 'live' ? '?mode=live' : '')+`#${role}/settings?tab=schools`;
   await page.goto(url);
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   assert.match(page.url(),new RegExp(`#${role}/settings`));
   await page.getByRole('heading',{name:'系统设置',exact:true}).waitFor();
   const tabs = page.getByRole('tablist',{name:'学校管理分类'});

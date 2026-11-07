@@ -1,0 +1,120 @@
+{
+  "browser": "Chrome / Playwright; Browser plugin not available",
+  "url": "http://localhost:5173",
+  "runs": [
+    {
+      "mode": "default",
+      "viewport": [
+        1366,
+        900
+      ],
+      "passed": true
+    },
+    {
+      "mode": "default",
+      "viewport": [
+        1672,
+        941
+      ],
+      "passed": true
+    },
+    {
+      "mode": "live",
+      "viewport": [
+        1366,
+        900
+      ],
+      "passed": true
+    },
+    {
+      "mode": "live",
+      "viewport": [
+        1672,
+        941
+      ],
+      "passed": true
+    }
+  ],
+  "checks": [
+    "page identity and meaningful content",
+    "no framework overlay",
+    "no console warning/error and failed API responses in main flow",
+    "dialog bounds and horizontal overflow",
+    "body between fixed heading and footer",
+    "all table columns within scroll container",
+    "picker opens; Escape closes picker and retains dialog",
+    "classification changes fields and keeps form input",
+    "cancel and edit fixed code",
+    "catalogue search empty/restored and theme/dimension tabs",
+    "import no-file preview disabled",
+    "actual publication preview without confirm",
+    "tool/theme detail dialogs",
+    "Tab and Shift+Tab focus loop"
+  ],
+  "screenshots": [
+    "default-1366-edit.png",
+    "default-1366-form-bottom-enum.png",
+    "default-1366-form-top.png",
+    "default-1366-history.png",
+    "default-1366-import.png",
+    "default-1366-new-dimension.png",
+    "default-1366-new-theme.png",
+    "default-1366-new-tool.png",
+    "default-1366-publication-preview.png",
+    "default-1366-publication.png",
+    "default-1366-theme-detail.png",
+    "default-1366-theme-picker.png",
+    "default-1366-themes.png",
+    "default-1366-tool-detail.png",
+    "default-1366-tools.png",
+    "default-1672-edit.png",
+    "default-1672-form-bottom-enum.png",
+    "default-1672-form-top.png",
+    "default-1672-history.png",
+    "default-1672-import.png",
+    "default-1672-new-dimension.png",
+    "default-1672-new-theme.png",
+    "default-1672-new-tool.png",
+    "default-1672-publication-preview.png",
+    "default-1672-publication.png",
+    "default-1672-theme-detail.png",
+    "default-1672-theme-picker.png",
+    "default-1672-themes.png",
+    "default-1672-tool-detail.png",
+    "default-1672-tools.png",
+    "live-1366-edit.png",
+    "live-1366-form-bottom-enum.png",
+    "live-1366-form-top.png",
+    "live-1366-history.png",
+    "live-1366-import.png",
+    "live-1366-new-dimension.png",
+    "live-1366-new-theme.png",
+    "live-1366-new-tool.png",
+    "live-1366-publication-preview.png",
+    "live-1366-publication.png",
+    "live-1366-theme-detail.png",
+    "live-1366-theme-picker.png",
+    "live-1366-themes.png",
+    "live-1366-tool-detail.png",
+    "live-1366-tools.png",
+    "live-1672-edit.png",
+    "live-1672-form-bottom-enum.png",
+    "live-1672-form-top.png",
+    "live-1672-history.png",
+    "live-1672-import.png",
+    "live-1672-new-dimension.png",
+    "live-1672-new-theme.png",
+    "live-1672-new-tool.png",
+    "live-1672-publication-preview.png",
+    "live-1672-publication.png",
+    "live-1672-theme-detail.png",
+    "live-1672-theme-picker.png",
+    "live-1672-themes.png",
+    "live-1672-tool-detail.png",
+    "live-1672-tools.png"
+  ],
+  "screenshotCount": 60,
+  "build": "passed; existing chunk-size warning",
+  "frontendTests": "35/35 passed",
+  "limitations": "No configuration saved, import confirmed or version published; protected demo database, legacy write E2E not run. Error responses not force-mocked."
+}

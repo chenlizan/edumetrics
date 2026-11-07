@@ -247,17 +247,22 @@ for path, entity in ENTITIES.items(): mount_resource(path, entity)
 def make_snapshot(db, user):
     rows = db.scalars(select(IndicatorConfig).where(current_config(), IndicatorConfig.region_id == user.region_id).order_by(IndicatorConfig.code, IndicatorConfig.id)).all()
     configs = {r.id: r for r in rows}
-    indicators, refs = [], set()
+    indicators, refs, inactive_refs = [], set(), []
     for row in rows:
         if row.entity != 'indicator' or row.status != '启用': continue
         cfg = ConfigInput.model_validate(config_row(row), extra='ignore')
         validate_config(db, user, 'indicator', cfg)
-        for ident in [cfg.themeId, cfg.dimensionId, cfg.toolId]:
+        for label, ident in [('主题', cfg.themeId), ('维度', cfg.dimensionId), ('工具', cfg.toolId)]:
             if ident:
                 ref = configs.get(ident)
-                if not ref or ref.status != '启用': raise HTTPException(422, f'{row.name} 引用的主题、维度或工具未启用')
+                if not ref:
+                    raise HTTPException(422, f'指标「{row.name}」（{row.code}）关联的{label}不存在或已归档，请重新选择')
+                if ref.status != '启用':
+                    inactive_refs.append(f'指标「{row.name}」（{row.code}）→ {label}「{ref.name}」（{ref.code}）：当前为“{ref.status}”')
                 refs.add(ident)
         indicators.append(config_row(row, db))
+    if inactive_refs:
+        raise HTTPException(422, '关联配置尚未启用：\n' + '\n'.join(inactive_refs))
     if not any(r['category'] == '核心指标' for r in indicators): raise HTTPException(422, '至少启用一个核心指标后才能发布')
     return {'indicators': indicators, 'themes': [config_row(r) for r in rows if r.id in refs and r.entity == 'theme'],
             'dimensions': [config_row(r) for r in rows if r.id in refs and r.entity == 'dimension'], 'tools': [config_row(r) for r in rows if r.id in refs and r.entity == 'tool']}

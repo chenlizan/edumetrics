@@ -7,9 +7,9 @@ import RoleModal from './roles/Modal';
 import './login.css';
 
 const PREFERENCE_KEY = 'edumetrics.login-pref.v1';
-const englishName = 'Student Development Monitoring & Evaluation Platform';
+const englishName = 'Student Core Competency Development Monitoring Platform';
 const information: Record<string, string[]> = {
-  '平台介绍': ['学生发展监测与评价平台连接教育局、学校、教师与学生，汇聚成长记录、分析评价与教育支持。', '教育局关注区域，学校关注年级与班级，教师关注所负责学生，学生查看自己的成长。'],
+  '平台介绍': ['学生核心素养发展监测平台连接教育局、学校、教师与学生，汇聚成长记录、分析评价与教育支持。', '教育局关注区域，学校关注年级与班级，教师关注所负责学生，学生查看自己的成长。'],
   '功能特色': ['成长监测：汇聚学生档案、学业表现与综合素养。', '数据分析：按相同筛选范围计算统计、比较与报告。', '智能评价：结合数据变化发现进步与需要关注的方面。'],
   '使用指南': ['使用管理员分配的账号和密码登录。访问范围由账号所属区域、学校、班级或学生身份确定。'],
   '忘记密码？': ['请联系本校或区域系统管理员重置密码。'],
@@ -41,7 +41,7 @@ export default function Login({onLogin}: {onLogin: (user: UserIdentity) => void}
   return <div className="entry-page">
     <header className="entry-header">
       <img className="entry-header-logo" src="/assets/brand/product-logo.png" alt="平台标志" />
-      <div className="entry-header-brand"><strong>学生发展监测与评价平台</strong><span>{englishName}</span></div>
+      <div className="entry-header-brand"><strong>学生核心素养发展监测平台</strong><span>{englishName}</span></div>
       <nav aria-label="平台信息">{['平台介绍','功能特色','使用指南'].map(title => <button key={title} onClick={() => setHelp(title)}>{title}</button>)}</nav>
     </header>
     <main className="entry-main">
@@ -58,7 +58,7 @@ export default function Login({onLogin}: {onLogin: (user: UserIdentity) => void}
         ].map(item => <button key={item.title} onClick={() => setHelp('功能特色')}><img src={`/assets/login/${item.image}.png`} alt=""/><span><b>{item.title}</b><small>{item.description}</small></span></button>)}</div>
       </section>
       <section className="entry-card" aria-label="登录">
-        <div className="entry-card-brand"><img src="/assets/brand/product-logo.png" alt=""/><h2>学生发展监测与评价平台</h2><p>{englishName}</p></div>
+        <div className="entry-card-brand"><img src="/assets/brand/product-logo.png" alt=""/><h2>学生核心素养发展监测平台</h2><p>{englishName}</p></div>
         <form className="entry-form" onSubmit={async event => {
           event.preventDefault(); setError(''); setNotice('');
           if(!challenge){setError('验证码尚未加载');return;}
@@ -82,7 +82,7 @@ export default function Login({onLogin}: {onLogin: (user: UserIdentity) => void}
         </form>
         <nav className="entry-support" aria-label="登录帮助">{['帮助中心','隐私政策','技术支持'].map(title => <button key={title} onClick={() => setHelp(title)}>{title}</button>)}</nav>
       </section>
-      <footer>© 2026 Student Development Platform 版权所有</footer>
+      <footer>© 2026 Student Core Competency Development Monitoring Platform 版权所有</footer>
     </main>
     {help && <RoleModal spec={{title:help,content:<div className="entry-help">{information[help]?.map(text => <p key={text}>{text}</p>)}</div>}} onClose={() => setHelp('')} onSuccess={() => setHelp('')}/>}
   </div>;

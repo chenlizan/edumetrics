@@ -54,7 +54,7 @@ try{
   const url=base+'/'+(mode==='live'?'?mode=live':'')+'#school/overview';
   const ready=async()=>{await page.locator('.school-overview>.metrics .metric').first().waitFor();await page.locator('.so-todo tbody tr').first().waitFor();};
   await page.goto(url);await ready();
-  assert.equal(await page.title(),'学生发展监测与评价平台');assert.equal(await page.getByRole('heading',{name:'学校发展总览',exact:true}).count(),1);
+  assert.equal(await page.title(),'学生核心素养发展监测平台');assert.equal(await page.getByRole('heading',{name:'学校发展总览',exact:true}).count(),1);
   const response=await context.request.get(base+'/api/v1/school-overview');assert.equal(response.status(),200);const truth=await response.json();assert.equal(truth.summary.students,38);assert.equal(truth.summary.classes,8);assert.equal(truth.summary.completed,38);assert.equal(truth.trend.length,4);
   for(const [width,height] of [[1672,941],[1366,900]]){
    await page.setViewportSize({width,height});await capture(page,`${mode}-${width}`);

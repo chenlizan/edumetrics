@@ -20,7 +20,7 @@ let active;
 try {
  const c=await teacherContext(browser,f,1672,f.account+'_student'),teacher=await teacherContext(browser,f);let e=await create(c,'志愿活动与实践收获');
  const p=await c.newPage();active=p;attach(p);await p.goto(base+'/#student/archive');await p.getByRole('button',{name:'查看与编辑 →'}).click();const d=p.getByRole('dialog');await d.getByText('暂无附件，可补充活动照片或 PDF 材料。',{exact:true}).waitFor();
- assert.equal(await p.title(),'学生发展监测与评价平台');
+ assert.equal(await p.title(),'学生核心素养发展监测平台');
  await d.getByLabel('内容与收获').fill('尚未保存的文字');assert.equal(await d.getByLabel('选择私人附件').isDisabled(),true);
  await d.getByLabel('内容与收获').fill('参与志愿活动，记录自己的收获。');
  await d.getByLabel('选择私人附件').setInputFiles(file());

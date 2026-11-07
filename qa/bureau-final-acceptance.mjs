@@ -10,7 +10,7 @@ export async function verifyDenseBureau({page,context,base,mode,fixture}) {
  const get=async path=>{const r=await context.request.get(base+'/api/v1/'+path);assert.equal(r.status(),200,await r.text());return r.json();};
  const capture=async name=>{await page.evaluate(async()=>{await document.fonts.ready;await new Promise(requestAnimationFrame);await new Promise(requestAnimationFrame);});await page.screenshot({path:`${evidence}/${mode}-${name}.png`,fullPage:!name.includes('dialog'),animations:'disabled'});};
  const health=async()=>{
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   const state=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,overlay:!!document.querySelector('vite-error-overlay'),broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).length}));
   assert(state.scroll<=state.width,JSON.stringify(state));assert.equal(state.overlay,false);assert.equal(state.broken,0);return state;
  };

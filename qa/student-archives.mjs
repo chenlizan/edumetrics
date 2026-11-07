@@ -21,7 +21,7 @@ try{
   await page.goto(`${base}/${mode==='live'?'?mode=live':''}#bureau/students`);
   await page.getByRole('heading',{name:'区域学生成长档案',exact:true}).waitFor();
   await page.locator('.archive-roster tbody tr').first().waitFor();
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   const options=await(await context.request.get(base+'/api/v1/student-archives/options')).json();
   const wave=options.waves.find(w=>w.mode==='fixed'&&w.name.includes('2024年秋季'))||options.waves.find(w=>w.mode==='fixed');
   if(wave){await page.getByLabel('波次',{exact:true}).selectOption(wave.id);await page.getByRole('button',{name:'查询',exact:true}).click();}

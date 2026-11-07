@@ -30,7 +30,7 @@ try {
   await page.goto(base+'/'+(mode==='live'?'?mode=live':'')+'#bureau/indicators');
   await page.getByRole('heading',{name:'指标体系管理'}).waitFor();
   await page.getByRole('heading',{name:'语文学业表现',exact:true}).waitFor();
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   assert(!await page.locator('vite-error-overlay').count());
   assert(!/E2EI/.test(await page.locator('body').innerText()));
   assert.equal(await page.getByRole('columnheader',{name:'采集方式',exact:true}).count(),1);

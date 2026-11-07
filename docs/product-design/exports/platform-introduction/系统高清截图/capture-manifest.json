@@ -1,0 +1,127 @@
+{
+  "captured_date": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "format": "embedded native PNG screenshot",
+  "scope": "read-only current running application; fictional demo data",
+  "images": [
+    {
+      "name": "01-区域驾驶舱",
+      "file": "01-区域驾驶舱.png",
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "captured_at": "2026-11-03T14:12:51.579Z",
+      "css_size": {
+        "height": 1038,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2076
+      ],
+      "sha256": "1c979ec6cea518842a9cff214e2493b2689cd900b57ef66b4bf7eef92e7e0144"
+    },
+    {
+      "name": "02-指标体系",
+      "file": "02-指标体系.png",
+      "url": "http://localhost:5173/#bureau/indicators",
+      "captured_at": "2026-11-03T14:13:15.434Z",
+      "css_size": {
+        "height": 1411,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2822
+      ],
+      "sha256": "4e7c97305058338e6485d058e0b42bea78a2ffef1199a6ae01e234f1b3113f18"
+    },
+    {
+      "name": "03-数据采集",
+      "file": "03-数据采集.png",
+      "url": "http://localhost:5173/#bureau/collection",
+      "captured_at": "2026-11-03T14:13:39.780Z",
+      "css_size": {
+        "height": 1847,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        3694
+      ],
+      "sha256": "df6eeffd84887a424d6c3800a807571e716035bc3f20d09b63c4f49cb94fea80"
+    },
+    {
+      "name": "04-测评波次管理",
+      "file": "04-测评波次管理.png",
+      "url": "http://localhost:5173/#bureau/waves",
+      "captured_at": "2026-11-03T14:14:01.804Z",
+      "css_size": {
+        "height": 1016,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2032
+      ],
+      "sha256": "3f29079b16c30e07d476201daac49a9582ceb45400be0c2c20afbeb8ef49f88e"
+    },
+    {
+      "name": "05-学生成长档案",
+      "file": "05-学生成长档案.png",
+      "url": "http://localhost:5173/#bureau/students",
+      "captured_at": "2026-11-03T14:14:37.938Z",
+      "css_size": {
+        "height": 1185,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2370
+      ],
+      "sha256": "ab4394ffe793897bce67708fd9eeafb39e150d989a74bfbeadf5441a95a5ce9d"
+    },
+    {
+      "name": "06-干预反馈",
+      "file": "06-干预反馈.png",
+      "url": "http://localhost:5173/#bureau/intervention",
+      "captured_at": "2026-11-03T14:15:04.365Z",
+      "css_size": {
+        "height": 1061,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2122
+      ],
+      "sha256": "f21d6b597c35b2f65eac6a06e5687137d818ee7c5640b2e1e7c76df8a76ad177"
+    },
+    {
+      "name": "07-数据治理",
+      "file": "07-数据治理.png",
+      "url": "http://localhost:5173/#bureau/governance",
+      "captured_at": "2026-11-03T14:15:41.431Z",
+      "css_size": {
+        "height": 1019,
+        "width": 1695,
+        "x": 0,
+        "y": 0
+      },
+      "pixel_size": [
+        3390,
+        2038
+      ],
+      "sha256": "07ab8e67a131a02e35ef2ad02aecf916e1d9120901bd9c0712c4119bab66beb4"
+    }
+  ]
+}

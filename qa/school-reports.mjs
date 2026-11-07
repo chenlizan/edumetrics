@@ -49,7 +49,7 @@ try{
   p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/503|422/.test(m.text()))errors.push(m.text());});
   await p.goto(base+'/'+(mode==='live'?'?mode=live':'')+'#school/reports');
   const ready=()=>p.locator('.sr-paper').waitFor();await ready();
-  assert.equal(await p.title(),'学生发展监测与评价平台');assert.equal(await p.getByRole('heading',{name:'报表中心',exact:true}).count(),1);
+  assert.equal(await p.title(),'学生核心素养发展监测平台');assert.equal(await p.getByRole('heading',{name:'报表中心',exact:true}).count(),1);
   assert.equal((await context.request.get(base+'/api/v1/school-reports/'+oldId)).status(),200);
   const dims=await p.evaluate(()=>({scroll:document.documentElement.scrollWidth,width:innerWidth,overlay:!!document.querySelector('vite-error-overlay'),broken:[...document.images].filter(i=>!i.complete||!i.naturalWidth).length}));assert(dims.scroll<=width);assert.equal(dims.overlay,false);assert.equal(dims.broken,0);
   await capture(p,`${mode}-${width}`);

@@ -1431,7 +1431,7 @@ export default function LiveApp({
             src="/assets/brand/product-logo.png"
             alt="平台标志"
           />
-          <span>学生发展监测与评价平台</span>
+          <span>学生核心素养发展监测平台</span>
         </a>
         <div className="header-role">
           <span>当前角色：</span>

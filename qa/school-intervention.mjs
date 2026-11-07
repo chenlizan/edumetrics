@@ -55,7 +55,7 @@ try{
   p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/\b(404|409|503)\b/.test(m.text()))errors.push(m.text());});
   if(run===1){await p.goto(base+'/#school/overview');await p.locator('.so-todo tbody button').first().click();await p.getByRole('heading',{name:'待办事项详情',exact:true}).waitFor();const link=p.getByRole('link',{name:'进入业务页面处理'}),href=await link.getAttribute('href'),caseId=new URLSearchParams(href.split('#')[1].split('?')[1]).get('record');assert(f.cases.includes(caseId));await link.click();await p.locator('.if-object strong').waitFor();const linked=await get(ctx,'/school-intervention/cases/'+caseId);assert((await p.locator('.if-object strong').innerText()).includes(linked.case.name));}
   await p.goto(base+route+'?record='+id);await p.locator('.if-object strong').waitFor();
-  assert.equal(await p.title(),'学生发展监测与评价平台');assert.equal(await p.getByRole('heading',{name:'学校干预反馈闭环管理',exact:true}).count(),1);
+  assert.equal(await p.title(),'学生核心素养发展监测平台');assert.equal(await p.getByRole('heading',{name:'学校干预反馈闭环管理',exact:true}).count(),1);
   assert.match(await p.locator('.if-object strong').innerText(),new RegExp('支持学生0'+(run-1)));
   const opts=await get(ctx,'/school-intervention/options');assert.equal(opts.classes.length,2);assert.equal(opts.waves.length,2);
   const truth=await get(ctx,'/school-intervention');assert.equal(truth.total,12);assert.equal(truth.summary.classes,2);

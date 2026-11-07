@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Badge, Button, Icon, Metrics, Panel, Tabs } from "../components/ui";
 import { indicators } from "../services/indicators";
 import type {
@@ -398,7 +398,19 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
                     onClick={() => setSelected(r.id)}
                   >
                     <td><span className="indicator-cell-text" title={r.code}>{r.code}</span></td>
-                    <td><span className="indicator-cell-text" title={r.name}>{r.name}</span></td>
+                    <td>
+                      <button
+                        type="button"
+                        className="indicator-link indicator-cell-text indicator-name-button"
+                        title={r.name}
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          setSelected(r.id);
+                        }}
+                      >
+                        {r.name}
+                      </button>
+                    </td>
                     <td><span className="indicator-cell-text" title={r.dimensionName}>{r.dimensionName || "—"}</span></td>
                     <td><span className="indicator-cell-text" title={r.measurement}>{r.measurement || "—"}</span></td>
                     <td><span className="indicator-cell-text" title={r.stages.join("、")}>{r.stages.join("、")}</span></td>
@@ -409,7 +421,6 @@ export default function IndicatorManagement({ user }: { user: UserIdentity }) {
                     </td>
                     <td>
                       <div className="indicator-row-actions">
-                        <button onClick={() => setSelected(r.id)}>查看</button>
                         <button
                           onClick={() =>
                             setModal({
@@ -690,6 +701,7 @@ function ConfigForm({
       onClose={onClose}
     >
       <form
+        className={`indicator-config-form${entity === "indicators" ? " indicator-config-form-wide" : ""}`}
         onSubmit={(e) => {
           e.preventDefault();
           void save();
@@ -699,6 +711,7 @@ function ConfigForm({
         <div className="indicator-help-guide"><IndicatorHelpLabel label="填写说明" topic={entity === "indicators" ? "indicatorForm" : entity === "indicator-themes" ? "themeForm" : entity === "indicator-dimensions" ? "dimensions" : "tools"} /></div>
           <fieldset className="indicator-fields" disabled={busy}>
             <div className="indicator-form-grid">
+              <h3 className="indicator-form-section-title">基本信息</h3>
               <Field label="编码">
                 <input
                   aria-label="配置编码"
@@ -780,6 +793,10 @@ function ConfigForm({
                     }
                     onChange={(id) => change("dimensionId", id)}
                   />
+                  <div className="indicator-form-full-row">
+                    <StageField value={cfg.stages} onChange={(v) => change("stages", v)} />
+                  </div>
+                  <h3 className="indicator-form-section-title">采集配置</h3>
                   <Picker
                     label="负责人"
                     value={cfg.ownerId}
@@ -827,6 +844,7 @@ function ConfigForm({
                     }
                     onChange={(id) => change("toolId", id)}
                   />
+                  <h3 className="indicator-form-section-title">计分规则</h3>
                   {cfg.category === "背景变量" && (
                     <Field label="数据类型">
                       <select
@@ -947,13 +965,14 @@ function ConfigForm({
                 </>
               )}
             </div>
-            {["indicators", "indicator-tools"].includes(entity) && (
+            {entity === "indicator-tools" && (
               <StageField
                 value={cfg.stages}
                 onChange={(v) => change("stages", v)}
               />
             )}
             <div className="indicator-form-text">
+              <h3 className="indicator-form-section-title">{entity === "indicators" ? "定义与说明" : "补充说明"}</h3>
               {entity === "indicators" ? (
                 <>
                   {cfg.dataType === "enum" && (
@@ -1061,7 +1080,7 @@ function CatalogueDialog({
       title={entity === "indicator-tools" ? "量表／工具管理" : "主题／维度管理"}
       onClose={onClose}
     >
-      <div className="modal-body">
+      <div className="modal-body indicator-catalogue-body">
         <div className="indicator-help-guide"><IndicatorHelpLabel label="目录使用说明" topic={tab === "indicator-tools" ? "tools" : tab === "indicator-dimensions" ? "dimensions" : "themes"} /></div>
         {entity !== "indicator-tools" && (
           <Tabs
@@ -1160,6 +1179,7 @@ function PublicationDialog({
   onClose: () => void;
   onSuccess: () => void;
 }) {
+  const errorRef = useRef<HTMLDivElement>(null);
   const [body, setBody] = useState<Publication>({
       code: "",
       name: "",
@@ -1172,6 +1192,9 @@ function PublicationDialog({
     } | null>(null),
     [busy, setBusy] = useState(false),
     [error, setError] = useState("");
+  useEffect(() => {
+    if (error) errorRef.current?.scrollIntoView({ block: "nearest" });
+  }, [error]);
   async function submit() {
     if (busy) return;
     setBusy(true);
@@ -1191,26 +1214,26 @@ function PublicationDialog({
   return (
     <Dialog title="发布指标版本" busy={busy} onClose={onClose}>
       <form
+        className="indicator-publication-form"
         onSubmit={(e) => {
           e.preventDefault();
           void submit();
         }}
       >
-        <div className="modal-body">
-        <div className="indicator-help-guide"><IndicatorHelpLabel label="发布范围与下一步" topic="publish" /></div>
+        <div className="modal-body indicator-publication-body">
+          <p className="indicator-publication-intro">先预览指标与计分规则，核对无误后再确认发布。</p>
           <fieldset disabled={busy} className="indicator-fields">
             <div className="indicator-form-grid">
-              {(["code", "name", "note"] as const).map((key, i) => (
+              {(["code", "name"] as const).map((key, i) => (
                 <Field
                   key={key}
-                  label={["版本编码", "版本名称", "发布说明"][i]}
+                  label={["版本编码（必填）", "版本名称（必填）"][i]}
                 >
                   <input
-                    aria-label={["版本编码", "版本名称", "发布说明"][i]}
-                    required={key !== "note"}
-                    maxLength={
-                      key === "note" ? 4000 : key === "code" ? 50 : 120
-                    }
+                    aria-label={["版本编码", "版本名称"][i]}
+                    required
+                    placeholder={["例如：EDU_2026_V1", "例如：2026学年第一版测评指标"][i]}
+                    maxLength={key === "code" ? 50 : 120}
                     value={body[key]}
                     onChange={(e) => {
                       setBody((v) => ({ ...v, [key]: e.target.value }));
@@ -1220,8 +1243,39 @@ function PublicationDialog({
                 </Field>
               ))}
             </div>
+            <Field label="发布说明（选填）">
+              <textarea
+                aria-label="发布说明"
+                rows={3}
+                maxLength={4000}
+                placeholder="说明本次采用的指标、计分规则或主要调整，方便后续查阅。"
+                value={body.note}
+                onChange={(e) => {
+                  setBody((v) => ({ ...v, note: e.target.value }));
+                  setPreview(null);
+                }}
+              />
+            </Field>
+          </fieldset>
+          <section className="indicator-publication-scope" aria-label="发布范围与条件">
+            <IndicatorHelpLabel label="发布范围与下一步" topic="publish" />
+            <ul>
+              <li>纳入本区域全部已启用指标，不受当前列表筛选影响。</li>
+              <li>至少启用一个核心指标，且关联的主题、维度和工具均已启用。</li>
+              <li>发布后版本固定；后续调整需发布新版本，再供波次选择。</li>
+            </ul>
+          </section>
+          <div className="indicator-publication-refresh">
+            <div>
+              <span>当前指标库修订号：{body.expectedVersion}</span>
+              <p>指标配置有变化时刷新，再重新预览；刷新不会启用指标。</p>
+            </div>
             <Button
+              small
+              disabled={busy}
               onClick={async () => {
+                if (busy) return;
+                setBusy(true);
                 try {
                   const s = await indicators.summary({});
                   setBody((v) => ({ ...v, expectedVersion: s.revision }));
@@ -1229,21 +1283,36 @@ function PublicationDialog({
                   setError("");
                 } catch (e) {
                   setError(errorText(e));
+                } finally {
+                  setBusy(false);
                 }
               }}
             >
               刷新指标库修订号
             </Button>
-          </fieldset>
-          <p className="settings-note">
-            仅纳入启用指标及其有效引用；发布后口径不可修改，下一次编辑需再发布新版本。当前修订号：
-            {body.expectedVersion}
-          </p>
-          {preview && <SnapshotView snapshot={preview.snapshot} />}{" "}
+          </div>
+          {preview && <section className="indicator-publication-preview" aria-label="发布预览"><SnapshotView snapshot={preview.snapshot} /></section>}
           {error && (
-            <p className="settings-error" role="alert">
-              {error}
-            </p>
+            <div ref={errorRef} className="settings-error indicator-publication-error" role="alert">
+              {error === "至少启用一个核心指标后才能发布" ? (
+                <>
+                  <strong>暂无可发布的核心指标</strong>
+                  <p>当前没有“启用”状态的核心指标，“试运行”和“停用”的指标不会纳入发布。</p>
+                  <ol>
+                    <li>返回指标库 → 核心指标 → 编辑，将本次需要的指标设为“启用”。</li>
+                    <li>确认关联的主题、维度和工具也已启用，再重新预览发布。</li>
+                  </ol>
+                </>
+              ) : error.startsWith("关联配置尚未启用：") || error.endsWith("引用的主题、维度或工具未启用") ? (
+                <>
+                  <strong>关联配置尚未启用</strong>
+                  <p className="indicator-publication-error-details">{error.replace(/^关联配置尚未启用：\n?/, "")}</p>
+                  <p>主题、维度请到“主题维度配置”中启用；工具请到“量表 / 工具管理”中启用。保存后重新预览发布。</p>
+                </>
+              ) : (
+                <><strong>本次操作未完成</strong><p>{error}</p></>
+              )}
+            </div>
           )}
         </div>
         <div className="modal-footer">
@@ -1295,7 +1364,7 @@ function VersionDialog({ onClose }: { onClose: () => void }) {
   );
   return (
     <Dialog title="指标版本历史" onClose={onClose}>
-      <div className="modal-body">
+      <div className="modal-body indicator-history-body">
         <div className="indicator-help-guide"><IndicatorHelpLabel label="如何查看历史口径" topic="history" /></div>
         <div className="settings-filters">
           <input

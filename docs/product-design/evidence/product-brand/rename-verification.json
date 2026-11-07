@@ -1,0 +1,389 @@
+{
+  "date": "2026-11-04",
+  "browser": "Google Chrome / Playwright; Browser plugin not available",
+  "records": [
+    {
+      "surface": "login",
+      "width": 1672,
+      "height": 941,
+      "title": "学生核心素养发展监测平台",
+      "metrics": [
+        {
+          "text": "学生核心素养发展监测平台",
+          "scroll": 377,
+          "client": 377,
+          "height": 34,
+          "lineHeight": "34px"
+        },
+        {
+          "text": "学生核心素养发展监测平台",
+          "scroll": 498,
+          "client": 498,
+          "height": 34,
+          "lineHeight": "34px"
+        }
+      ],
+      "interaction": "平台介绍打开后显示新名称，关闭成功"
+    },
+    {
+      "surface": "login",
+      "width": 1366,
+      "height": 900,
+      "title": "学生核心素养发展监测平台",
+      "metrics": [
+        {
+          "text": "学生核心素养发展监测平台",
+          "scroll": 377,
+          "client": 377,
+          "height": 34,
+          "lineHeight": "34px"
+        },
+        {
+          "text": "学生核心素养发展监测平台",
+          "scroll": 446,
+          "client": 446,
+          "height": 32,
+          "lineHeight": "32px"
+        }
+      ],
+      "interaction": "平台介绍打开后显示新名称，关闭成功"
+    },
+    {
+      "surface": "bureau",
+      "mode": "default",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "title": "学生核心素养发展监测平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "bureau",
+      "mode": "default",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/#bureau/dashboard",
+      "title": "学生核心素养发展监测平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "bureau",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "title": "学生核心素养发展监测平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "bureau",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/?mode=live#bureau/dashboard",
+      "title": "学生核心素养发展监测平台",
+      "heading": "区域学生发展监测驾驶舱",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "school",
+      "mode": "default",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/#school/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "学校发展总览",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "school",
+      "mode": "default",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/#school/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "学校发展总览",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "school",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "学校发展总览",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "school",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/?mode=live#school/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "学校发展总览",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "teacher",
+      "mode": "default",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/#teacher/workbench",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的工作台",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "teacher",
+      "mode": "default",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/#teacher/workbench",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的工作台",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "teacher",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的工作台",
+      "layout": {
+        "scroll": 337,
+        "client": 337,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 361,
+        "nextLeft": 379,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "teacher",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/?mode=live#teacher/workbench",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的工作台",
+      "layout": {
+        "scroll": 298,
+        "client": 298,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 315,
+        "nextLeft": 328,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "student",
+      "mode": "default",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/#student/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的首页",
+      "layout": {
+        "scroll": 334,
+        "client": 334,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 358,
+        "nextLeft": 400,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "student",
+      "mode": "default",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/#student/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的首页",
+      "layout": {
+        "scroll": 297,
+        "client": 297,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 314,
+        "nextLeft": 327,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "student",
+      "mode": "live",
+      "width": 1672,
+      "height": 941,
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的首页",
+      "layout": {
+        "scroll": 334,
+        "client": 334,
+        "textHeight": 33,
+        "font": "24px",
+        "right": 358,
+        "nextLeft": 400,
+        "documentScroll": 1657,
+        "viewport": 1672
+      },
+      "issues": [],
+      "passed": true
+    },
+    {
+      "surface": "student",
+      "mode": "live",
+      "width": 1366,
+      "height": 900,
+      "url": "http://localhost:5173/?mode=live#student/overview",
+      "title": "学生核心素养发展监测平台",
+      "heading": "我的首页",
+      "layout": {
+        "scroll": 297,
+        "client": 297,
+        "textHeight": 29,
+        "font": "21px",
+        "right": 314,
+        "nextLeft": 327,
+        "documentScroll": 1351,
+        "viewport": 1366
+      },
+      "issues": [],
+      "passed": true
+    }
+  ],
+  "loginConsole": "匿名 auth/me、platform/summary 请求出现预期 401；各角色登录后无控制台错误或警告"
+}

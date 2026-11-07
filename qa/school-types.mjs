@@ -46,7 +46,7 @@ async function session(role,mode,width) {
   const page = await context.newPage(),errors=[];page.setDefaultTimeout(15000);
   page.on('pageerror',e => errors.push(e.message));page.on('console',m => {if(m.type() === 'error')errors.push(m.text());});
   const url = `${base}/${mode === 'live' ? '?mode=live' : ''}#${role}/settings?tab=schools`;
-  await page.goto(url);assert.equal(await page.title(),'学生发展监测与评价平台');assert.match(page.url(),new RegExp(`#${role}/settings`));
+  await page.goto(url);assert.equal(await page.title(),'学生核心素养发展监测平台');assert.match(page.url(),new RegExp(`#${role}/settings`));
   await page.getByRole('heading',{name:'系统设置',exact:true}).waitFor();
   const panel = page.getByRole('tabpanel'), tabs = page.getByRole('tablist',{name:'学校管理分类'});
   const ready = () => page.waitForFunction(() => {const p=document.querySelector('#school-section-panel');return p && !p.querySelector('[role="status"],[role="alert"]') && p.querySelector('tbody tr,.settings-empty');});

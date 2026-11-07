@@ -15,7 +15,7 @@ try{
   p.on('console',m=>{if(m.type()==='error'&&!/503/.test(m.text()))errors.push(m.text());});
   await p.goto(`${base}/${mode==='live'?'?mode=live':''}#teacher/classes`);
   const ready=()=>p.locator('.tc-roster tbody tr').first().waitFor();await ready();
-  assert.equal(await p.title(),'学生发展监测与评价平台');
+  assert.equal(await p.title(),'学生核心素养发展监测平台');
   assert.equal(await p.getByRole('heading',{name:'班级管理',exact:true}).count(),1);
   assert.equal(await p.locator('.teacher-classes>.metrics .metric').count(),5);
   const truth=await(await context.request.get(base+'/api/v1/teacher-classes?classId='+f.classes[0])).json();

@@ -44,7 +44,7 @@ try{
   p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!m.text().includes('503'))errors.push(m.text());});
   await p.goto(base+'/'+(mode==='live'?'?mode=live':'')+'#school/analysis');
   const ready=()=>p.locator('.ae-school-table tbody tr').first().waitFor();await ready();
-  assert.equal(await p.title(),'学生发展监测与评价平台');assert.equal(await p.getByRole('heading',{name:'分析评价中心',exact:true}).count(),1);
+  assert.equal(await p.title(),'学生核心素养发展监测平台');assert.equal(await p.getByRole('heading',{name:'分析评价中心',exact:true}).count(),1);
   const truth=await(await context.request.get(base+'/api/v1/school-analysis')).json();assert.equal(truth.summary.classes,13);assert.equal(truth.summary.students,68);assert.equal(truth.summary.count,67);assert.equal(truth.summary.pairs,67);assert.equal(truth.previousWave.id,f.waves[0]);
   assert.equal((await context.request.get(base+'/api/v1/school-analysis?classId='+f.otherClass)).status(),404);assert.equal((await context.request.get(base+'/api/v1/school-analysis?waveId='+f.otherWave)).status(),404);
   await capture(p,`${mode}-${width}`);

@@ -56,7 +56,7 @@ try{
  for(const mode of ['prototype','live'])for(const width of [1672,1366]){
   const context=await login(width),p=await context.newPage(),errors=[];p.setDefaultTimeout(12000);p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(['error','warning'].includes(m.type())&&!m.text().includes('503'))errors.push(m.text());});
   const home=base+'/'+(mode==='live'?'?mode=live':'')+'#teacher/workbench';await p.goto(home);const ready=()=>p.locator('.teacher-workbench>.metrics').waitFor();await ready();
-  assert.equal(await p.title(),'学生发展监测与评价平台');assert.equal(await p.getByRole('heading',{name:'我的工作台',exact:true}).count(),1);
+  assert.equal(await p.title(),'学生核心素养发展监测平台');assert.equal(await p.getByRole('heading',{name:'我的工作台',exact:true}).count(),1);
   const truth=await(await context.request.get(base+'/api/v1/teacher-workbench')).json();assert.equal(truth.summary.students,20);assert.equal(truth.summary.count,19);assert.equal(truth.summary.attention,12);assert.equal(truth.summary.unread,6);assert.equal(truth.cases.length,8);assert.equal(truth.trend.length,4);assert(!JSON.stringify(truth).includes('同校未授权'));assert(!JSON.stringify(truth).includes('其他教师会话不可见'));
   assert.equal((await context.request.get(base+'/api/v1/teacher-workbench?classId='+f.classes[4])).status(),404);assert.equal((await context.request.get(base+'/api/v1/teacher-workbench?classId='+f.outsideClass)).status(),404);assert.equal((await context.request.get(base+'/api/v1/teacher-workbench?waveId='+f.otherWave)).status(),404);
   await capture(p,`${mode}-${width}`);

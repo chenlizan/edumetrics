@@ -58,7 +58,7 @@ try{
   const post=(path,data)=>context.request.post(base+'/api/v1/intervention'+path,{headers:{'X-CSRF-Token':csrf},data});
   await page.goto(`${base}/${mode==='live'?'?mode=live':''}#bureau/intervention`);
   await page.getByRole('heading',{name:'区域干预反馈闭环管理',exact:true}).waitFor();
-  assert.equal(await page.title(),'学生发展监测与评价平台');
+  assert.equal(await page.title(),'学生核心素养发展监测平台');
   await page.getByLabel('学校',{exact:true}).selectOption(f.school);
   await page.getByRole('button',{name:'查询',exact:true}).click();
   await page.locator('.if-roster td').getByText('七年级（1）班',{exact:true}).waitFor();

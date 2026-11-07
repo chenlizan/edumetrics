@@ -69,7 +69,7 @@ try{
  checks.push('Profile/groups/seats UI, duplicate-name validation, batch grouping, occupied-seat blocking, shrink confirmation, CSV, detail, lost-response retry, version and roster conflict draft preservation');
  for(const mode of ['prototype','live'])for(const width of [1672,1366]){
   const c=await teacherContext(browser,f,width),page=await c.newPage();active=page;attach(page);await page.goto(`${base}/${mode==='live'?'?mode=live':''}#teacher/classes`);await page.locator('.cm-seat-summary').waitFor();
-  assert.equal(await page.title(),'学生发展监测与评价平台');assert.match(page.url(),/#teacher\/classes/);assert.equal(await page.locator('h1').innerText(),'班级管理');assert.equal(await page.locator('vite-error-overlay').count(),0);
+  assert.equal(await page.title(),'学生核心素养发展监测平台');assert.match(page.url(),/#teacher\/classes/);assert.equal(await page.locator('h1').innerText(),'班级管理');assert.equal(await page.locator('vite-error-overlay').count(),0);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   assert.equal(await page.locator('.tc-quick').evaluate(el=>[...el.querySelectorAll('button')].every(b=>b.getBoundingClientRect().bottom<=el.getBoundingClientRect().bottom-4)),true,'quick actions fit panel');
   await capture(page,`${mode}-${width}`);

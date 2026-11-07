@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-11-06",
+  "sources": [
+    {
+      "path": "/Users/chenlizan/Documents/学术资料/1030开题报告-全国教科规划重大项目开题报告2026版.docx",
+      "sha256": "ba716e7afea39eb932c9b97799376d94bec7ebd0f9bc9d555401124007ba5d9d",
+      "size_bytes": 4088122
+    },
+    {
+      "path": "/Users/chenlizan/Documents/学术资料/郭元祥-学生核心素养发展状况监测评价研究.docx",
+      "sha256": "4dc5a14d8ffb8406ec124b4b9bbe38cc32720d2aa2b53892e18aa95450556537",
+      "size_bytes": 79224919
+    }
+  ],
+  "images": {
+    "opening-tool-model.png": "A word/media/image7.png, alpha composited on white",
+    "opening-schedule.png": "A word/media/image16.png, alpha composited on white"
+  }
+}
