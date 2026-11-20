@@ -1,0 +1,74 @@
+{
+  "url": "http://localhost:5173",
+  "browser": "Chrome / Playwright; Browser plugin not available",
+  "records": [
+    {
+      "mode": "default",
+      "width": 1366,
+      "geometry": {
+        "cardWidth": 720,
+        "scrollWidth": 720,
+        "sectionGap": "16px",
+        "buttonGap": 33,
+        "buttonHeight": 34,
+        "noteMaxWidth": "none",
+        "pageWidth": 1351,
+        "viewport": 1366
+      },
+      "screenshot": "default-1366-card.png",
+      "importOpenClose": "passed",
+      "errors": []
+    },
+    {
+      "mode": "default",
+      "width": 1672,
+      "geometry": {
+        "cardWidth": 906,
+        "scrollWidth": 906,
+        "sectionGap": "16px",
+        "buttonGap": 33,
+        "buttonHeight": 34,
+        "noteMaxWidth": "none",
+        "pageWidth": 1657,
+        "viewport": 1672
+      },
+      "screenshot": "default-1672-card.png",
+      "importOpenClose": "passed",
+      "errors": []
+    },
+    {
+      "mode": "live",
+      "width": 1366,
+      "geometry": {
+        "cardWidth": 720,
+        "scrollWidth": 720,
+        "sectionGap": "16px",
+        "buttonGap": 33,
+        "buttonHeight": 34,
+        "noteMaxWidth": "none",
+        "pageWidth": 1351,
+        "viewport": 1366
+      },
+      "screenshot": "live-1366-card.png",
+      "importOpenClose": "passed",
+      "errors": []
+    },
+    {
+      "mode": "live",
+      "width": 1672,
+      "geometry": {
+        "cardWidth": 906,
+        "scrollWidth": 906,
+        "sectionGap": "16px",
+        "buttonGap": 33,
+        "buttonHeight": 34,
+        "noteMaxWidth": "none",
+        "pageWidth": 1657,
+        "viewport": 1672
+      },
+      "screenshot": "live-1672-card.png",
+      "importOpenClose": "passed",
+      "errors": []
+    }
+  ]
+}

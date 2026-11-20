@@ -75,6 +75,29 @@
   flex-wrap: wrap;
   padding: 10px 0;
 }
+.collection-config-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.collection-config-content > p {
+  margin: 0;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.collection-config-content > .collection-note { max-width: none; }
+.collection-config-content > .collection-detail-line {
+  align-items: center;
+  gap: 12px 20px;
+  padding: 0;
+}
+.collection-config-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #e5edf8;
+}
 .collection-note {
   white-space: pre-wrap;
   overflow-wrap: anywhere;

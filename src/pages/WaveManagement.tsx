@@ -14,6 +14,7 @@ import type {
 } from "../services/waves";
 import { Dialog, GridTable, Pager, RemoteState, useRemote } from "./Settings";
 import "../waves.css";
+import "../management-dialogs.css";
 import AssessmentTabs from "../components/AssessmentTabs";
 import { indicatorResultsHref } from "../roles/config";
 
@@ -903,7 +904,7 @@ function WaveDetail({ row, onClose }: { row: WaveRow; onClose: () => void }) {
   );
   return (
     <Dialog title="波次详情" onClose={onClose}>
-      <div className="modal-body">
+      <div className="modal-body wave-detail-body">
         <dl className="settings-detail">
           <dt>波次名称</dt>
           <dd>{row.name}</dd>
@@ -1025,7 +1026,7 @@ function WaveAction({
       busy={busy}
       onClose={onClose}
     >
-      <div className="modal-body">
+      <div className="modal-body wave-action-body">
         <h3>{row.name}</h3>
         {mode === "close" ? (
           <>
@@ -1189,6 +1190,7 @@ function WaveForm({
       >
         <div className="modal-body">
           <fieldset disabled={busy} className="wave-form-fields">
+            <h3 className="wave-section-title">基本信息</h3>
             <div className="wave-form-grid">
               <label>
                 波次编码
@@ -1223,6 +1225,9 @@ function WaveForm({
                   ))}
                 </select>
               </label>
+            </div>
+            <h3 className="wave-section-title">监测时间</h3>
+            <div className="wave-form-grid">
               <label>
                 开始日期
                 <input
@@ -1245,6 +1250,7 @@ function WaveForm({
                 />
               </label>
             </div>
+            <h3 className="wave-section-title">测评口径与目标范围</h3>
             <div className="wave-form-grid">
               <label>
                 测评口径
@@ -1303,6 +1309,7 @@ function WaveForm({
               onChange={(ids) => change("schoolIds", ids)}
               regionId={user.regionId}
             />
+            <h3 className="wave-section-title">补充说明</h3>
             <label className="wave-field">
               说明
               <textarea

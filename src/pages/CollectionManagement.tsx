@@ -28,6 +28,7 @@ import {
   StageField,
 } from "./IndicatorWidgets";
 import "../collections.css";
+import "../management-dialogs.css";
 import { indicatorResultsHref } from "../roles/config";
 const empty: Filters = {
   q: "",
@@ -440,7 +441,8 @@ function CollectionContent({ user }: { user: UserIdentity }) {
             <RemoteState remote={detail}>
               {row && (
                 <>
-                  <Panel title={`${row.name} · 任务配置`} accent>
+                  <Panel title={`${row.name} · 任务配置`} className="collection-config-panel" accent>
+                    <div className="collection-config-content">
                     <p className="collection-note">{row.note}</p>
                     <div className="collection-detail-line">
                       <Badge>{row.status}</Badge>
@@ -478,6 +480,7 @@ function CollectionContent({ user }: { user: UserIdentity }) {
                       </p>
                     )}
                     {bureau && row.waveId && (
+                      <div className="collection-config-actions">
                       <Button
                         icon="Upload"
                         disabled={row.waveStatus !== "已发布"}
@@ -490,7 +493,9 @@ function CollectionContent({ user }: { user: UserIdentity }) {
                       >
                         导入关联波次成绩
                       </Button>
+                      </div>
                     )}
+                    </div>
                   </Panel>
                   {row.status !== "草稿" && (
                     <CollectionRecords
@@ -763,20 +768,18 @@ function TaskDialog({
       busy={busy}
       onClose={onClose}
     >
-      <div className="modal-body">
+      <form className={`collection-dialog-form${mode === "create" || mode === "edit" ? " collection-dialog-wide" : ""}`}
+        onSubmit={(e) => { e.preventDefault(); if (mode === "create" || mode === "edit") void run("save"); }}>
+      <div className="modal-body collection-task-body">
         {error && (
           <p className="settings-error" role="alert">
             {error}
           </p>
         )}
         {mode === "create" || mode === "edit" ? (
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              void run("save");
-            }}
-          >
             <fieldset disabled={busy} className="collection-form">
+              <h3 className="collection-section-title">基本信息</h3>
+              <div className="collection-form-grid">
               <label>
                 任务名称
                 <input
@@ -804,6 +807,8 @@ function TaskDialog({
                   }))
                 }
               />
+              </div>
+              <h3 className="collection-section-title">采集时间</h3>
               <div className="collection-dates">
                 <label>
                   开始日期
@@ -830,23 +835,11 @@ function TaskDialog({
                   />
                 </label>
               </div>
+              <h3 className="collection-section-title">目标范围</h3>
               <StageField
                 value={form.stages}
                 onChange={(stages) => setForm((v) => ({ ...v, stages }))}
               />
-              <label>
-                填报要求
-                <textarea
-                  aria-label="填报要求"
-                  required
-                  maxLength={4000}
-                  rows={4}
-                  value={form.note}
-                  onChange={(e) =>
-                    setForm((v) => ({ ...v, note: e.target.value }))
-                  }
-                />
-              </label>
               {user.role === "school" ? (
                 <p>目标学校固定为本校：{user.organization}</p>
               ) : form.waveId ? (
@@ -861,35 +854,22 @@ function TaskDialog({
               ) : (
                 <p className="settings-note">先选择波次，再选择目标学校。</p>
               )}
+              <h3 className="collection-section-title">填报要求</h3>
+              <label>
+                要求与说明
+                <textarea aria-label="填报要求" required maxLength={4000} rows={4}
+                  value={form.note} onChange={(e) => setForm((v) => ({ ...v, note: e.target.value }))} />
+              </label>
               <p className="settings-note">
                 保存为草稿，发布时确认目标名单；日期仅提醒，不限制补报。
               </p>
-              <div className="collection-actions">
-                <Button
-                  primary
-                  type="submit"
-                  disabled={
-                    busy ||
-                    !form.waveId ||
-                    !form.stages.length ||
-                    !form.schoolIds.length
-                  }
-                >
-                  保存草稿
-                </Button>
-                <Button onClick={onClose}>取消</Button>
-              </div>
             </fieldset>
-          </form>
         ) : mode === "publish" ? (
           <>
             <p>发布后配置固定，生成学校子任务和班级填报记录。</p>
             <p>
               {row?.name} · {row?.wave}
             </p>
-            <Button disabled={busy} onClick={() => void run("preview")}>
-              {preview ? "重新预览名单" : "预览发布名单"}
-            </Button>
             {preview && (
               <>
                 <p>
@@ -915,13 +895,6 @@ function TaskDialog({
                     {s}
                   </p>
                 ))}
-                <Button
-                  primary
-                  disabled={busy || preview.errors.length > 0}
-                  onClick={() => void run("publish")}
-                >
-                  确认发布任务
-                </Button>
               </>
             )}
           </>
@@ -941,16 +914,23 @@ function TaskDialog({
                 onChange={(e) => setReason(e.target.value)}
               />
             </label>
-            <Button
-              primary
-              disabled={busy || !reason.trim()}
-              onClick={() => void run("close")}
-            >
-              确认提前关闭
-            </Button>
           </>
         )}
       </div>
+      <div className="modal-footer">
+        <Button disabled={busy} onClick={onClose}>取消</Button>
+        {mode === "create" || mode === "edit" ? (
+          <Button primary type="submit" disabled={busy || !form.waveId || !form.stages.length || !form.schoolIds.length}>保存草稿</Button>
+        ) : mode === "publish" ? (
+          <>
+            <Button primary={!preview} disabled={busy} onClick={() => void run("preview")}>
+              {preview ? "重新预览名单" : "预览发布名单"}
+            </Button>
+            {preview && <Button primary disabled={busy || preview.errors.length > 0} onClick={() => void run("publish")}>确认发布任务</Button>}
+          </>
+        ) : <Button primary disabled={busy || !reason.trim()} onClick={() => void run("close")}>确认提前关闭</Button>}
+      </div>
+      </form>
     </Dialog>
   );
 }
@@ -1231,7 +1211,7 @@ function TransitionDialog({
       onClose={onClose}
     >
       <form
-        className="modal-body"
+        className="collection-dialog-form"
         onSubmit={async (e) => {
           e.preventDefault();
           if (busy) return;
@@ -1253,6 +1233,7 @@ function TransitionDialog({
           }
         }}
       >
+        <div className="modal-body collection-transition-body">
         {error && (
           <p className="settings-error" role="alert">
             {error}
@@ -1273,9 +1254,13 @@ function TransitionDialog({
             onChange={(e) => setNote(e.target.value)}
           />
         </label>
+        </div>
+        <div className="modal-footer">
+        <Button disabled={busy} onClick={onClose}>取消</Button>
         <Button primary type="submit" disabled={busy || !note.trim()}>
           确认{action.name}
         </Button>
+        </div>
       </form>
     </Dialog>
   );
@@ -1390,6 +1375,7 @@ function ImportQuality({ waveId }: { waveId: string }) {
               />
             </RemoteState>
           </div>
+          <div className="modal-footer"><Button onClick={() => setBatch("")}>关闭</Button></div>
         </Dialog>
       )}
     </Panel>

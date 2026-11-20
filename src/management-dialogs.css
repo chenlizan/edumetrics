@@ -1,0 +1,96 @@
+/* Shared desktop dialog rhythm for waves and collection workflows. */
+:is(.wave-management, .collection-management, .collection-history) .settings-modal {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: calc(100dvh - 64px);
+}
+:is(.wave-management, .collection-management, .collection-history) .settings-modal:has(.wave-form, .collection-dialog-wide) { width: 960px; }
+:is(.wave-management, .collection-management, .collection-history) .settings-modal:has(.wave-detail-body, .wave-log-dialog, .collection-issues) { width: 960px; }
+:is(.wave-management, .collection-management, .collection-history) .settings-modal > form {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .modal-heading,
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .modal-footer {
+  position: relative;
+  flex-shrink: 0;
+  background: #fff;
+  padding-inline: 24px;
+}
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .modal-heading h2 { overflow-wrap: anywhere; }
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .modal-body {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 24px;
+  scrollbar-gutter: stable;
+}
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .modal-body > h3 { margin: 0 0 20px; }
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .settings-note { margin: 20px 0 0; }
+:is(.wave-management, .collection-management, .collection-history) .settings-modal .settings-error { margin: 0 0 20px; }
+.wave-management .wave-form-fields,
+.collection-management .collection-form { display: flex; flex-direction: column; gap: 20px; margin: 0; }
+.wave-management .wave-form-grid,
+.collection-management .collection-form-grid,
+.collection-management .collection-dates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; }
+.wave-management .wave-section-title,
+.collection-management .collection-section-title {
+  margin: 4px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e4edf9;
+  color: #274972;
+  font-size: 15px;
+  font-weight: 600;
+}
+.wave-management .wave-form-grid label,
+.collection-management .collection-form label { min-width: 0; font-weight: 500; }
+.collection-management .collection-form-grid input { width: 100%; min-width: 0; }
+.wave-management .wave-stages,
+.collection-management .collection-form .indicator-stages { margin: 0; min-height: 36px; }
+.collection-management .collection-form .indicator-stages label { flex-direction: row; align-items: center; }
+.wave-management .wave-school-picker,
+.collection-management .collection-school-picker { padding: 16px; margin: 0; }
+.wave-management .wave-field textarea,
+.collection-management .settings-modal textarea { min-height: 112px; margin: 0; font: inherit; }
+.wave-management .wave-action-body,
+.collection-management .collection-task-body:not(:has(.collection-form)),
+.collection-management .collection-transition-body { display: flex; flex-direction: column; gap: 20px; }
+.wave-management .wave-action-body > :is(h3, p),
+.collection-management .collection-task-body > p,
+.collection-management .collection-transition-body > p { margin: 0; }
+.wave-management .wave-preview { padding: 16px; margin-top: 0; }
+.wave-management .wave-preview li { gap: 20px; overflow-wrap: anywhere; }
+.wave-management .wave-detail-body .settings-detail { gap: 16px 24px; margin: 0 0 24px; }
+.wave-management .wave-detail-body dd { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.wave-management .wave-log-dialog .wave-card-context { white-space: normal; overflow-wrap: anywhere; }
+.collection-management .settings-modal .indicator-fields {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  margin-top: 20px;
+}
+.collection-management .settings-modal .indicator-fields > .button { align-self: flex-start; }
+.collection-management .settings-modal .indicator-fields .settings-note { margin: 0; }
+.collection-management .settings-modal .modal-body > .settings-note:first-child { margin-top: 0; }
+.app main :is(.wave-management, .collection-management, .collection-history) .settings-modal .settings-table {
+  min-width: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+.app main :is(.wave-management, .collection-management, .collection-history) .settings-modal .settings-table :is(th, td) {
+  padding: 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+.app main .collection-management .settings-modal .settings-table th { width: auto; }
+.app main .collection-management .collection-issues .settings-table th:first-child { width: 12%; }
+.app main .collection-management .collection-issues .settings-table th:nth-child(2) { width: 20%; }
+.app main .collection-management .collection-issues .settings-table th:nth-child(3) { width: 68%; }
+
+.collection-history .settings-modal { width: 960px; }
+.collection-history .to-review-history { min-height: 0; overflow-y: auto; padding: 24px 24px 0; scrollbar-gutter: stable; }
+.collection-history .to-review-history > .settings-dialog-actions { position: sticky; bottom: 0; background: white; border-top: 1px solid var(--line); padding: 16px 0; margin-top: 24px; }
+.collection-history .wf-history > h3 { margin-top: 24px; }
